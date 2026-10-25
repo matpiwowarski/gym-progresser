@@ -135,7 +135,7 @@ Source: `data/raw/2026-10-25_hevy.csv`, 25 sessions with this exercise, 2026-04-
 1. **No progression rule.** Training at a fixed ~5–6RM load (70 kg ≈ 87% e1RM) with a 4–6 target leaves no reps to add.
    The bad days (2–3 reps) and good days (5–6 reps) cancel out, and the load never changes.
 2. **Too few hard, specific sets.** Strength has a graded dose-response to weekly sets ([Ralston 2017](https://pubmed.ncbi.nlm.nih.gov/28755103/)).
-   His ramp sets at RIR 4+ contribute little. 4 straight sets at RIR 1–2 roughly doubles his productive bench volume within the same 4-set plan.
+   His ramp sets at RIR 4+ likely contribute little (inference from proximity-to-failure research, see methodology §15). 4 straight sets at RIR 1–2 make all 4 planned sets hard sets instead of 1–2 **[convention: estimate, no source quantifies it]**.
 3. **Frequency 1×/week on a strength-priority lift.** Frequency affects strength more than size. Pelland's model (preprint numbers) predicts 12.7% strength gain at 1×/week
    vs 17.3% at 2× ([Pelland 2026, Sports Med](https://pubmed.ncbi.nlm.nih.gov/41343037/); [preprint](https://sportrxiv.org/index.php/server/preprint/download/460/967/908)).
    Grgic found the benefit for multi-joint and upper-body lifts, but not when weekly volume was equated ([Grgic 2018](https://doi.org/10.1007/s40279-018-0872-x)),

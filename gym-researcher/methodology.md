@@ -277,6 +277,57 @@ against it on bench in a way that showed it equal. The cost of dropping the ligh
 Why the old bench warm-up was cut: the previous **empty bar × 5–8 + 3 ramp sets** (12–14 reps) had no source. The research
 tested 1–2 sets. The empty bar is optional only if the shoulders feel stiff **[convention]**.
 
+## 15. Set structure (straight sets vs pyramids)
+
+Terms: **straight sets** = the same load on every working set. **Ascending (crescent) pyramid** = load rises and reps fall
+set to set (Mateusz's usual bench, e.g. 60/65/70/67 kg). **Reverse (decrescent) pyramid** = heaviest set first, then lighter.
+**Top set + back-off sets** = one heavy set, then a few lighter sets at a fixed drop.
+
+**[evidence]**
+- **Pyramids are not better than straight sets.** In 32 trained men (6.4 ± 2.0 years of training), one leg did traditional sets
+  (3–5 × 6–12 @ 75% 1RM) and the other a crescent pyramid (3–5 sets of 6–15 @ 65–85% 1RM) or drop sets, with **equal total training volume**,
+  for 12 weeks. Quadriceps CSA (CP 7.5%, TRAD 7.6%), leg press 1RM (25.9% both) and leg extension 1RM (16.4% vs 16.6%) rose similarly
+  ([Angleri 2017, Eur J Appl Physiol 117(2):359–369](https://doi.org/10.1007/s00421-016-3529-1); figures from the abstract as quoted in the
+  [Science for Sport research alert](https://www.scienceforsport.com/wp-content/uploads/2017/07/Research-Alerts-Issue-5-February-17.pdf) and the
+  [UFSCar repository](https://repositorio.ufscar.br/handle/20.500.14289/10131); PubMed and Springer block automated reading).
+  Limits: leg press and leg extension only (no bench), within-subject design, volume equated.
+- Same result in 25 older women, crossover: 3 × 8–12RM at a constant load vs 12/10/8RM ascending, 8 weeks each. Strength
+  (chest press 12.4% vs 11.5%) and muscle mass (3.6% vs 2.4%) did not differ significantly
+  ([Ribeiro 2017, JSCR 31(7):1888–1896](https://search.pedro.org.au/search-results/record-detail/50464)). Limit: older women only.
+- Reviews agree: pyramids work, but no better than traditional sets
+  ([Stronger By Science, *Does pyramid training actually work?*, 2024](https://www.strongerbyscience.com/?p=61312), summarising Cardozo et al.'s review of 15 studies;
+  [Cattan 2021, Encyclopedia](https://www.mdpi.com/2673-8392/1/2/35)). Most studies tested ascending pyramids; reverse pyramids are rarely studied.
+  Cattan notes that in an ascending pyramid "the first sets appear to be warm-up sets because they are not conducted to fatigue".
+- **Why this matters for Mateusz's ramp:** hypertrophy increases as sets are taken closer to failure, while strength gains were similar across
+  a wide range of RIR ([Robinson 2024](https://doi.org/10.1007/s40279-024-02069-2); RIR was estimated from study descriptions). Training to
+  set failure gave only a trivial hypertrophy edge over non-failure (ES 0.19), suggesting a non-linear relationship
+  ([Refalo 2023, Sports Med 53(3):649–665](https://doi.org/10.1007/s40279-022-01784-y)). So stopping 1–2 reps short is fine, but the light
+  early sets of a ramp, if far from failure, give less hypertrophy stimulus than the same set count at RIR 1–2. How much less is not
+  quantified for sets at RIR 4+; that reading is an inference **[convention]**, not a measured number.
+- **Jeff Nippard uses both structures.** His Powerbuilding System "uses high effort top sets to drive maximum strength"
+  ([product page](https://jeffnippard.com/products/the-powerbuilding-system)); a user-uploaded copy shows week-1 bench as 1 × 3 @ 83% then
+  2 × 10 @ 67.5% ([Boostcamp, user upload](https://www.boostcamp.app/users/vqyooY-jeff-nippard-powerbuilding-system-10), secondary). In his
+  [2023 leg-day video](https://www.youtube.com/watch?v=H6mRkx1x77k) the squat is a top set of 2–4 @ ~85–90% 1RM at RPE 8–9, then 2 × 5 paused back-off sets at ~75% of the top-set load
+  ([Fitness Volt summary](https://fitnessvolt.com/jeff-nippard-leg-day-workout/), secondary). His hypertrophy programs (Min-Max) list the same rep range on every set of an exercise,
+  close to straight sets, but the load per set is not stated ([Min-Max notes](https://www.boostcamp.app/users/XIZgUP-jeff-nippards-min-max-4xweek)).
+  None of the Nippard material checked here programs an ascending ramp of working sets (warm-ups aside).
+
+**[convention] Project default: straight sets.** Reasons:
+1. **Clear double-progression trigger** (section 3): "every working set reached `hi` at one load" is only defined when the load is the same.
+   With a ramp, it is unclear which set's reps should move the weight.
+2. **Every set counts.** All working sets sit at the target RIR (1–2 on barbell work), so none is a disguised warm-up. The specific warm-up
+   (section 14) does the ramping job.
+3. **Comparable exposures.** Total reps at one load is a clean performance number (section 1) for stall and anomaly detection.
+4. The evidence says nothing is lost: pyramids were equal, not better (Angleri 2017, Ribeiro 2017).
+
+**[convention] Equally valid alternative: top set + back-off sets** (for a strength-focused compound such as the bench, if Mateusz prefers
+a heavy set). One top set at RIR 1–2 in the low end of the range, then 2–3 back-off sets at a fixed drop (about 10–15% lighter, our choice
+within the 67.5/83 ≈ 81% and 75% examples above) for more reps. Progression runs on the **top set** (double progression); back-off loads follow it.
+It is a valid choice because the top set gives heavy practice and every back-off set is still near failure. What is **not** recommended:
+a ramp whose first sets are far from failure counted as working sets.
+
+**Verdict:** Yes, straight sets are fine and are the project default; pyramids are not better (equal at best), and a top set + back-off sets is the only alternative worth switching to.
+
 ## Sources
 
 Research:
@@ -307,6 +358,10 @@ Research:
 - Enes A., …, Schoenfeld B. J. 2025, *Warming up to improved performance? Effects of different specific warm-up protocols…* (preprint, not peer-reviewed). https://sportrxiv.org/index.php/server/preprint/view/559
 - Neves P. P. et al. 2026, *Acute Effects of Resistance Training Warm-Up and Re-Warm-Up on Dynamic Strength Performance: A Scoping Review*, J Sci Sport Exerc. https://link.springer.com/article/10.1007/s42978-025-00361-9
 - Abad C. C. C. et al. 2011, *Combination of general and specific warm-ups improves leg-press 1RM*, JSCR. https://journals.lww.com/nsca-jscr/fulltext/2011/08000/combination_of_general_and_specific_warm_ups.23.aspx
+- Angleri V., Ugrinowitsch C., Libardi C. A. 2017, *Crescent pyramid and drop-set systems do not promote greater strength gains, muscle hypertrophy, and changes on muscle architecture compared with traditional resistance training in well-trained men*, Eur J Appl Physiol 117(2):359–369. https://doi.org/10.1007/s00421-016-3529-1 (abstract: https://repositorio.ufscar.br/handle/20.500.14289/10131 ; figures quoted in https://www.scienceforsport.com/wp-content/uploads/2017/07/Research-Alerts-Issue-5-February-17.pdf)
+- Ribeiro A. S., Schoenfeld B. J. et al. 2017, *Effects of traditional and pyramidal resistance training systems on muscular strength, muscle mass, and hormonal responses in older women: a randomized crossover trial*, JSCR 31(7):1888–1896. https://doi.org/10.1519/JSC.0000000000001653 (PEDro record: https://search.pedro.org.au/search-results/record-detail/50464)
+- Refalo M. C. et al. 2023, *Influence of resistance training proximity-to-failure on skeletal muscle hypertrophy: a systematic review with meta-analysis*, Sports Med 53(3):649–665. https://doi.org/10.1007/s40279-022-01784-y (accepted manuscript: https://openrepository.aut.ac.nz/items/78679612-6ff4-4d00-95d1-7920d072a760/full)
+- Cattan G. H. 2021, *Pyramidal Systems in Resistance Training*, Encyclopedia 1(2):423–432 (encyclopedia entry, not a systematic review). https://doi.org/10.3390/encyclopedia1020035
 
 Coaches:
 - Stronger By Science, *Reps in reserve*. https://www.strongerbyscience.com/reps-in-reserve
@@ -319,6 +374,10 @@ Coaches:
   *How To Train For Pure Muscle Growth* (video, 2023) https://www.youtube.com/watch?v=71op1DQ2gyo , summary (BarBend) https://barbend.com/news/jeff-nippard-5-science-backed-tips-for-hypertrophy/ ;
   Bench Press Specialization https://oldshop.jeffnippard.com/?p=5955 ;
   how hard to train (Fitness Volt summary) https://fitnessvolt.com/jeff-nippard-how-hard-should-you-train/
+- Stronger By Science (P. Androulakis-Korakakis), *Does pyramid training actually work?*, 2024 (summarises Cardozo et al.'s review). https://www.strongerbyscience.com/?p=61312
+- Jeff Nippard, set structure: Powerbuilding System "high effort top sets" https://jeffnippard.com/products/the-powerbuilding-system ;
+  Powerbuilding 1.0 week 1 (user upload, secondary) https://www.boostcamp.app/users/vqyooY-jeff-nippard-powerbuilding-system-10 ;
+  *The Ultimate Science-Based Leg Day For Muscle Growth* (video, 2023) https://www.youtube.com/watch?v=H6mRkx1x77k , summary (Fitness Volt) https://fitnessvolt.com/jeff-nippard-leg-day-workout/
 
 ## Source audit (2026-10-25)
 
@@ -365,3 +424,8 @@ Verdicts: **supported** = the source says it; **corrected** = the claim was chan
 | 14 | Ribeiro 2021 velocity; Enes 2025; Souza 2024; Neves 2026; Ribeiro review; SBS; Nippard % scheme | supported | Small precision edits |
 | 14 | Viveiros 2024; Abad 2011 | supported | Primary pages blocked; verified via SBS and StrengthLog summaries (marked) |
 | 14 | Protocol | convention | Rewritten to PD-008 (one heavier set ~75–80% × ~5 default; 2-set option kept as an alternative); "~90%+ of system load" for pull-ups corrected to 85–95% estimate |
+| 15 | Angleri 2017: crescent pyramid = traditional for CSA and 1RM, volume equated, trained men | supported | Abstract checked (repository + quoted figures); limits stated (legs only, within-subject) |
+| 15 | Ribeiro 2017; SBS/Cardozo; Cattan 2021 | supported | Older women limit stated; Cattan marked as encyclopedia entry |
+| 15 | Refalo 2023 trivial failure advantage; Robinson 2024 RIR vs size/strength | supported | Ramp-set "contributes less" tagged as inference |
+| 15 | Nippard top set + back-off | supported | Primary product page says "top sets"; load numbers from secondary sources (marked) |
+| 15 | Straight-set default; 10–15% back-off drop | convention | Tagged |
