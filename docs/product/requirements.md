@@ -23,6 +23,12 @@ exercises I want to progress in.
 **R-08.** The app plans the **next workout**: it picks the right plan (A/B) and gives target weights,
 sets and reps for every exercise. The day of the week must not be a hard key (see R-06).
 
+## Priorities
+**R-13.** The top progression priority is the **flat barbell bench press** (chest).
+**R-14.** A skill goal: progress towards doing a **muscle-up**.
+**R-15.** In the plan, exercise names, their order and the number of sets are fixed by Mateusz. The rep range,
+maximum reps and progression method (when to add weight vs. reps) come from `gym-researcher`.
+
 ## gym-researcher
 **R-09.** A separate `gym-researcher` module is an expert on every exercise I do. For each exercise:
 - how to perform it technically,

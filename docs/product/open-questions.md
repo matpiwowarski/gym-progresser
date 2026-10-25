@@ -2,11 +2,10 @@
 
 Once a question is resolved, move the answer into `requirements.md` or a PD decision and remove it from here.
 
-Resolved: Q-01 (CSV format: Hevy export, described in `data/README.md`).
+Resolved: Q-01 (CSV format: Hevy export, described in `data/README.md`), Q-02 (plan: `training-plan.md`).
 
 | # | Question | Relates to | Status |
 |---|---|---|---|
-| Q-02 | Contents of the Wednesday and Sunday plans: exercises, sets, rep ranges | R-07 | open |
 | Q-03 | How to mark a different gym/machine: automatic detection only, or also manual confirmation and assigning a "location"? | R-10, R-11 | open |
 | Q-04 | Should the app account for subjective feedback (RPE/RIR, how I felt) if the CSV doesn't contain it? (RPE is empty in the Hevy export so far.) | R-08 | open |
 | Q-05 | What weight increments are available (1.25 kg plates, 5 kg machine steps, etc.)? | R-08 | open |
