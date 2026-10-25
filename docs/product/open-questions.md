@@ -13,3 +13,6 @@ Resolved: Q-01 (CSV format: Hevy export, described in `data/README.md`), Q-02 (p
 | Q-07 | The first CSV arrived via chat (Claude saves it to `data/raw/`). Should the app also have its own import button? | R-04 | open |
 | Q-08 | Off-plan sessions ("Szybki trening", "Evening workout", with a trainer): count them towards progression normally, or separately? | R-08 | open |
 | Q-09 | Iso-Lateral Row (Machine): is the logged weight the total or per side? | R-08, R-12 | open |
+| Q-10 | Bodyweight: log it (and how often) so bodyweight/weighted pull-ups and dips can use total load? | R-12, R-14 |  open |
+| Q-11 | Pull Up (B#1): add a note per set with pull height (chest / sternum / waist) to track muscle-up readiness? | R-14 | open |
+| Q-12 | What does the "Muscle up" note on Lat Pulldown (Machine) mean? | R-14 | open |
