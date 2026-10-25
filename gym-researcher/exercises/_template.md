@@ -3,6 +3,7 @@
 - slug: `<slug>`
 - CSV aliases: <names under which the exercise appears in exports>
 - last updated: YYYY-MM-DD
+- general rules: [methodology.md](../methodology.md)
 
 ## Technique
 ## Common mistakes
@@ -33,6 +34,8 @@ progression:
   increment_kg: 2.5            # smallest sensible increment
   stall_sessions: 3            # sessions without progress before reacting
   on_stall: deload_10_percent
+  set_structure: straight     # straight | ramp
+  start_load_kg: null          # suggested load for the next session
   plan_position: "A#1"         # workout (A=Wednesday, B=Sunday) and order in it
 ```
 

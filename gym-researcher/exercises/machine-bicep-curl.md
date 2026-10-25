@@ -3,6 +3,7 @@
 - slug: `machine-bicep-curl`
 - CSV aliases: `Bicep Curl (Machine)` (Hevy). Different exercises: `Preacher Curl (Machine)`, `Preacher Curl (Dumbbell)`.
 - last updated: 2026-10-25
+- general rules: [methodology.md](../methodology.md)
 
 ## Technique
 - Elbows aligned with the machine's pivot, upper arms flat on the pad, seat at the same setting every session.

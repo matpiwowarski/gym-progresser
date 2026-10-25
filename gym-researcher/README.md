@@ -15,3 +15,25 @@ Starting point: **double progression**. You work within a rep range (e.g. 6–10
 the top of the range at the target reserve (RIR), the weight goes up by the smallest available increment and reps
 go back to the bottom of the range. No progress for several sessions in a row triggers the "stall" rule (e.g. a deload).
 The exact numbers are set by each exercise's card.
+
+## Exercise cards
+
+| Slot | Exercise | Rep range | Increment (kg) |
+|---|---|---|---|
+| A#1 | [Bench Press (Barbell)](exercises/barbell-bench-press.md) | 5–7 | 2.5 |
+| A#2 | [Pull Up (Weighted)](exercises/weighted-pull-up.md) | 4–6 | 2.5 |
+| A#3 | [Chest Fly (Machine)](exercises/machine-chest-fly.md) | 8–12 | 2.5 |
+| A#4 | [Single Arm Lateral Raise (Cable)](exercises/cable-single-arm-lateral-raise.md) | 12–20 | 1.25 |
+| A#5 | [Single Arm Triceps Pushdown (Cable)](exercises/cable-single-arm-triceps-pushdown.md) | 8–15 | 1.25 |
+| A#6 | [Bicep Curl (Machine)](exercises/machine-bicep-curl.md) | 8–12 | 2.5 |
+| A#7 | [Leg Press Horizontal (Machine)](exercises/machine-horizontal-leg-press.md) | 8–12 | 5 |
+| B#1 | [Pull Up (explosive, "Dynamic & high")](exercises/pull-up.md) | 5–8 | 0 |
+| B#2 | [Chest Dip (Weighted)](exercises/weighted-chest-dip.md) | 6–10 | 2.5 |
+| B#3 | [Iso-Lateral Row (Machine)](exercises/machine-iso-lateral-row.md) | 8–12 | 2.5 |
+| B#4 | [Incline Bench Press (Barbell)](exercises/barbell-incline-bench-press.md) | 6–10 | 2.5 |
+| B#5 | [Lat Pulldown (Cable)](exercises/cable-lat-pulldown.md) | 8–12 | 2.5 |
+| B#6 | [Behind the Back Curl (Cable)](exercises/cable-behind-the-back-curl.md) | 8–15 | 2.5 |
+| B#7 | [Overhead Triceps Extension (Cable)](exercises/cable-overhead-triceps-extension.md) | 8–12 | 2.5 |
+| B#8 | [Rear Kick (Machine)](exercises/machine-rear-kick.md) | 10–15 | 2.5 |
+
+Goal docs: [flat bench press](goals/flat-bench-press.md), [muscle-up](goals/muscle-up.md). General rules: [methodology.md](methodology.md).

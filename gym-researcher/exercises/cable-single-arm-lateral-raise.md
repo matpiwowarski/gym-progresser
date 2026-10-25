@@ -3,6 +3,7 @@
 - slug: `cable-single-arm-lateral-raise`
 - CSV aliases: `Single Arm Lateral Raise (Cable)` (Hevy)
 - last updated: 2026-10-25
+- general rules: [methodology.md](../methodology.md)
 
 ## Technique
 - Cable at about hand height (Nippard), handle in the far hand, cable crossing in front of or behind the body; stand side-on, slight lean is fine.

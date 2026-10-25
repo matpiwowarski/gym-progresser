@@ -3,6 +3,7 @@
 - slug: `cable-single-arm-triceps-pushdown`
 - CSV aliases: `Single Arm Triceps Pushdown (Cable)` (Hevy). Different exercise: `Triceps Rope Pushdown`.
 - last updated: 2026-10-25
+- general rules: [methodology.md](../methodology.md)
 
 ## Technique
 - High pulley, single handle; upper arm pinned to the side, slight forward lean.

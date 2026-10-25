@@ -3,6 +3,7 @@
 - slug: `machine-chest-fly`
 - CSV aliases: `Chest Fly (Machine)` (Hevy). Related but different: `Iso-Lateral Horizontal Bench Press`, `Chest Press (Machine)`.
 - last updated: 2026-10-25
+- general rules: [methodology.md](../methodology.md)
 
 ## Technique
 - Seat height so the handles are at mid-chest; shoulders down and back, chest up, slight fixed elbow bend.

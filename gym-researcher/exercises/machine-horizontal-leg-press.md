@@ -3,6 +3,7 @@
 - slug: `machine-horizontal-leg-press`
 - CSV aliases: `Leg Press Horizontal (Machine)` (Hevy). Different exercise: 45° leg press.
 - last updated: 2026-10-25
+- general rules: [methodology.md](../methodology.md)
 
 ## Technique
 - Back and hips flat on the pad, feet shoulder-width, mid-platform; same seat position every session (note it in Hevy).
