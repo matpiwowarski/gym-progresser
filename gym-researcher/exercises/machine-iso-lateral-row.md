@@ -5,6 +5,7 @@
 - last updated: 2026-10-25
 
 ## Technique
+**[convention]** The setup and tempo cues below are standard coaching cues with no specific source; the "full stretch" emphasis follows Nippard's ranking criteria [N1].
 - Chest firmly on the pad, feet planted; set the seat so the handles sit at lower-chest height.
 - Start each rep from a full stretch (arms long, shoulder blades protracted), then drive the elbows back and squeeze the shoulder blades together. Pause ~1 s at the back, lower under control (~2 s).
 - Pull with both arms together (stable) or alternate arms; keep the torso still on the pad.
@@ -13,33 +14,33 @@
 - Peeling the chest off the pad and leaning back to finish the rep (turns it into a momentum row).
 - Cutting the stretch short at the front: stretch and tension are Nippard's main criteria for row selection (see below).
 - Shrugging the shoulders to the ears instead of pulling the elbows back.
-- Grinding to failure: with climbing twice a week the back already gets a lot of pulling (R-18).
+- Grinding to failure: with two climbing sessions a week (bouldering + rope climbing) the back already gets a lot of pulling (R-18).
 
 ## Alternatives
 | Alternative | When to choose it |
 |---|---|
-| Chest-supported row (T-bar / dumbbell on incline bench) | Machine taken or not available; Nippard's S-tier back exercise |
-| Seated cable row | Machine missing; smooth resistance and easy small increments |
-| Meadows row | Unilateral, free-weight option with a long stretch |
+| Chest-supported row (T-bar / dumbbell on incline bench) | Machine taken or not available; S tier in Nippard's ranking [N1] |
+| Seated cable row | Machine missing; S tier for Nippard [N1]; smaller increments on most stacks (**[convention]**) |
+| Meadows row | Unilateral, free-weight option; S tier for Nippard [N1] |
 
 ## Rep range and intensity
 
 | | Reps per set | Why |
 |---|---|---|
-| Minimum | 6 | Below 6 at the working load: the load is too heavy (or a different machine), reduce it |
-| Optimal range | 8–12 | Working range: hypertrophy works across wide loading zones [S1]; 8–12 is the traditional hypertrophy range used in practice [S8] |
-| Maximum | 12 | All 3 sets at 12 at RIR 2: add weight next session |
-| Target RIR | 2 (last set 1–2) | Training to failure gives little or no extra growth [S2]; climbing adds back/grip fatigue (R-18), so the row is not taken to failure |
+| Minimum | 6 | **[convention]** Below 6 at the working load: the load is too heavy (or a different machine), reduce it |
+| Optimal range | 8–12 | Adaptations occur "across a wide spectrum of loading zones" [S1], so any moderate range works; 8–12 itself is **[convention]** (methodology default for machine compounds). The earlier claim that RippedBody [S8] calls 8–12 "the traditional range" was not in that source and is removed. |
+| Maximum | 12 | **[convention]** All 3 sets at 12 at RIR 2: add weight next session |
+| Target RIR | 2 (last set 1–2) | Failure vs. non-failure: trivial hypertrophy advantage (ES 0.19) [S2], though hypertrophy improves somewhat as sets end closer to failure (Robinson 2024, see methodology). RIR 2 is a **[convention]** because climbing adds back/grip fatigue (R-18). Overrides the methodology default (RIR 1) for that reason. |
 
-- **Hypertrophy (Mateusz's goal for this exercise):** 8–12 reps, 1–2 RIR.
-- **Strength:** 4–8 reps would bias strength [S1], but the row is an accessory here: it should support pull-ups/muscle-up and balance bench pressing, not compete with them.
+- **Hypertrophy (Mateusz's goal for this exercise):** 8–12 reps, 1–2 RIR (**[convention]**).
+- **Strength:** heavier loads (>60% 1RM) give larger 1RM gains, hypertrophy similar [S9]; "4–8 reps" is our translation, **[convention]**. The row is an accessory here: it should support pull-ups/muscle-up and balance bench pressing, not compete with them.
 
 ## Progression
 Double progression on **straight sets** (same load for all 3 sets):
 1. Hold the load and add reps until all 3 sets hit **12** at ~2 RIR.
 2. Then add **2.5 kg** (smallest step seen in the log, e.g. 72.5 kg) and go back to ~8–9 reps.
 3. Rep progression and load progression give similar hypertrophy [S3], so adding reps between weight jumps is real progress.
-4. **Stall:** 3 sessions with no added rep or load: drop the load 10% and build back up. If there was a hard bouldering/rope session in the 24–48 h before, treat a weak session as fatigue, not a stall (do not count it).
+4. **Stall:** 3 sessions with no added rep or load: drop the load 10% and build back up (**[convention]**, methodology section 6). If there was a hard bouldering/rope session in the 24–48 h before, treat a weak session as fatigue, not a stall (do not count it). The 48 h window is extrapolated from a bouldering-competition study (climbing readiness still reduced at 48 h [S7]).
 5. **Bad day:** keep the load, accept fewer reps, do not chase failure.
 
 ```yaml
@@ -64,19 +65,41 @@ Source: `data/raw/2026-10-25_hevy.csv`, 12 sessions (2026-04-12 to 2026-10-25). 
 ## Equipment and anomaly notes
 - Plate-loaded machine: the weight is what was loaded, not the actual resistance, and lever ratios differ between brands. The same number on a different machine is not comparable.
 - **Anomaly 2026-08-15:** 50×8, 45×8, 40×10, about 30–40% below the usual ~70 kg. That session also used `Lat Pulldown (Machine)` instead of `Lat Pulldown (Cable)`, bodyweight instead of weighted dips, and a different exercise order. So this was most likely **a different gym/machine** (R-11): exclude it from trend and stall logic. On 2026-08-23 he was back to 70×8.
-- On a new machine, find the load from the reps achieved: change it by about 4% per rep outside the target range [S8].
+- On a new machine, find the load from the reps achieved: "if unsure, adjust load ~4% up or down for every rep outside the range" (Andy Morgan, coaching rule of thumb, not research) [S8].
 - Open question: is the logged weight total or per side? The log only shows that it is internally consistent.
 
 ## Jeff Nippard's take
-- Nippard ranks the **chest-supported row S-tier** ("best all-around back exercise"). His criteria are a big stretch, stable tension, comfort and easy progression. Horizontal cable rows and the iso-lateral Meadows row are also S-tier [N1]. A chest-supported iso-lateral machine row fits these criteria.
-- His general intensity rule: most sets at 1–2 RIR, last set of low-risk machine exercises to failure [N2].
-- **Cross-check:** research supports 1–2 RIR being close to as effective as failure [S2]. Because of climbing (R-18), this card keeps **all sets at ~2 RIR** and does not use Nippard's last-set-to-failure rule for the row.
+- In his back ranking (video 2024-02-05) the **chest-supported row is S tier**; horizontal cable rows and the Meadows row are also S tier. His three criteria: stretch & tension, "feels good", simple progression [N1]. A machine row is not ranked separately; that a chest-supported iso-lateral machine row fits these criteria is our inference (**[convention]**).
+- His general intensity rule (lifters with >1 year of training): most sets at 1–2 RIR, last set of low-risk exercises to failure [N2].
+- **Cross-check:** research shows only a trivial hypertrophy advantage for failure over non-failure [S2]. Because of climbing (R-18), this card keeps **all sets at ~2 RIR** and does not use Nippard's last-set-to-failure rule for the row.
 
 ## Sources
-- [S1] Schoenfeld BJ, Grgic J, Van Every DW, Plotkin DL (2021). Loading recommendations for muscle strength, hypertrophy, and local endurance: a re-examination of the repetition continuum. *Sports* 9(2):32. https://doaj.org/article/6d51b905504d46f0873bb43d5d84bf21 (full text: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7927075/)
+- [S1] Schoenfeld BJ, Grgic J, Van Every DW, Plotkin DL (2021). Loading recommendations for muscle strength, hypertrophy, and local endurance: a re-examination of the repetition continuum. *Sports* 9(2):32. https://doaj.org/article/6d51b905504d46f0873bb43d5d84bf21 (full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC7927075)
 - [S2] Refalo MC et al. (2023). Influence of resistance training proximity-to-failure on skeletal muscle hypertrophy: a systematic review with meta-analysis. *Sports Med* 53(3):649–665. https://openrepository.aut.ac.nz/items/78679612-6ff4-4d00-95d1-7920d072a760/full
 - [S3] Plotkin D et al. (2022). Progressive overload without progressing load? *PeerJ* 10:e14142. https://peerj.com/articles/14142
-- [S8] Andy Morgan (RippedBody), Progression guide: autoregulated double progression, ~4% load change per rep outside the range. https://rippedbody.com/progression/
-- [N1] Jeff Nippard, "Best and worst back exercises" (summary): https://barbend.com/news/jeff-nippard-ranks-best-and-worst-back-exercises/ (video: https://www.youtube.com/watch?v=664VPfta8bA)
-- [N2] Jeff Nippard, how hard to train (summary): https://fitnessvolt.com/jeff-nippard-how-hard-should-you-train/
+- [S7] Saeterbakken AH et al. (2024). Editorial: Injuries, injury prevention and training in climbing. *Front Sports Act Living* 6:1390338. https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2024.1390338/full
+- [S8] Andy Morgan (RippedBody), Progression guide (coach, not research): autoregulated double progression, "adjust load ~4% up or down for every rep outside the range". https://rippedbody.com/progression/
+- [S9] Schoenfeld BJ, Grgic J, Ogborn D, Krieger JW (2017). Strength and hypertrophy adaptations between low- vs. high-load resistance training: a systematic review and meta-analysis. *JSCR* 31(12):3508–3523. https://doi.org/10.1519/JSC.0000000000002200
+- [N1] Jeff Nippard, "The Best And Worst Back Exercises (Ranked By Science)" (BarBend summary): https://barbend.com/news/jeff-nippard-ranks-best-and-worst-back-exercises/ (video: https://www.youtube.com/watch?v=jLvqKgW-_G8; the previously linked video 664VPfta8bA is a Maui Athletics clip embedded in the article, not Nippard's ranking)
+- [N2] Jeff Nippard, how hard to train (Fitness Volt summary of his newsletter / Instagram post https://www.instagram.com/p/C5L5TPtu3CA/): https://fitnessvolt.com/jeff-nippard-how-hard-should-you-train/
 - Project methodology: [`../methodology.md`](../methodology.md)
+
+## Source audit (2026-10-25)
+Every claim was checked against the linked page (WebFetch).
+
+| Claim | Verdict | Change |
+|---|---|---|
+| Setup, 1 s pause, 2 s eccentric, elbows back | convention | Tagged (standard cues, no source) |
+| Wide loading zones work for hypertrophy [S1] | supported | – |
+| "8–12 is the traditional range used in practice [S8]" | removed | Not in RippedBody; 8–12 now tagged convention |
+| Min 6 / max 12 / straight sets | convention | Tagged |
+| "Failure gives little or no extra growth" [S2] | corrected | Refalo: trivial advantage (ES 0.19); RIR 2 tagged as a climbing-fatigue trade-off |
+| "4–8 reps bias strength [S1]" | corrected | Heavy loads favour 1RM ([S9] Schoenfeld 2017, added); the rep numbers tagged convention |
+| ~4% load change per rep [S8] | supported | Exact quote; labelled coaching rule of thumb |
+| 24–48 h climbing-fatigue window | corrected | Source [S7] added (it was missing); flagged as extrapolated from a competition study |
+| Chest-supported, cable and Meadows rows S tier; criteria [N1] | supported | "Best all-around back exercise" quote removed (not found); "iso-lateral" Meadows row removed |
+| Nippard video link | corrected | Was a Maui Athletics clip (664VPfta8bA); now the ranking video jLvqKgW-_G8 |
+| Machine row fits his criteria | convention | Tagged as inference |
+| Nippard 1–2 RIR, last set to failure [N2] | supported | Secondary; primary Instagram link added |
+| Rep progression ≈ load progression [S3] | supported | – |
+| History: 12 sessions, 70 × 10 plateau, 80 × 4, anomaly 2026-08-15 | supported (from his data) | – |
