@@ -49,5 +49,9 @@ progress, so Claude can answer questions about any exercise from that file.
 **R-11.** Such an anomaly most likely means a different gym or a different machine with a different
 weight scale. Anomalies must not distort progression planning (they must not be treated as normal progress or regression).
 
+## Delivery: planning and notifications first
+**R-19.** First priority is **planning and notifications**, not the visual layer: Mateusz wants to receive the plan for
+the upcoming Wednesday and Sunday workouts (and reminders). The dashboard UI (R-12) is lower priority (PD-005).
+
 ## Progress tracking
 **R-12.** The dashboard shows progress over time (weights, volume, records) for exercises in the plan.

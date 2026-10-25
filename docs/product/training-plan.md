@@ -27,7 +27,8 @@ To be decided by `gym-researcher`: optimal rep range, maximum reps, and how to p
 | 1 | Pull Up | 4 | 5–6 | 2:00 | Hevy note: "Dynamic & high" (explosive, muscle-up oriented) |
 | 2 | Chest Dip (Weighted) | 4 | 5–10 | 3:00 | |
 | 3 | Iso-Lateral Row (Machine) | 3 | 8 | 2:00 | |
-| 4 | Incline Bench Press (Barbell) | 3 | 8–10 | 2:00 | |
+| ~~4~~ | ~~Incline Bench Press (Barbell)~~ | ~~3~~ | ~~8–10~~ | ~~2:00~~ | **Replaced** (PD-004) |
+| 4 | Bench Press (Barbell), volume day | 3 | 6–8 | 2:30 | ~90% of Wednesday's working load, RIR 2–3 (PD-004) |
 | ~~5~~ | ~~Overhead Press (Barbell)~~ | ~~3~~ | ~~6–10~~ | ~~2:30~~ | **Removed** (PD-003) |
 | 5 | Lat Pulldown (Cable) | 3 | 8–10 | 2:00 | |
 | 6 | Behind the Back Curl (Cable) | 3 | 8–10 | 2:00 | |
