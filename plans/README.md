@@ -17,11 +17,17 @@ Task: prepare the plan for Mateusz's NEXT gym workout and make it the final summ
 - Look at the latest plan in plans/ (YYYY-Www.md) and the newest CSV. If the CSV contains sessions after the previous plan was written, apply the progression rules to them (add reps / add weight / hold / stall) for each exercise. If there is no new data since the last plan, keep the previous targets for this workout and say clearly that no new Hevy export was uploaded.
 - Write/update the plan for the current ISO week in plans/YYYY-Www.md (same format as plans/2026-W44.md), commit and push to main.
 
-Final message (this is the email, write it in POLISH, short, readable on a phone):
-1. Title line: "Trening <A/B> – <dzień, data>".
-2. One warm-up line (one heavier warm-up set per compound, PD-008).
-3. A list in order: exercise – sets × reps @ weight (rest), plus the superset note on Sunday and the 5–10 min muscle-up technique block at the start of Sunday.
-4. One line per exercise whose target changed vs last time and why (max 5 lines).
-5. If no new data: one line asking Mateusz to upload the latest Hevy export (workouts.csv) in the gym-progresser project.
-No tool logs or technical details in the final message.
+Final message (this is the email, write it in POLISH, short, readable on a phone). Format (PD-010):
+- Subject line: "Trening <A/B> – <dzień> <DD.MM>".
+- One numbered line per exercise, in plan order:
+  "<n>. <Exercise> – <sets> × <target reps> @ <weight> (<range>), przerwa <rest>"
+  - <target reps> is ONE concrete number per set for this session (what to aim for), <range> is the card's rep range.
+  - Mark changes vs the last session of that exercise right next to the number they apply to: "(+1)" after reps,
+    "(+2,5 kg)" / "(−5 kg)" after weight, "(=)" if unchanged. Add a very short reason in brackets only if not obvious
+    (e.g. "po przerwie").
+  - The warm-up goes on the line of the exercise it belongs to: "rozgrzewka: 50 kg × 5" (only for compounds, PD-008).
+- Sunday: the 5–10 min muscle-up technique block as point 0, and mark the superset on the pull-up/dip lines.
+- One short line at the end: how to read the range ("Cel = tyle powtórzeń w każdej serii, z 1–2 w zapasie. Gdy we wszystkich seriach dojdziesz do górnej granicy zakresu, następnym razem dokładamy ciężar.").
+- No notes about sports, data uploads, tool logs or technical details. (If there is no new Hevy data, keep targets unchanged and put "(=)".)
+
 ```
