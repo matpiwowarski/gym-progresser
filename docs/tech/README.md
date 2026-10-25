@@ -1,8 +1,8 @@
-# Przestrzeń techniczna
+# Technical space
 
-Tu trzymamy **jak** budujemy aplikację.
+This is where we keep **how** we build the app.
 
-- [`architecture.md`](architecture.md): moduły, przepływ danych, granice odpowiedzialności.
-- [`conventions.md`](conventions.md): zasady programistyczne projektu.
-- [`adr/`](adr/): Architecture Decision Records, jedna decyzja na plik, numerowane `XXXX-tytul.md`
-  (szablon: `adr/0000-template.md`). ADR ze statusem „proponowana” czeka na akceptację Mateusza.
+- [`architecture.md`](architecture.md): modules, data flow, boundaries of responsibility.
+- [`conventions.md`](conventions.md): engineering conventions for the project.
+- [`adr/`](adr/): Architecture Decision Records, one decision per file, numbered `XXXX-title.md`
+  (template: `adr/0000-template.md`). An ADR with status "proposed" awaits Mateusz's approval.

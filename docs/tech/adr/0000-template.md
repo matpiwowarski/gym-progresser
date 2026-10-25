@@ -1,10 +1,10 @@
-# ADR-XXXX: <tytuł>
+# ADR-XXXX: <title>
 
-- Data: RRRR-MM-DD
-- Status: proponowana | przyjęta | odrzucona | zastąpiona przez ADR-YYYY
-- Wymagania: R-xx
+- Date: YYYY-MM-DD
+- Status: proposed | accepted | rejected | superseded by ADR-YYYY
+- Requirements: R-xx
 
-## Kontekst
-## Rozważane opcje
-## Decyzja
-## Konsekwencje
+## Context
+## Options considered
+## Decision
+## Consequences

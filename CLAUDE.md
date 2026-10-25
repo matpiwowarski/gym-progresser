@@ -1,31 +1,31 @@
 # CLAUDE.md
 
-Instrukcje dla Claude Code pracującego w tym repozytorium.
+Instructions for Claude Code working in this repository.
 
-## Kontekst
-gym-progresser to **lokalna** aplikacja webowa planująca kolejny trening siłowy na podstawie historii
-z plików CSV, planu treningowego i wiedzy o progresji. Właściciel: Mateusz, pisze po polsku.
-Pełne wymagania: `docs/product/requirements.md`.
+## Context
+gym-progresser is a **local** web app that plans the next strength workout from CSV history,
+a training plan and progression knowledge. Owner: Mateusz. Full requirements: `docs/product/requirements.md`.
 
-## Gdzie co zapisywać
-- Wymaganie, zmiana zakresu, decyzja „co ma robić aplikacja” → `docs/product/` (wymagania, `decisions/PD-XXX-*.md`).
-- Decyzja „jak to zbudować” (stack, format danych, algorytm) → `docs/tech/adr/XXXX-*.md` (skill `record-decision`).
-- Zasady kodu → `docs/tech/conventions.md`. Architektura → `docs/tech/architecture.md`.
-- Wiedza o ćwiczeniach → `gym-researcher/exercises/<slug>.md` (agent `gym-researcher`, skill `research-exercise`).
-- Nierozstrzygnięte kwestie → `docs/product/open-questions.md`. Nie zgaduj, dopisz pytanie.
+## Where things go
+- A requirement, scope change, or "what the app should do" decision → `docs/product/` (requirements, `decisions/PD-XXX-*.md`).
+- A "how we build it" decision (stack, data format, algorithm) → `docs/tech/adr/XXXX-*.md` (skill `record-decision`).
+- Engineering rules → `docs/tech/conventions.md`. Architecture → `docs/tech/architecture.md`.
+- Exercise knowledge → `gym-researcher/exercises/<slug>.md` (agent `gym-researcher`, skill `research-exercise`).
+- Unresolved issues → `docs/product/open-questions.md`. Do not guess; add a question.
 
-## Twarde zasady
-1. **`data/raw/` jest tylko do dopisywania.** Nowy CSV dodajesz jako nowy plik, istniejących nie edytujesz
-   ani nie usuwasz. Pilnuje tego hook `.claude/hooks/protect_raw_data.py`.
-2. Wszystko, co w `data/processed/`, musi dać się odtworzyć z `data/raw/` jednym poleceniem.
-3. Aplikacja działa wyłącznie lokalnie: żadnych zewnętrznych usług w runtime, żadnego wysyłania danych treningowych.
-4. Zalecenia progresji muszą mieć uzasadnienie: dane historyczne + źródło z `gym-researcher/` (z linkiem).
-5. **Jeden główny branch `main`, bez PR-ów.** Gdy fragment pracy jest gotowy: od razu commit i push na `main`,
-   bez pytania o zgodę, i pracuj dalej. Commituj małymi porcjami, jak najczęściej.
-6. Dokumentacja po polsku; kod, identyfikatory i komunikaty commitów po angielsku.
+## Hard rules
+1. **`data/raw/` is append-only.** A new CSV is added as a new file; existing files are never edited or deleted.
+   Enforced by the hook `.claude/hooks/protect_raw_data.py`.
+2. Everything in `data/processed/` must be reproducible from `data/raw/` with a single command.
+3. The app runs locally only: no external services at runtime, training data never leaves the machine.
+4. Progression recommendations must be justified: historical data + a source from `gym-researcher/` (with a link).
+5. **One main branch `main`, no PRs.** When a piece of work is ready: commit and push to `main` right away,
+   without asking for approval, and keep working. Commit in small chunks, as often as possible.
+6. **Everything in the repo is in English**: code, identifiers, commit messages and all documentation.
+   (Conversations with Mateusz may be in Polish.)
 
 ## Skills
-- `import-training-csv`: przyjęcie nowego pliku CSV z treningu.
-- `plan-next-workout`: zaplanowanie kolejnego treningu.
-- `research-exercise`: zbudowanie/odświeżenie karty ćwiczenia w `gym-researcher/`.
-- `record-decision`: zapis decyzji produktowej (PD) lub technicznej (ADR).
+- `import-training-csv`: ingest a new training CSV file.
+- `plan-next-workout`: plan the next workout.
+- `research-exercise`: create/refresh an exercise card in `gym-researcher/`.
+- `record-decision`: record a product (PD) or technical (ADR) decision.

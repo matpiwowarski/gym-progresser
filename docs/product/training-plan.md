@@ -1,13 +1,13 @@
-# Plan treningowy
+# Training plan
 
-> Do uzupełnienia: Mateusz poda plan na środę i na niedzielę (Q-02).
+> To be filled in: Mateusz will provide the Wednesday and Sunday plans (Q-02).
 
-## Trening A („środa”)
-| Ćwiczenie | Serie | Zakres powtórzeń | Progresujemy? | Uwagi |
+## Workout A ("Wednesday")
+| Exercise | Sets | Rep range | Progress? | Notes |
 |---|---|---|---|---|
 
-## Trening B („niedziela”)
-| Ćwiczenie | Serie | Zakres powtórzeń | Progresujemy? | Uwagi |
+## Workout B ("Sunday")
+| Exercise | Sets | Rep range | Progress? | Notes |
 |---|---|---|---|---|
 
-Wersja maszynowa (używana przez aplikację) powstanie w `data/plans/` po ustaleniu formatu.
+A machine-readable version (used by the app) will live in `data/plans/` once the format is agreed.

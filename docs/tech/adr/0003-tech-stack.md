@@ -1,20 +1,20 @@
-# ADR-0003: Stack technologiczny
+# ADR-0003: Technology stack
 
-- Data: 2026-10-25
-- Status: **proponowana**, czeka na akceptację Mateusza i na pierwszy plik CSV
-- Wymagania: R-03, R-05, R-12
+- Date: 2026-10-25
+- Status: **proposed**, awaiting Mateusz's approval
+- Requirements: R-03, R-05, R-12
 
-## Kontekst
-Aplikacja lokalna, jeden użytkownik, mały wolumen danych (2 treningi tygodniowo to ~100 sesji rocznie).
-Potrzebne: parsowanie CSV, czysta logika domenowa, wykresy, łatwe uruchomienie jednym poleceniem.
+## Context
+Local app, single user, small data volume (2 workouts a week is ~100 sessions a year).
+Needed: CSV parsing, pure domain logic, charts, easy start with a single command.
 
-## Rozważane opcje
-| Opcja | Plusy | Minusy |
+## Options considered
+| Option | Pros | Cons |
 |---|---|---|
-| A. TypeScript: Vite + React, importer jako skrypt Node, dane w JSON | Jeden język wszędzie, bogate wykresy, brak serwera bazy | JSON przy dużych danych mniej wygodny (tu nieistotne) |
-| B. TypeScript + SQLite (lokalny serwer Node) | Zapytania SQL, łatwe agregacje | Dodatkowy proces i schemat bazy |
-| C. Python: Streamlit + pandas + SQLite | Bardzo szybki prototyp analityczny | Mniejsza kontrola nad UI, osobny ekosystem |
+| A. TypeScript: Vite + React, importer as a Node script, data in JSON | One language everywhere, rich charting, no database server | JSON is less convenient for large data (irrelevant here) |
+| B. TypeScript + SQLite (local Node server) | SQL queries, easy aggregations | Extra process and a database schema |
+| C. Python: Streamlit + pandas + SQLite | Very fast analytical prototype | Less control over the UI, separate ecosystem |
 
-## Propozycja
-Opcja A na start (wolumen danych jest mały, JSON w `data/processed/` jest czytelny i diffowalny w git),
-z możliwością przejścia na SQLite, jeśli pojawi się potrzeba. Ostateczna decyzja po akceptacji.
+## Proposal
+Option A to start with (the data volume is small, JSON in `data/processed/` is readable and diffable in git),
+with the option to move to SQLite if the need arises. Final decision after approval.

@@ -1,10 +1,10 @@
-# Przestrzeń produktowa
+# Product space
 
-Tu trzymamy **co** aplikacja ma robić i **dlaczego**.
+This is where we keep **what** the app should do and **why**.
 
-- [`requirements.md`](requirements.md): wymagania (źródło prawdy o zakresie).
-- [`open-questions.md`](open-questions.md): pytania, na które czekamy na odpowiedź.
-- [`decisions/`](decisions/): decyzje produktowe `PD-XXX`, jedna decyzja na plik (szablon: `decisions/PD-000-template.md`).
-- [`training-plan.md`](training-plan.md): mój plan treningowy (środa / niedziela).
+- [`requirements.md`](requirements.md): requirements (source of truth for scope).
+- [`open-questions.md`](open-questions.md): questions awaiting an answer.
+- [`decisions/`](decisions/): product decisions `PD-XXX`, one decision per file (template: `decisions/PD-000-template.md`).
+- [`training-plan.md`](training-plan.md): my training plan (Wednesday / Sunday).
 
-Zmiana wymagania = edycja `requirements.md` + nowa decyzja PD, jeśli zmienia coś wcześniej ustalonego.
+Changing a requirement = edit `requirements.md` + a new PD if it changes something previously agreed.

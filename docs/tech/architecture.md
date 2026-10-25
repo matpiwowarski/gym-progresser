@@ -1,28 +1,28 @@
-# Architektura (szkic)
+# Architecture (draft)
 
-Status: szkic do akceptacji. Stack nie jest jeszcze wybrany (ADR-0003, proponowana).
+Status: draft pending approval. The stack is not chosen yet (ADR-0003, proposed).
 
-## Przepływ danych
+## Data flow
 
 ```
-data/raw/*.csv  ──import──▶  data/processed/  ──▶  domena (analiza, anomalie, planowanie)  ──▶  UI (dashboard)
- (źródło prawdy)            (znormalizowane,                    ▲
-                             odtwarzalne)        data/plans/ ───┤  (plan A/B)
-                                                 gym-researcher/exercises/ ─┘  (zakresy powtórzeń, reguły progresji)
+data/raw/*.csv  ──import──▶  data/processed/  ──▶  domain (analysis, anomalies, planning)  ──▶  UI (dashboard)
+ (source of truth)          (normalized,                        ▲
+                             reproducible)       data/plans/ ───┤  (plan A/B)
+                                                 gym-researcher/exercises/ ─┘  (rep ranges, progression rules)
 ```
 
-## Moduły
+## Modules
 
-| Moduł | Odpowiedzialność | Wymagania |
+| Module | Responsibility | Requirements |
 |---|---|---|
-| `importer` | Parsuje CSV (adapter per format źródłowy), normalizuje jednostki i nazwy ćwiczeń, zapisuje do `data/processed/`. Idempotentny. | R-04, R-05 |
-| `exercise-catalog` | Słownik ćwiczeń: kanoniczny identyfikator + aliasy z CSV + powiązanie z kartą w `gym-researcher/`. | R-07, R-09 |
-| `anomaly-detector` | Porównuje sesję z historią ćwiczenia (np. odchylenie od mediany e1RM z ostatnich N sesji), oznacza sesje/serie jako anomalie z podejrzeniem „inna siłownia/maszyna”. | R-10, R-11 |
-| `progression-engine` | Dla każdego ćwiczenia z planu wylicza cel na kolejny trening (ciężar × serie × powtórzenia) z historii bez anomalii i reguł z karty ćwiczenia. Zwraca uzasadnienie. | R-01, R-02, R-08 |
-| `scheduler` | Wybiera, który plan (A/B) jest następny na podstawie ostatniej sesji, a nie dnia tygodnia. | R-06, R-08 |
-| `dashboard` (UI) | Lokalny interfejs: następny trening, wykresy postępu, lista anomalii. | R-12 |
-| `gym-researcher` | Baza wiedzy o ćwiczeniach (Markdown + ustrukturyzowany nagłówek), tworzona offline przez agenta. | R-09 |
+| `importer` | Parses CSV (one adapter per source format), normalizes units and exercise names, writes to `data/processed/`. Idempotent. | R-04, R-05 |
+| `exercise-catalog` | Exercise dictionary: canonical identifier + CSV aliases + link to the card in `gym-researcher/`. | R-07, R-09 |
+| `anomaly-detector` | Compares a session with the exercise history (e.g. deviation from the median e1RM of the last N sessions) and flags sessions/sets as anomalies suspected to be a "different gym/machine". | R-10, R-11 |
+| `progression-engine` | For each exercise in the plan, computes the target for the next workout (weight × sets × reps) from anomaly-free history and the rules on the exercise card. Returns a justification. | R-01, R-02, R-08 |
+| `scheduler` | Picks which plan (A/B) comes next based on the last session, not the day of the week. | R-06, R-08 |
+| `dashboard` (UI) | Local interface: next workout, progress charts, list of anomalies. | R-12 |
+| `gym-researcher` | Exercise knowledge base (Markdown + a structured block), built offline by an agent. | R-09 |
 
-## Zasada kluczowa
-Logika domenowa (`anomaly-detector`, `progression-engine`, `scheduler`) to czyste funkcje bez I/O,
-testowane jednostkowo na danych z prawdziwych CSV. UI i importer to cienkie warstwy wokół nich.
+## Key principle
+Domain logic (`anomaly-detector`, `progression-engine`, `scheduler`) is pure functions with no I/O,
+unit-tested on data from real CSVs. The UI and importer are thin layers around them.

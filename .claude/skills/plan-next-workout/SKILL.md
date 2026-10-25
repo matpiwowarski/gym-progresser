@@ -1,12 +1,12 @@
 ---
 name: plan-next-workout
-description: Zaplanuj kolejny trening Mateusza (plan A/B, ciężary, serie, powtórzenia) na podstawie historii i kart gym-researcher. Używaj, gdy Mateusz pyta, co robić na następnym treningu.
+description: Plan Mateusz's next workout (plan A/B, weights, sets, reps) from his history and the gym-researcher cards. Use when Mateusz asks what to do in the next workout.
 ---
 
-1. Ustal, który plan jest następny (A „środa” / B „niedziela”) na podstawie **ostatniej sesji**, nie dnia tygodnia (R-06, R-08).
-2. Dla każdego ćwiczenia z planu (`docs/product/training-plan.md` / `data/plans/`):
-   - weź historię z `data/processed/` z pominięciem sesji oznaczonych jako anomalie,
-   - zastosuj blok `progression` z `gym-researcher/exercises/<slug>.md`,
-   - wylicz cel: ciężar × serie × powtórzenia, z zaokrągleniem do dostępnego kroku obciążenia.
-3. Dla każdego celu podaj jednozdaniowe uzasadnienie (co się stało ostatnio, jaka reguła zadziałała).
-4. Gdy aplikacja jest gotowa, wynik musi zgadzać się z jej `progression-engine`; rozbieżność to błąd do zgłoszenia.
+1. Determine which plan comes next (A "Wednesday" / B "Sunday") from the **last session**, not the day of the week (R-06, R-08).
+2. For each exercise in the plan (`docs/product/training-plan.md` / `data/plans/`):
+   - take the history from `data/processed/`, skipping sessions flagged as anomalies,
+   - apply the `progression` block from `gym-researcher/exercises/<slug>.md`,
+   - compute the target: weight × sets × reps, rounded to the available load increment.
+3. Give a one-sentence justification for each target (what happened last time, which rule applied).
+4. Once the app exists, the result must match its `progression-engine`; a mismatch is a bug to report.

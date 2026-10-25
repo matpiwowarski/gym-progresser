@@ -1,38 +1,38 @@
-# Wymagania: gym-progresser
+# Requirements: gym-progresser
 
-Źródło: opis Mateusza z 2026-10-25. Identyfikatory (R-xx) są stałe, żeby można się do nich odwoływać w kodzie i ADR.
+Source: Mateusz's description from 2026-10-25. IDs (R-xx) are stable so code and ADRs can reference them.
 
-## Cel
-**R-01.** Najważniejszy cel: pomóc mi progresować, czyli z tygodnia na tydzień podnosić coraz większe
-ciężary w możliwie optymalny sposób.
-**R-02.** Zalecenia opierają się na dwóch wejściach: moich danych historycznych oraz wiedzy z internetu
-o tym, jak progresować (zebranej przez `gym-researcher`).
+## Goal
+**R-01.** The primary goal: help me progress, i.e. lift heavier weights week after week in the most optimal way.
+**R-02.** Recommendations are based on two inputs: my historical data and knowledge from the internet
+about how to progress (collected by `gym-researcher`).
 
-## Środowisko
-**R-03.** Aplikacja webowa działa **wyłącznie lokalnie** (na moim komputerze), bez kont i bez chmury.
+## Environment
+**R-03.** The web app runs **locally only** (on my computer), with no accounts and no cloud.
 
-## Dane
-**R-04.** Co jakiś czas wrzucam pliki `.csv` z treningów. Surowe pliki są przechowywane w repo jako
-**źródło prawdy** i nigdy nie są nadpisywane.
-**R-05.** Dane z CSV mogą być przetransportowane do bazy danych, plików JSON lub innej postaci, jeśli
-dzięki temu aplikacja działa szybciej/lepiej. Postać przetworzona musi dać się odtworzyć z surowych CSV.
+## Data
+**R-04.** From time to time I upload training `.csv` files. The raw files are stored in the repo as the
+**source of truth** and are never overwritten.
+**R-05.** CSV data may be transformed into a database, JSON files or another form if that makes the app
+faster/better. The processed form must be reproducible from the raw CSVs.
 
-## Plan treningowy
-**R-06.** Trenuję 2 razy w tygodniu, zwykle w środę i niedzielę, ale bywają inne dni.
-**R-07.** Mam osobny plan na „środę” i osobny na „niedzielę”. Plan określa, w jakich ćwiczeniach chcę progresować.
-**R-08.** Aplikacja planuje **kolejny trening**: dobiera właściwy plan (A/B) i podaje docelowe ciężary,
-serie i powtórzenia dla każdego ćwiczenia. Dzień tygodnia nie może być sztywnym kluczem (patrz R-06).
+## Training plan
+**R-06.** I train twice a week, usually on Wednesday and Sunday, but sometimes on other days.
+**R-07.** I have a separate plan for "Wednesday" and a separate plan for "Sunday". The plan defines which
+exercises I want to progress in.
+**R-08.** The app plans the **next workout**: it picks the right plan (A/B) and gives target weights,
+sets and reps for every exercise. The day of the week must not be a hard key (see R-06).
 
 ## gym-researcher
-**R-09.** Osobny moduł `gym-researcher` jest specjalistą od każdego ćwiczenia, które wykonuję. Dla każdego ćwiczenia:
-- jak je wykonywać technicznie,
-- jakie są alternatywy,
-- **najważniejsze:** ile optymalnie robić powtórzeń i jak progresować.
+**R-09.** A separate `gym-researcher` module is an expert on every exercise I do. For each exercise:
+- how to perform it technically,
+- what the alternatives are,
+- **most importantly:** the optimal number of reps and how to progress.
 
-## Anomalie
-**R-10.** Aplikacja wykrywa anomalie: wyniki dużo większe lub dużo mniejsze niż zwykle.
-**R-11.** Taka anomalia prawdopodobnie oznacza inną siłownię lub inną maszynę z innym przelicznikiem.
-Anomalie nie powinny psuć planowania progresji (nie mogą być traktowane jak zwykły postęp lub regres).
+## Anomalies
+**R-10.** The app detects anomalies: results much higher or much lower than usual.
+**R-11.** Such an anomaly most likely means a different gym or a different machine with a different
+weight scale. Anomalies must not distort progression planning (they must not be treated as normal progress or regression).
 
-## Śledzenie rozwoju
-**R-12.** Dashboard pokazuje rozwój w czasie (ciężary, objętość, rekordy) dla ćwiczeń z planu.
+## Progress tracking
+**R-12.** The dashboard shows progress over time (weights, volume, records) for exercises in the plan.

@@ -1,11 +1,11 @@
 ---
 name: record-decision
-description: Zapisz decyzję produktową (PD) lub techniczną (ADR) w repo. Używaj, gdy z Mateuszem ustalono coś, co zmienia zakres, architekturę, format danych, algorytm lub zasady projektu.
+description: Record a product (PD) or technical (ADR) decision in the repo. Use when something agreed with Mateusz changes scope, architecture, data format, an algorithm or project rules.
 ---
 
-1. Produkt („co i dlaczego”) → `docs/product/decisions/PD-XXX-<slug>.md`; technika („jak”) → `docs/tech/adr/XXXX-<slug>.md`.
-   Numer = najwyższy istniejący + 1. Użyj szablonu z danego katalogu.
-2. Powiąż z wymaganiami (`R-xx`). Jeśli decyzja zmienia wymaganie, zaktualizuj też `docs/product/requirements.md`.
-3. Przyjętych decyzji nie edytuj; nowa decyzja ustawia starej status „zastąpiona przez …”.
-4. Zamknij powiązane pytanie w `docs/product/open-questions.md`.
-5. Commit i push na `main`.
+1. Product ("what and why") → `docs/product/decisions/PD-XXX-<slug>.md`; technical ("how") → `docs/tech/adr/XXXX-<slug>.md`.
+   Number = highest existing + 1. Use the template in that directory.
+2. Link to requirements (`R-xx`). If the decision changes a requirement, update `docs/product/requirements.md` too.
+3. Do not edit accepted decisions; a new decision sets the old one's status to "superseded by …".
+4. Close the related question in `docs/product/open-questions.md`.
+5. Commit and push to `main`.

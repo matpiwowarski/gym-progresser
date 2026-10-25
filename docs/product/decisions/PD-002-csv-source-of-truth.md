@@ -1,15 +1,15 @@
-# PD-002: Surowe CSV są źródłem prawdy
+# PD-002: Raw CSVs are the source of truth
 
-- Data: 2026-10-25
-- Status: przyjęta
-- Wymagania: R-04, R-05
+- Date: 2026-10-25
+- Status: accepted
+- Requirements: R-04, R-05
 
-## Kontekst
-Pliki CSV będą dochodzić co jakiś czas. Potrzebujemy też szybkiej postaci do pracy aplikacji.
+## Context
+CSV files will arrive from time to time. We also need a fast representation for the app to work with.
 
-## Decyzja
-Każdy CSV trafia bez zmian do `data/raw/` i nigdy nie jest edytowany ani usuwany. Wszelkie postaci
-pochodne (JSON/baza) lądują w `data/processed/` i są w pełni odtwarzalne z `data/raw/`.
+## Decision
+Every CSV goes unchanged into `data/raw/` and is never edited or deleted. All derived forms
+(JSON/database) live in `data/processed/` and are fully reproducible from `data/raw/`.
 
-## Konsekwencje
-Błąd w parserze zawsze da się naprawić i przeliczyć dane od nowa. Format pochodny wybiera ADR (patrz `docs/tech/adr/`).
+## Consequences
+A parser bug can always be fixed and the data recomputed from scratch. The derived format is chosen by an ADR (see `docs/tech/adr/`).

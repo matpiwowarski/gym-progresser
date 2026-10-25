@@ -1,14 +1,14 @@
 # gym-researcher
 
-Moduł-ekspert od ćwiczeń (R-09). Dla każdego ćwiczenia z planu treningowego trzyma kartę z:
-techniką, alternatywami, optymalnym zakresem powtórzeń i regułami progresji.
+Exercise expert module (R-09). For every exercise in the training plan it keeps a card with:
+technique, alternatives, the optimal rep range and progression rules.
 
-- Karty: `exercises/<slug>.md`, szablon: [`exercises/_template.md`](exercises/_template.md).
-- Tworzy je agent Claude `gym-researcher` (`.claude/agents/gym-researcher.md`) przez skill `research-exercise`.
-- Wiedza jest zbierana offline i zapisywana w repo; aplikacja działa lokalnie i czyta blok `progression` z kart (R-02, R-03).
+- Cards: `exercises/<slug>.md`, template: [`exercises/_template.md`](exercises/_template.md).
+- They are created by the Claude agent `gym-researcher` (`.claude/agents/gym-researcher.md`) via the `research-exercise` skill.
+- Knowledge is collected offline and stored in the repo; the app runs locally and reads the `progression` block from the cards (R-02, R-03).
 
-## Domyślne podejście do progresji (do potwierdzenia w kartach)
-Punkt wyjścia: **podwójna progresja**. Pracujesz w zakresie powtórzeń (np. 6–10); gdy we wszystkich seriach
-osiągniesz górę zakresu przy zadanym zapasie (RIR), ciężar rośnie o najmniejszy dostępny krok, a powtórzenia
-wracają do dołu zakresu. Brak postępu przez kilka sesji z rzędu uruchamia regułę „zastój” (np. deload).
-Konkretne liczby ustala karta danego ćwiczenia.
+## Default progression approach (to be confirmed per card)
+Starting point: **double progression**. You work within a rep range (e.g. 6–10); once all sets reach
+the top of the range at the target reserve (RIR), the weight goes up by the smallest available increment and reps
+go back to the bottom of the range. No progress for several sessions in a row triggers the "stall" rule (e.g. a deload).
+The exact numbers are set by each exercise's card.

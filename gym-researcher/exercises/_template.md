@@ -1,17 +1,17 @@
-# <Nazwa ćwiczenia>
+# <Exercise name>
 
 - slug: `<slug>`
-- aliasy w CSV: <nazwy, pod którymi ćwiczenie występuje w eksportach>
-- ostatnia aktualizacja: RRRR-MM-DD
+- CSV aliases: <names under which the exercise appears in exports>
+- last updated: YYYY-MM-DD
 
-## Technika
-## Najczęstsze błędy
-## Alternatywy
-| Alternatywa | Kiedy wybrać |
+## Technique
+## Common mistakes
+## Alternatives
+| Alternative | When to choose it |
 |---|---|
 
-## Zakres powtórzeń i intensywność
-## Progresja
+## Rep range and intensity
+## Progression
 
 ```yaml
 progression:
@@ -19,10 +19,10 @@ progression:
   rep_range: [6, 10]
   sets: 3
   target_rir: 2
-  increment_kg: 2.5            # najmniejszy sensowny krok
-  stall_sessions: 3            # po ilu sesjach bez postępu reagujemy
+  increment_kg: 2.5            # smallest sensible increment
+  stall_sessions: 3            # sessions without progress before reacting
   on_stall: deload_10_percent
 ```
 
-## Uwagi o sprzęcie i anomaliach
-## Źródła
+## Equipment and anomaly notes
+## Sources

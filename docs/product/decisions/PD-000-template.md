@@ -1,9 +1,9 @@
-# PD-XXX: <tytuł>
+# PD-XXX: <title>
 
-- Data: RRRR-MM-DD
-- Status: proponowana | przyjęta | zastąpiona przez PD-YYY
-- Wymagania: R-xx
+- Date: YYYY-MM-DD
+- Status: proposed | accepted | superseded by PD-YYY
+- Requirements: R-xx
 
-## Kontekst
-## Decyzja
-## Konsekwencje
+## Context
+## Decision
+## Consequences

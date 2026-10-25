@@ -1,15 +1,15 @@
-# Otwarte pytania
+# Open questions
 
-Rozstrzygnięte: Q-01 (format CSV: eksport z Hevy, opis w `data/README.md`).
+Once a question is resolved, move the answer into `requirements.md` or a PD decision and remove it from here.
 
-Gdy pytanie zostanie rozstrzygnięte, przenieś odpowiedź do `requirements.md` lub do decyzji PD i usuń je stąd.
+Resolved: Q-01 (CSV format: Hevy export, described in `data/README.md`).
 
-| # | Pytanie | Dotyczy | Status |
+| # | Question | Relates to | Status |
 |---|---|---|---|
-| Q-02 | Treść planu na środę i na niedzielę: ćwiczenia, serie, zakresy powtórzeń | R-07 | otwarte |
-| Q-03 | Jak oznaczać inną siłownię/maszynę: tylko automatyczne wykrywanie, czy też ręczne potwierdzenie i przypisanie „lokalizacji”? | R-10, R-11 | otwarte |
-| Q-04 | Czy aplikacja ma uwzględniać subiektywne odczucia (RPE/RIR, samopoczucie), jeśli CSV ich nie zawiera? | R-08 | otwarte |
-| Q-05 | Jak duże skoki ciężaru są dostępne (talerze 1,25 kg, krok maszyny 5 kg itd.)? | R-08 | otwarte |
-| Q-06 | Jak wiedza z internetu trafia do aplikacji: karty ćwiczeń przygotowane przez Claude w repo (offline), czy aplikacja ma sama coś pobierać? Domyślnie zakładamy to pierwsze ze względu na R-03. | R-02, R-09 | otwarte |
-| Q-07 | Pierwszy CSV przyszedł przez czat (Claude zapisuje do `data/raw/`). Czy aplikacja ma mieć też własny przycisk importu? | R-04 | otwarte |
-| Q-08 | Treningi poza planem („Szybki trening”, „Evening workout”, z trenerem): liczyć do progresji normalnie, czy osobno? | R-08 | otwarte |
+| Q-02 | Contents of the Wednesday and Sunday plans: exercises, sets, rep ranges | R-07 | open |
+| Q-03 | How to mark a different gym/machine: automatic detection only, or also manual confirmation and assigning a "location"? | R-10, R-11 | open |
+| Q-04 | Should the app account for subjective feedback (RPE/RIR, how I felt) if the CSV doesn't contain it? (RPE is empty in the Hevy export so far.) | R-08 | open |
+| Q-05 | What weight increments are available (1.25 kg plates, 5 kg machine steps, etc.)? | R-08 | open |
+| Q-06 | How does internet knowledge get into the app: exercise cards prepared by Claude in the repo (offline), or should the app fetch anything itself? Default assumption is the former, because of R-03. | R-02, R-09 | open |
+| Q-07 | The first CSV arrived via chat (Claude saves it to `data/raw/`). Should the app also have its own import button? | R-04 | open |
+| Q-08 | Off-plan sessions ("Szybki trening", "Evening workout", with a trainer): count them towards progression normally, or separately? | R-08 | open |

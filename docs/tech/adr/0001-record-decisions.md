@@ -1,14 +1,14 @@
-# ADR-0001: Decyzje zapisujemy jako ADR w repo
+# ADR-0001: Record decisions as ADRs in the repo
 
-- Data: 2026-10-25
-- Status: przyjęta
+- Date: 2026-10-25
+- Status: accepted
 
-## Kontekst
-Projekt prowadzimy w wielu sesjach z Claude. Bez zapisu decyzji kontekst ginie między sesjami.
+## Context
+The project is run across many sessions with Claude. Without written decisions, context gets lost between sessions.
 
-## Decyzja
-Decyzje techniczne → `docs/tech/adr/`, produktowe → `docs/product/decisions/`. Jedna decyzja na plik,
-numeracja rosnąca, decyzji się nie edytuje po przyjęciu, tylko zastępuje nową.
+## Decision
+Technical decisions → `docs/tech/adr/`, product decisions → `docs/product/decisions/`. One decision per file,
+increasing numbers; accepted decisions are not edited, only superseded by a new one.
 
-## Konsekwencje
-Każda nowa sesja czyta `CLAUDE.md` i odpowiednie ADR zamiast dopytywać o rzeczy już ustalone.
+## Consequences
+Every new session reads `CLAUDE.md` and the relevant ADRs instead of asking again about settled matters.

@@ -1,17 +1,17 @@
-# ADR-0002: Potok danych raw → processed
+# ADR-0002: Data pipeline raw → processed
 
-- Data: 2026-10-25
-- Status: przyjęta (zasada); format pochodny do ustalenia w ADR-0003
-- Wymagania: R-04, R-05, PD-002
+- Date: 2026-10-25
+- Status: accepted (principle); derived format to be decided in ADR-0003
+- Requirements: R-04, R-05, PD-002
 
-## Decyzja
-1. Surowy CSV trafia do `data/raw/` bez modyfikacji.
-2. Importer z adapterem dla danego formatu źródłowego normalizuje dane do wspólnego modelu
-   (sesja → ćwiczenie → seria: data, ćwiczenie, ciężar kg, powtórzenia, opcjonalnie RPE/notatki).
-3. Wynik zapisujemy w `data/processed/`. Importer jest idempotentny: ponowne uruchomienie daje ten sam wynik,
-   duplikaty sesji z nakładających się eksportów są scalane.
-4. Oznaczenia anomalii i potwierdzenia użytkownika (np. „to była inna siłownia”) trzymamy osobno od danych
-   surowych, w pliku nadpisań, żeby przetrwały regenerację.
+## Decision
+1. A raw CSV goes into `data/raw/` unmodified.
+2. The importer, with an adapter for the given source format, normalizes data into a common model
+   (session → exercise → set: date, exercise, weight kg, reps, optional RPE/notes).
+3. The result is written to `data/processed/`. The importer is idempotent: rerunning it gives the same result,
+   and duplicate sessions from overlapping exports are merged.
+4. Anomaly flags and user confirmations (e.g. "this was a different gym") are stored separately from raw data,
+   in an overrides file, so they survive regeneration.
 
-## Konsekwencje
-Format źródłowy poznamy z pierwszego pliku (Q-01); dopiero wtedy powstanie adapter.
+## Consequences
+The first source format is Hevy (see `data/README.md`); the Hevy adapter is the first one to build.

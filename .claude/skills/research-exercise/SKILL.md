@@ -1,10 +1,10 @@
 ---
 name: research-exercise
-description: Utwórz lub odśwież kartę ćwiczenia w gym-researcher/exercises (technika, alternatywy, zakres powtórzeń, reguły progresji ze źródłami). Używaj dla nowych ćwiczeń z planu lub gdy progresja w ćwiczeniu utknęła.
+description: Create or refresh an exercise card in gym-researcher/exercises (technique, alternatives, rep range, sourced progression rules). Use for new exercises in the plan or when progression in an exercise has stalled.
 ---
 
-1. Ustal `slug` ćwiczenia i aliasy z CSV.
-2. Uruchom agenta `gym-researcher` z nazwą ćwiczenia, kontekstem (cel: progres ciężaru, 2 treningi/tydzień,
-   historia z `data/processed/` jeśli jest) i ścieżką karty.
-3. Sprawdź kartę: każda liczba ma źródło, blok `progression` jest poprawnym YAML zgodnym z szablonem.
-4. Commit i push na `main`.
+1. Determine the exercise `slug` and its CSV aliases.
+2. Run the `gym-researcher` agent with the exercise name, context (goal: weight progression, 2 workouts/week,
+   history from `data/processed/` if available) and the card path.
+3. Check the card: every number has a source, and the `progression` block is valid YAML matching the template.
+4. Commit and push to `main`.

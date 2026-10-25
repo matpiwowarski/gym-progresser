@@ -1,25 +1,25 @@
-# Zasady programistyczne
+# Engineering conventions
 
-## Ogólne
-- Kod, nazwy, commity i komentarze po angielsku. Dokumentacja w `docs/` po polsku.
-- Małe, celowe zmiany. Każda decyzja nietrywialna ma ADR.
-- Wymagania przywołujemy po identyfikatorze (`R-08`) w ADR, testach i opisach PR.
+## General
+- Everything in the repo is in English: code, identifiers, comments, commit messages and documentation.
+- Small, focused changes. Every non-trivial decision gets an ADR.
+- Reference requirements by ID (`R-08`) in ADRs, tests and commit messages.
 
-## Dane
-- `data/raw/` jest tylko do dopisywania; nazwa pliku: `RRRR-MM-DD_<źródło>.csv` (data eksportu).
-- `data/processed/` jest generowane; regeneracja jednym poleceniem (zostanie zdefiniowane z ADR-0003).
-- Jednostki wewnętrznie: kilogramy, liczby zmiennoprzecinkowe; daty w ISO 8601.
-- Ćwiczenia identyfikujemy kanonicznym `slug` (np. `barbell-bench-press`), aliasy z CSV mapujemy w katalogu.
+## Data
+- `data/raw/` is append-only; file name: `YYYY-MM-DD_<source>.csv` (export date).
+- `data/processed/` is generated; regenerated with a single command (to be defined with ADR-0003).
+- Internal units: kilograms as floating-point numbers; dates in ISO 8601.
+- Exercises are identified by a canonical `slug` (e.g. `barbell-bench-press`); CSV aliases are mapped in the catalog.
 
-## Logika domenowa
-- Czyste funkcje, deterministyczne, bez dostępu do plików/sieci/zegara (data „dziś” przekazywana parametrem).
-- Każda rekomendacja zwraca `reason` (dlaczego taki cel) i odniesienie do źródła wiedzy.
-- Progi anomalii i reguły progresji są konfigurowalne, nie zaszyte w kodzie.
+## Domain logic
+- Pure, deterministic functions with no file/network/clock access ("today" is passed as a parameter).
+- Every recommendation returns a `reason` (why this target) and a reference to the knowledge source.
+- Anomaly thresholds and progression rules are configurable, not hard-coded.
 
-## Testy
-- Testy jednostkowe dla importera, anomalii, progresji i harmonogramu.
-- Fixtures budujemy z prawdziwych (zanonimizowanych w razie potrzeby) fragmentów CSV z `data/raw/`.
+## Tests
+- Unit tests for the importer, anomaly detection, progression and scheduling.
+- Fixtures are built from real fragments of CSVs in `data/raw/`.
 
 ## Git
-- Jeden branch `main`, bez PR-ów i bez pytania o zgodę.
-- Każdy gotowy fragment: commit i push na `main` od razu. Małe, częste commity.
+- One branch, `main`; no PRs and no asking for approval.
+- Every finished piece of work: commit and push to `main` right away. Small, frequent commits.

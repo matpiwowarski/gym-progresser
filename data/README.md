@@ -1,28 +1,28 @@
-# Dane
+# Data
 
-| Katalog | Zawartość | Zasady |
+| Directory | Contents | Rules |
 |---|---|---|
-| `raw/` | Surowe pliki CSV z treningów: **źródło prawdy** (PD-002) | Tylko dopisywanie. Nazwa: `RRRR-MM-DD_<źródło>.csv` |
-| `processed/` | Dane znormalizowane dla aplikacji (ADR-0002) | Generowane, odtwarzalne z `raw/` |
-| `plans/` | Plan treningowy A/B w postaci maszynowej | Wersja ludzka: `docs/product/training-plan.md` |
+| `raw/` | Raw training CSV files: the **source of truth** (PD-002) | Append-only. Name: `YYYY-MM-DD_<source>.csv` |
+| `processed/` | Normalized data for the app (ADR-0002) | Generated, reproducible from `raw/` |
+| `plans/` | Workout plan A/B in machine-readable form | Human-readable version: `docs/product/training-plan.md` |
 
-## Formaty źródłowe
+## Source formats
 
-### Hevy (eksport „workouts.csv”)
-Pierwszy plik: `raw/2026-10-25_hevy.csv` (35 treningów, 2026-04-01 do 2026-10-25, 752 serie).
-Jeden wiersz = jedna seria. Eksport zawiera całą historię, więc kolejne pliki będą się nakładać (importer scala duplikaty).
+### Hevy ("workouts.csv" export)
+First file: `raw/2026-10-25_hevy.csv` (35 workouts, 2026-04-01 to 2026-10-25, 752 sets).
+One row = one set. The export contains the full history, so subsequent files will overlap (the importer merges duplicates).
 
-| Kolumna | Znaczenie | Uwagi |
+| Column | Meaning | Notes |
 |---|---|---|
-| `title` | nazwa treningu | „Środa”, „Niedziela”, ale też „Szybki trening”, „Evening workout 🏋️” itd. Nazwa ≠ dzień tygodnia (np. „Środa” we wtorek). |
-| `start_time`, `end_time` | początek/koniec treningu | format `Oct 25, 2026, 11:10 AM`, czas lokalny; `start_time` identyfikuje sesję |
-| `description` | opis treningu | dotąd puste |
-| `exercise_title` | nazwa ćwiczenia (Hevy, ang.) | warianty to osobne nazwy, np. `Pull Up`, `Pull Up (Weighted)`, `Pull Up (Band)` |
-| `superset_id` | id superserii | dotąd puste |
-| `exercise_notes` | notatka do ćwiczenia | np. „Skala KTW fabryka formy (nie wiem ile kg)”: sygnał innej siłowni/maszyny |
-| `set_index` | numer serii od 0 | |
-| `set_type` | typ serii | dotąd tylko `normal` (Hevy zna też `warmup`, `dropset`, `failure`) |
-| `weight_kg` | ciężar | puste przy masie ciała; przy `(Weighted)` to obciążenie dodatkowe; puste też w części serii `Pull Up (Weighted)` |
-| `reps` | powtórzenia | |
-| `distance_km`, `duration_seconds` | cardio | tylko `Stair Machine (Floors)` |
-| `rpe` | RPE | dotąd puste (Q-04) |
+| `title` | workout name | "Środa" (Wednesday), "Niedziela" (Sunday), but also "Szybki trening" (quick workout), "Evening workout 🏋️", etc. Name ≠ day of the week (e.g. "Środa" on a Tuesday). |
+| `start_time`, `end_time` | workout start/end | format `Oct 25, 2026, 11:10 AM`, local time; `start_time` identifies the session |
+| `description` | workout description | empty so far |
+| `exercise_title` | exercise name (Hevy, English) | variants are separate names, e.g. `Pull Up`, `Pull Up (Weighted)`, `Pull Up (Band)` |
+| `superset_id` | superset id | empty so far |
+| `exercise_notes` | exercise note | e.g. "Skala KTW fabryka formy (nie wiem ile kg)" (KTW Fabryka Formy gym scale, unknown kg): a signal of a different gym/machine |
+| `set_index` | set number from 0 | |
+| `set_type` | set type | only `normal` so far (Hevy also has `warmup`, `dropset`, `failure`) |
+| `weight_kg` | weight | empty for bodyweight; for `(Weighted)` it is the added load; also empty in some `Pull Up (Weighted)` sets |
+| `reps` | reps | |
+| `distance_km`, `duration_seconds` | cardio | only `Stair Machine (Floors)` |
+| `rpe` | RPE | empty so far (Q-04) |
