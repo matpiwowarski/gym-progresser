@@ -33,7 +33,7 @@
 |---|---|---|
 | Minimum | 6 | Fewer than 6 on the first working set: load too heavy, remove one increment |
 | Optimal range | 6–10 | Hevy target 5–10. Heavier sets (>60% 1RM) favour strength [S1], while growth is similar across wide loading zones [S2]; 6–10 gives both bench-relevant strength and chest/triceps size |
-| Maximum | 10 | All 4 sets at 10 reps at target RIR: add weight |
+| Maximum | 10 | All 3 sets at 10 reps at target RIR: add weight |
 | Target RIR | 2 (last set 1) | Near-failure gives little or no extra hypertrophy [S3b]; strength gains are driven mostly by load [S3] |
 
 - **Hypertrophy:** 6–12+ reps, 0–2 RIR [S2][S3b].
@@ -41,8 +41,8 @@
 - **Recommendation for Mateusz:** 6–10 reps at 2 RIR, straight sets.
 
 ## Progression
-Double progression on **straight sets** (same added load on all 4 sets; one bodyweight warm-up set not counted):
-1. Keep the load and add reps until **all 4 sets reach 10** at ~2 RIR.
+Double progression on **straight sets** (same added load on all 3 sets; one bodyweight warm-up set not counted):
+1. Keep the load and add reps until **all 3 sets reach 10** at ~2 RIR.
 2. Add **2.5 kg** and go back to ~6–7 reps. If only 5 kg plates are available (the log shows only 5 kg steps), add 5 kg.
 3. Rep and load progression give similar outcomes [S4], so added reps count as progress.
 4. **Stall:** 3 sessions with no extra rep/load: drop one increment and rebuild.
@@ -53,7 +53,7 @@ Double progression on **straight sets** (same added load on all 4 sets; one body
 progression:
   method: double_progression
   rep_range: [6, 10]
-  sets: 4
+  sets: 3                     # was 4, changed by PD-007
   target_rir: 2
   increment_kg: 2.5            # 5.0 if only 5 kg plates are available
   stall_sessions: 3
@@ -67,7 +67,7 @@ Source: `data/raw/2026-10-25_hevy.csv`: 9 sessions of `Chest Dip (Weighted)` (20
 - Always a ramp: e.g. 2026-07-19: bw×10, 10×8, 20×6, 15×8; latest 2026-10-25: **10×10, 15×6, 20×5, 20×5**.
 - Best sets: **+25 kg × 3** (2026-09-13), **+20 kg × 6** (07-19, 09-13), +15 kg × 8 (07-19), +10 kg × 10 (10-25). Bodyweight: **12 reps** (2026-08-15).
 - Trend: top sets stuck around +20 kg × 4–6 since July; 2026-10-25 had two sets at +20 kg (more volume at top load than before).
-- Suggested next session: **4 × +15 kg**, aim 6–10 (he has done 15×6–8); move to 17.5/20 kg once 4×10 is done.
+- Suggested next session: **3 × +15 kg**, aim 6–10 (he has done 15×6–8); move to 17.5/20 kg once 3×10 is done.
 
 ## Equipment and anomaly notes
 - Added load is exact, so gym/machine anomalies (R-11) mostly do not apply; bodyweight changes and bar width do. Narrow vs. wide dip stations change difficulty noticeably; note a different station in Hevy.
