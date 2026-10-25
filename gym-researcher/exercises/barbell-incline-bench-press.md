@@ -53,7 +53,7 @@ progression:
   increment_kg: 2.5
   stall_sessions: 3
   on_stall: deload_10_percent
-  plan_position: "B#4"
+  plan_position: "none (removed by PD-004)"
 ```
 
 ## Mateusz's history

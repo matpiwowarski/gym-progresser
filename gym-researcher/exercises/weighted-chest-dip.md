@@ -59,7 +59,7 @@ progression:
   stall_sessions: 3
   on_stall: drop_one_increment
   load_type: added_weight      # weight_kg = external load; empty = 0
-  plan_position: "B#2"
+  plan_position: "B#2b"
 ```
 
 ## Mateusz's history

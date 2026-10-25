@@ -52,7 +52,7 @@ progression:
   increment_kg: 2.5
   stall_sessions: 3
   on_stall: deload_10_percent
-  plan_position: "B#5"
+  plan_position: "B#4"
 ```
 
 ## Mateusz's history

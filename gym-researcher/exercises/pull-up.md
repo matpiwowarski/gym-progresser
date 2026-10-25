@@ -60,7 +60,7 @@ progression:
   stall_sessions: 3
   on_stall: band_assist_2_weeks
   load_type: bodyweight
-  plan_position: "B#1"
+  plan_position: "B#2a"
 ```
 
 ## Mateusz's history

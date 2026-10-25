@@ -95,7 +95,7 @@ progression:
   increment_kg: 2.5            # 1.25 if microplates are available (Q-05)
   stall_sessions: 3
   on_stall: deload_10_percent  # reset −10% and rebuild
-  plan_position: "A#1"
+  plan_position: "A#1, B#1"
   start_load_kg: 65            # next session 2026-10-28: 4 x 6 @ 65 kg
   set_structure: straight      # same load on all working sets; warm-ups logged separately
 ```

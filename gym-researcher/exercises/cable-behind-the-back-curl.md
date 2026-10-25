@@ -50,7 +50,7 @@ progression:
   increment_kg: 2.5            # use 1.25 if the gym has an add-on plate
   stall_sessions: 3
   on_stall: deload_10_percent
-  plan_position: "B#6"
+  plan_position: "B#5"
 ```
 
 ## Mateusz's history

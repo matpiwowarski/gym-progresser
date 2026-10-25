@@ -17,22 +17,25 @@ To be decided by `gym-researcher`: optimal rep range, maximum reps, and how to p
 | 2 | Pull Up (Weighted) | 4 | 5 | 3:00 |
 | 3 | Chest Fly (Machine) | 3 | 5–10 | 2:00 |
 | 4 | Single Arm Lateral Raise (Cable) | 3 | 10–15 | 1:30 |
-| 5 | Single Arm Triceps Pushdown (Cable) | 3 | 6–12 | 2:00 |
+| 5 | Single Arm Triceps Pushdown (Cable) | 3 | 6–12 | 1:30 |
 | 6 | Bicep Curl (Machine) | 3 | 6–12 | 1:30 |
 | 7 | Leg Press Horizontal (Machine) | 3 | 6–10 | 2:30 |
 
 ## Workout B ("Sunday", Hevy title "Niedziela")
+Order changed by PD-006 (bench first, pull-up + dip superset kept together).
+
 | # | Exercise (Hevy name) | Sets | Hevy reps | Rest | Notes |
 |---|---|---|---|---|---|
-| 1 | Pull Up | 4 | 5–6 | 2:00 | Hevy note: "Dynamic & high" (explosive, muscle-up oriented) |
-| 2 | Chest Dip (Weighted) | 4 | 5–10 | 3:00 | |
+| 0 | Muscle-up technique block | – | – | – | 5–10 min, replaces the general warm-up (PD-006) |
+| 1 | Bench Press (Barbell), volume day | 3 | 6–8 | 2:30 | ~90% of Wednesday's working load, RIR 2–3 (PD-004) |
+| 2a | Pull Up | 4 | 5–6 | superset | Hevy note: "Dynamic & high" (explosive, muscle-up oriented) |
+| 2b | Chest Dip (Weighted) | 4 | 5–10 | superset | Superset with 2a: ~1:30 after each exercise, ~3:00 between sets of the same exercise |
 | 3 | Iso-Lateral Row (Machine) | 3 | 8 | 2:00 | |
-| ~~4~~ | ~~Incline Bench Press (Barbell)~~ | ~~3~~ | ~~8–10~~ | ~~2:00~~ | **Replaced** (PD-004) |
-| 4 | Bench Press (Barbell), volume day | 3 | 6–8 | 2:30 | ~90% of Wednesday's working load, RIR 2–3 (PD-004) |
-| ~~5~~ | ~~Overhead Press (Barbell)~~ | ~~3~~ | ~~6–10~~ | ~~2:30~~ | **Removed** (PD-003) |
-| 5 | Lat Pulldown (Cable) | 3 | 8–10 | 2:00 | |
-| 6 | Behind the Back Curl (Cable) | 3 | 8–10 | 2:00 | |
-| 7 | Overhead Triceps Extension (Cable) | 3 | 6–12 | 2:00 | |
-| 8 | Rear Kick (Machine) | 3 | 12 | 1:30 | |
+| 4 | Lat Pulldown (Cable) | 3 | 8–10 | 2:00 | |
+| 5 | Behind the Back Curl (Cable) | 3 | 8–10 | 1:30 | single arm (PD-006) |
+| 6 | Overhead Triceps Extension (Cable) | 3 | 6–12 | 2:00 | |
+| 7 | Rear Kick (Machine) | 3 | 12 | 1:30 | |
+
+Removed: Incline Bench Press (Barbell) (PD-004), Overhead Press (Barbell) (PD-003).
 
 A machine-readable version (used by the app) will live in `data/plans/` once the format is agreed (ADR-0003).
