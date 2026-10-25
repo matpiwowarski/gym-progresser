@@ -12,3 +12,4 @@ Resolved: Q-01 (CSV format: Hevy export, described in `data/README.md`), Q-02 (p
 | Q-06 | How does internet knowledge get into the app: exercise cards prepared by Claude in the repo (offline), or should the app fetch anything itself? Default assumption is the former, because of R-03. | R-02, R-09 | open |
 | Q-07 | The first CSV arrived via chat (Claude saves it to `data/raw/`). Should the app also have its own import button? | R-04 | open |
 | Q-08 | Off-plan sessions ("Szybki trening", "Evening workout", with a trainer): count them towards progression normally, or separately? | R-08 | open |
+| Q-09 | Iso-Lateral Row (Machine): is the logged weight the total or per side? | R-08, R-12 | open |
