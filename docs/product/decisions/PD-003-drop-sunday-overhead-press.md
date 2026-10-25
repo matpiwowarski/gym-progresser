@@ -1,7 +1,7 @@
 # PD-003: Remove Overhead Press (Barbell) from the Sunday workout
 
 - Date: 2026-10-25
-- Status: accepted (Mateusz delegated the choice; easy to revert)
+- Status: accepted, confirmed by Mateusz on 2026-10-25 (also in light of R-18: football + 2x climbing per week)
 - Requirements: R-07, R-13, R-14
 
 ## Context

@@ -16,6 +16,11 @@ about how to progress (collected by `gym-researcher`).
 **R-05.** CSV data may be transformed into a database, JSON files or another form if that makes the app
 faster/better. The processed form must be reproducible from the raw CSVs.
 
+## Weekly context
+**R-18.** Besides the 2 gym workouts, every week Mateusz plays **football once**, goes **bouldering once** and does
+**rope climbing (longer routes) once**. Progression must account for this extra load: a lot of pulling, grip,
+forearm and biceps work (climbing) and leg/conditioning load (football). These activities are not in the CSV.
+
 ## Training plan
 **R-06.** I train twice a week, usually on Wednesday and Sunday, but sometimes on other days.
 **R-07.** I have a separate plan for "Wednesday" and a separate plan for "Sunday". The plan defines which

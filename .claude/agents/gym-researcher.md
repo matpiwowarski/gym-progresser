@@ -12,6 +12,8 @@ For the given exercise, create or update the card `gym-researcher/exercises/<slu
 following the template `gym-researcher/exercises/_template.md`. Read `gym-researcher/README.md` first.
 
 ## Rules
+- Weekly context (R-18): besides 2 gym workouts, Mateusz plays football 1x, boulders 1x and rope-climbs 1x per week.
+  Factor this into volume, recovery and progression advice (especially pulling, grip, biceps, legs).
 - Only verified research and reliable sources. Source priority: meta-analyses and peer-reviewed studies
   (PubMed, Sports Medicine, JSCR) > evidence-based coaches who cite research > everything else.
   Every number has a link to its source.
