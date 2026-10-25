@@ -24,6 +24,10 @@ a training plan and progression knowledge. Owner: Mateusz. Full requirements: `d
 6. **Everything in the repo is in English**: code, identifiers, commit messages and all documentation.
    (Conversations with Mateusz may be in Polish.)
 
+## Answering questions about an exercise
+When Mateusz asks about an exercise, answer from `gym-researcher/exercises/<slug>.md` (and `gym-researcher/methodology.md`).
+If the card is missing or does not cover the question, run the `research-exercise` skill and update the card first.
+
 ## Skills
 - `import-training-csv`: ingest a new training CSV file.
 - `plan-next-workout`: plan the next workout.

@@ -11,7 +11,15 @@
 |---|---|
 
 ## Rep range and intensity
-Optimal rep range for Mateusz's goal, maximum sensible reps per set, target RIR. Strength vs. hypertrophy notes.
+
+| | Reps per set | Why |
+|---|---|---|
+| Minimum | | below this: add no weight / reduce load |
+| Optimal range | | working range for Mateusz's goal |
+| Maximum | | at this point add weight |
+| Target RIR | | |
+
+Strength vs. hypertrophy notes.
 
 ## Progression
 When to add **reps** vs. when to add **weight**, the increment, and what to do on a stall or a bad day.
@@ -32,4 +40,8 @@ progression:
 Short analysis of this exercise in `data/raw/` (trend, best sets, stalls, suspected anomalies).
 
 ## Equipment and anomaly notes
+## Jeff Nippard's take
+What Jeff Nippard recommends for this exercise (with links), and whether the research agrees.
+
 ## Sources
+Research first (meta-analyses, studies), then coaches. Every entry with a link.

@@ -35,6 +35,10 @@ maximum reps and progression method (when to add weight vs. reps) come from `gym
 - what the alternatives are,
 - **most importantly:** the optimal number of reps and how to progress.
 
+**R-16.** gym-researcher keeps one local Markdown card per exercise with min / optimal / max reps and how to
+progress, so Claude can answer questions about any exercise from that file.
+**R-17.** Knowledge must come from verified research and reliable sources. Jeff Nippard is the preferred coach source.
+
 ## Anomalies
 **R-10.** The app detects anomalies: results much higher or much lower than usual.
 **R-11.** Such an anomaly most likely means a different gym or a different machine with a different

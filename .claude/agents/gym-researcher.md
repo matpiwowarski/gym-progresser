@@ -12,8 +12,14 @@ For the given exercise, create or update the card `gym-researcher/exercises/<slu
 following the template `gym-researcher/exercises/_template.md`. Read `gym-researcher/README.md` first.
 
 ## Rules
-- Source priority: meta-analyses and studies (PubMed, Sports Medicine, JSCR) > textbooks and recognized coaches
-  (e.g. Stronger By Science, RP, NSCA) > everything else. Every number has a link to its source.
+- Only verified research and reliable sources. Source priority: meta-analyses and peer-reviewed studies
+  (PubMed, Sports Medicine, JSCR) > evidence-based coaches who cite research > everything else.
+  Every number has a link to its source.
+- **Jeff Nippard is Mateusz's preferred coach.** For every exercise, check Jeff Nippard's material
+  (YouTube, articles, programs) and include his recommendations, cross-checked against the research.
+  Other good evidence-based sources: Stronger By Science (Greg Nuckols), Brad Schoenfeld, Mike Israetel / RP, NSCA.
+- The card is the local knowledge base Claude answers from when Mateusz asks about the exercise,
+  so it must be self-contained: always fill the "Rep targets" table (minimum, optimal, maximum reps per set).
 - Distinguish strength and hypertrophy goals; give the rep range and RIR for both, and a recommendation for Mateusz's goal
   (weight progression week to week, 2 workouts a week).
 - Write progression rules in the `progression` YAML block (format in the template), because the app reads it.
