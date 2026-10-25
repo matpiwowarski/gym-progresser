@@ -20,14 +20,15 @@ Task: prepare the plan for Mateusz's NEXT gym workout and make it the final summ
 Final message (this is the email, write it in POLISH, short, readable on a phone). Format (PD-010):
 - Subject line: "Trening <A/B> – <dzień> <DD.MM>".
 - One numbered line per exercise, in plan order:
-  "<n>. <Exercise> – <sets> × <target reps> @ <weight> (<range>), przerwa <rest>"
-  - <target reps> is ONE concrete number per set for this session (what to aim for), <range> is the card's rep range.
+  "<n>. <Exercise> – <sets> × <target reps> @ <weight>, przerwa <rest>"
+  - <target reps> is ONE concrete number per set for this session. Do NOT show rep ranges in the email (PD-011):
+    the ranges from the cards are applied when computing the target, not shown to Mateusz.
   - Mark changes vs the last session of that exercise right next to the number they apply to: "(+1)" after reps,
     "(+2,5 kg)" / "(−5 kg)" after weight, "(=)" if unchanged. Add a very short reason in brackets only if not obvious
     (e.g. "po przerwie").
   - The warm-up goes on the line of the exercise it belongs to: "rozgrzewka: 50 kg × 5" (only for compounds, PD-008).
 - Sunday: the 5–10 min muscle-up technique block as point 0, and mark the superset on the pull-up/dip lines.
-- One short line at the end: how to read the range ("Cel = tyle powtórzeń w każdej serii, z 1–2 w zapasie. Gdy we wszystkich seriach dojdziesz do górnej granicy zakresu, następnym razem dokładamy ciężar.").
+- One short line at the end: "Cel = tyle powtórzeń w każdej serii, z 1–2 w zapasie."
 - No notes about sports, data uploads, tool logs or technical details. (If there is no new Hevy data, keep targets unchanged and put "(=)".)
 
 ```

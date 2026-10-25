@@ -1,7 +1,7 @@
 # PD-010: Plan email format
 
 - Date: 2026-10-25
-- Status: accepted (Mateusz's feedback on the sample email)
+- Status: superseded in part by PD-011 (no rep ranges in the email)
 - Requirements: R-19, R-20
 
 ## Decision
