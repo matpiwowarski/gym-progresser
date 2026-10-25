@@ -52,8 +52,13 @@ That makes the reps comparable week to week.
 ## Progression
 **Method: double progression with 4 straight working sets** (same load on all 4), after a separate warm-up.
 
-1. **Warm-up** (log in Hevy as *warm-up* sets, not normal): bar (20 kg) × 5–8, 45 kg × 4, 55 kg × 2 (about 12–14 easy reps in total).
-   For later loads, keep the steps at about 70 / 85% of the working load.
+1. **Warm-up** (log in Hevy as *warm-up* sets, not normal; protocol and sources in `../methodology.md` §14):
+   **2 sets: ~50% of the working load × 6–8, then ~75–80% × 3–4**, rounded to the nearest 2.5 kg. About 1 min between them, 2–3 min before set 1.
+   For 65 kg: **32.5 × 6–8, 50 × 3–4**. For 57.5 kg (Sunday): **30 × 6–8, 45 × 3–4**.
+   Basis: a heavier specific set (80% of the working load) beat a light one before 3 × 6 @ 80% 1RM, and 40% + 80% was best for bench
+   ([Ribeiro 2020](https://www.mdpi.com/1660-4601/17/18/6882)). Nippard's 2-set scheme is ~50% × 6–10, ~70% × 4–6
+   ([Min-Max notes](https://www.boostcamp.app/users/XIZgUP-jeff-nippards-min-max-4xweek)). 3–4 reps on the heavy set is a **[convention]** to limit fatigue.
+   The empty bar is optional, only if the shoulders feel stiff. The old bar + 3-step ramp (12–14 reps) had no source and was dropped.
 2. **Working sets: 4 × 5–7 at the same load**, 3:00 rest.
    - All 4 sets at 7 reps (RIR ≥1) → **+2.5 kg** next exposure. Use **+1.25 kg** if 0.625 kg microplates are available (Q-05).
      2.5 kg is ~3.7% of 67.5 kg, so microplates halve the jump and roughly double the number of successful jumps.
@@ -83,7 +88,7 @@ This is a projection, not a target. The rules above decide each session.
 **12-week goal: 70 kg × 4 × 6.** Today he gets 70 × 4–6 on **one** set and ~3 on the next ones, so 4 × 6 is equivalent to an ~84–86 kg e1RM
 and breaks the 7-month plateau. Checkpoint: if weeks 1–6 do not reach 67.5 × 4 × 7, apply the stall rule and add the second exposure (goal doc).
 
-**Next bench workout (Workout A #1, next Wednesday 2026-10-28):** warm-up 20 kg × 5–8, 45 kg × 4, 55 kg × 2 →
+**Next bench workout (Workout A #1, next Wednesday 2026-10-28):** warm-up 32.5 kg × 6–8, 50 kg × 3–4 (methodology §14) →
 **65 kg × 4 sets × 6 reps**, RIR 1–2, 3:00 rest. If set 1 clearly felt like RIR ≥3, do 7 reps on the remaining sets.
 
 ```yaml
@@ -173,6 +178,8 @@ Research:
 - Schumann M. et al. 2022, concurrent training. https://sportrxiv.org/index.php/server/preprint/view/37
 - Bosquet L. et al. 2013 (via Stronger By Science), detraining. https://www.strongerbyscience.com/detraining/
 - Mayhew J. L. et al. 2008, 1RM prediction accuracy (≤10 reps). https://pubmed.ncbi.nlm.nih.gov/18714230/
+- Ribeiro B. et al. 2020, specific warm-up before bench/squat (40% + 80% of working load). https://www.mdpi.com/1660-4601/17/18/6882
+- Warm-up evidence summary: `../methodology.md` §14.
 
 Coaches:
 - Jeff Nippard, *How To Get A Huge Bench Press with Perfect Technique*. https://www.youtube.com/watch?v=vcBig73ojpE
@@ -181,5 +188,5 @@ Coaches:
 - Nippard chest exercise ranking (BarBend). https://barbend.com/news/jeff-nippard-ranks-chest-exercises-for-hypertrophy/
 - Nippard Bench Press Specialization. https://oldshop.jeffnippard.com/?p=5955 ; https://www.boostcamp.app/users/PbS2GC-jeff-nippard-bench-specialist-program
 - Nippard Full Body 4x. https://www.boostcamp.app/users/tGV2vD-jeff-nippard-full-body-4x
-- Nippard Min-Max. https://www.boostcamp.app/users/XIZgUP-jeff-nippards-min-max-4xweek
+- Nippard Min-Max (incl. warm-up sets by % of working weight). https://www.boostcamp.app/users/XIZgUP-jeff-nippards-min-max-4xweek
 - Nippard Powerbuilding System. https://jeffnippard.com/products/the-powerbuilding-system

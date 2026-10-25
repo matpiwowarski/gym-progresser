@@ -39,7 +39,7 @@
 - **Hypertrophy:** 6–12 reps at 0–3 RIR would also work [S2], but lat hypertrophy is covered by B#5 (Lat Pulldown) and the Iso-Lateral Row, so this slot stays heavy.
 
 ## Progression
-Double progression on **straight sets** (same added load on all 4 sets, after 1–2 bodyweight warm-up sets that are not counted):
+Double progression on **straight sets** (same added load on all 4 sets, after **1 warm-up set: bodyweight × 3–5**, not counted. Bodyweight is already ~90%+ of the working system load, so it acts as the single heavier warm-up set; the exact set and reps are a [convention], see `../methodology.md` §14):
 1. Keep the added load and add reps until **all 4 sets reach 6** at ~2 RIR.
 2. Then add **2.5 kg** and return to 4 reps. If the gym only has 5 kg plates (the log only shows 5 kg steps), add 5 kg and allow the range to restart at 3–4 reps for one or two sessions.
 3. Adding reps at a fixed load is real progression: load- and rep-progression gave similar strength and hypertrophy outcomes in trained lifters [S4].

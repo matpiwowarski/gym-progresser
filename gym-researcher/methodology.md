@@ -206,6 +206,50 @@ progression:
   plan_position: "X#n"
 ```
 
+## 14. Warm-up
+
+**[evidence]**
+- Warming up helps more often than not and is rarely harmful: it improved performance in 79% of the criteria examined
+  ([Fradkin 2010, meta-analysis, JSCR](https://pubmed.ncbi.nlm.nih.gov/19996770/)). For the upper body, high-load dynamic warm-ups
+  are rated strong evidence for strength and power ([McCrary 2015, systematic review, BJSM](https://bjsm.bmj.com/content/49/14/935)),
+  although the review's own discussion notes few direct tests.
+- **The specific (loaded) warm-up is what matters, and the heavier set matters most.** Before 3 × 6 @ 80% 1RM, one set of
+  6 @ 80% of the working load beat one set of 6 @ 40% (squat velocity). For bench, 6 @ 40% + 6 @ 80% of the working load was
+  the best of the three protocols ([Ribeiro 2020, IJERPH](https://www.mdpi.com/1660-4601/17/18/6882)). The same two sets raised
+  first-set bench velocity compared with no warm-up ([Ribeiro 2021, J Men's Health](https://www.jomh.org/articles/10.31083/jomh.2021.069)).
+  One set of 5 @ 80% of 10RM gave more total volume than 15 @ 40% or 10 @ 60% (bench, leg press, lat pulldown)
+  ([Viveiros 2024](https://www.sciencedirect.com/science/article/abs/pii/S1360859224004017)).
+- **The benefit is small, and more sets add little.** At 10RM loads, 1 set (3–4 @ 75% of 10RM) and 2 sets (55% + 75%) were no
+  better than no specific warm-up (Smith bench, leg press; [Enes/Schoenfeld 2025 preprint](https://sportrxiv.org/index.php/server/preprint/view/559)).
+  A heavy single set (3 @ 90% 1RM) did not raise multi-set squat volume over a usual light warm-up ([Souza 2024, PeerJ](https://peerj.com/articles/17347)).
+  A 2026 scoping review found benefits mainly for 1RM, velocity at heavy loads, and reps at 70–75% 1RM
+  ([Neves 2026](https://link.springer.com/article/10.1007/s42978-025-00361-9)).
+  So heavy, low-rep work (bench 4 × 6 at ~80% e1RM) justifies a short specific warm-up. Moderate-load machine work hardly needs one.
+- **General warm-up (cardio):** findings are inconsistent ([Ribeiro 2021 systematic review, Motricidade](https://revistas.rcaap.pt/motricidade/article/view/21143)).
+  Adding cardio helped leg-press 1RM in one study ([Abad 2011, JSCR](https://journals.lww.com/nsca-jscr/fulltext/2011/08000/combination_of_general_and_specific_warm_ups.23.aspx)), not in others
+  ([StrengthLog review of the studies](https://www.strengthlog.com/warm-up-before-lifting/)). It is optional.
+- **Stronger By Science:** use 1–2 sets and prioritise the heavier one, a lighter set at ~20–50% 1RM is optional, and the heavier set
+  at ~50–85% 1RM matters most ([SBS, Heavier warm-ups, 2024](https://www.strongerbyscience.com/heavier-warm-ups/)).
+- **Jeff Nippard** ([Min-Max program notes](https://www.boostcamp.app/users/XIZgUP-jeff-nippards-min-max-4xweek)): a general warm-up
+  "can be as simple as 5 minutes of light cardio". Warm-up sets by % of **working** weight:
+  1 set = ~60% × 6–10; 2 sets = ~50% × 6–10, ~70% × 4–6; 3 sets = ~45% × 6–10, ~65% × 4–6, ~85% × 3–4.
+  Each program states the number of sets per exercise. The 1-set option is marked "unless loose and ready to lift", so 0 is allowed.
+
+**[convention] Project protocol** (minimal; percentages of the **working** load, rounded to the nearest 2.5 kg; logged in Hevy as *warm-up*):
+
+| Situation | Warm-up sets | Basis |
+|---|---|---|
+| General warm-up | Optional: ~5 min light cardio. On Sunday, the muscle-up technique block replaces it. | Nippard; evidence mixed (Ribeiro 2021 review) |
+| **First heavy compound of the session** (Bench Press, ≤8 reps) | **2 sets: ~50% × 6–8, then ~75–80% × 3–4.** About 1 min between them, 2–3 min before the first working set. | Ribeiro 2020/2021 (40% + 80% of working load), Nippard's 2-set scheme, SBS. The heavy set uses 3–4 reps instead of Ribeiro's 6 **[convention]**, to stay far from fatigue (Viveiros used 5, Enes 3–4). |
+| Later compound, **same muscles already warm** (Weighted Dips after bench) | **1 set** ~60% × ~5, or 0 if it feels ready | Nippard's 1-set option; Enes 2025 (little benefit) |
+| Compound, **muscles not yet trained** that session, moderate loads (machine rows, Leg Press) | **1 set** ~60% × 6–8 | Nippard's 1-set option; SBS "heavier set first priority" |
+| Bodyweight-based compound (Weighted Pull-up) | **1 set: bodyweight × 3–5.** Bodyweight is already ~90%+ of the working system load, so it plays the role of the heavy set. | **[convention]**, nearest source: SBS/Ribeiro (one heavier set) |
+| **Isolations** after compounds (fly, raises, curls, pushdowns, extensions) | **None.** Optional 1 light set (~50% × 10) only if that joint or muscle has not been used yet that session. | Enes 2025 (no benefit at ~10RM loads); **[convention]** for the optional set |
+| Skill / explosive work (Explosive Pull Up) | Covered by the technique block | Section 10 |
+
+Why the old bench warm-up was cut: the previous **empty bar × 5–8 + 3 ramp sets** (12–14 reps) had no source. The research
+tested 1–2 sets. The empty bar is optional only if the shoulders feel stiff **[convention]**.
+
 ## Sources
 
 Research:
@@ -226,9 +270,22 @@ Research:
 - Grgic J. et al. 2018, *Effect of RT frequency on gains in muscular strength*, Sports Med. https://vuir.vu.edu.au/37695/
 - Schoenfeld B. J. et al. 2016, *Effects of RT frequency on hypertrophy*, Sports Med. https://pubmed.ncbi.nlm.nih.gov/27102172/
 - Schoenfeld B. J. et al. 2016, *Longer interset rest periods enhance strength and hypertrophy*, JSCR. https://www.ncbi.nlm.nih.gov/pubmed/26605807
+- Fradkin A. J. et al. 2010, *Effects of warming-up on physical performance: a systematic review with meta-analysis*, JSCR 24(1):140–148. https://pubmed.ncbi.nlm.nih.gov/19996770/
+- McCrary J. M. et al. 2015, *A systematic review of the effects of upper body warm-up on performance and injury*, BJSM 49(14):935. https://bjsm.bmj.com/content/49/14/935
+- Ribeiro B. et al. 2020, *The Role of Specific Warm-up during Bench Press and Squat Exercises: A Novel Approach*, IJERPH 17(18):6882. https://www.mdpi.com/1660-4601/17/18/6882
+- Ribeiro B. et al. 2021, *Specific warm-up enhances movement velocity during bench press and squat resistance training*, J Men's Health 17(4):226–233. https://www.jomh.org/articles/10.31083/jomh.2021.069
+- Ribeiro B. et al. 2021, *The effect of warm-up in resistance training and strength performance: a systematic review*, Motricidade 17(1):87–94. https://revistas.rcaap.pt/motricidade/article/view/21143
+- Viveiros et al. 2024, *High-load and low-volume warm-up increases performance in a resistance training session*. https://www.sciencedirect.com/science/article/abs/pii/S1360859224004017
+- Souza et al. 2024, *Effect of warm-up protocols using lower and higher loads on multiple-set back squat volume-load*, PeerJ 12:e17347. https://peerj.com/articles/17347
+- Enes A., …, Schoenfeld B. J. 2025, *Warming up to improved performance? Effects of different specific warm-up protocols…* (preprint, not peer-reviewed). https://sportrxiv.org/index.php/server/preprint/view/559
+- Neves P. P. et al. 2026, *Acute Effects of Resistance Training Warm-Up and Re-Warm-Up on Dynamic Strength Performance: A Scoping Review*, J Sci Sport Exerc. https://link.springer.com/article/10.1007/s42978-025-00361-9
+- Abad C. C. C. et al. 2011, *Combination of general and specific warm-ups improves leg-press 1RM*, JSCR. https://journals.lww.com/nsca-jscr/fulltext/2011/08000/combination_of_general_and_specific_warm_ups.23.aspx
 
 Coaches:
 - Stronger By Science, *Reps in reserve*. https://www.strongerbyscience.com/reps-in-reserve
+- Stronger By Science (M. Wolf), *Heavier warm-ups are best, new study suggests*, 2024. https://www.strongerbyscience.com/heavier-warm-ups/
+- StrengthLog, *How to warm up before lifting* (summary of general-warm-up studies). https://www.strengthlog.com/warm-up-before-lifting/
+- Jeff Nippard, Min-Max program notes: general warm-up and warm-up sets by % of working weight. https://www.boostcamp.app/users/XIZgUP-jeff-nippards-min-max-4xweek
 - Jeff Nippard: Min-Max program (Boostcamp) https://www.boostcamp.app/users/XIZgUP-jeff-nippards-min-max-4xweek ;
   Powerbuilding System https://jeffnippard.com/products/the-powerbuilding-system ;
   Fundamentals https://jeffnippard.com/products/fundamentals-hypertrophy-program ;
