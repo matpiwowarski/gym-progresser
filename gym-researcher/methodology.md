@@ -19,15 +19,17 @@ ranges; the app needs exact numbers. The conventions are where we picked them.
 | Warm-up set | A lighter set before the working sets. Hevy can log `set_type = warmup`. **So far Mateusz logs every set as `normal`**, so the engine must infer working sets (section 9). |
 | RIR | Reps in reserve: how many more reps were possible with good form. RIR 0 = failure. RPE ≈ 10 − RIR ([Zourdos 2016](https://openrepository.aut.ac.nz/items/efef3b25-6701-4fb5-bb82-55fcd2a26027/full)). |
 | Exposure | One session in which the exercise was trained with working sets. This includes off-plan sessions. |
-| e1RM | Estimated 1RM, from the Epley formula `w × (1 + reps/30)` on sets of 10 reps or fewer. Prediction equations are most accurate at ≤10 reps to failure ([Mayhew 2008](https://pubmed.ncbi.nlm.nih.gov/18714230/)). It is used only for **trends and anomaly detection**, never as a target by itself. |
+| e1RM | Estimated 1RM, from the Epley formula `w × (1 + reps/30)` on sets of 10 reps or fewer. Prediction equations were more accurate with <10 reps to fatigue ([Mayhew 2008, JSCR 22(5):1570–1577](https://doi.org/10.1519/JSC.0b013e31817b02ad); bench press, 103 young women). Choosing Epley over other equations is a **[convention]** (common, simple; Mayhew does not single it out). It is used only for **trends and anomaly detection**, never as a target by itself. Sets taken short of failure under-estimate e1RM. |
 | Performance | For a given load: total reps across the working sets. Across loads: compare e1RM of the best working set. |
 
 ## 2. Rep ranges: compounds vs. isolations
 
 **[evidence]**
-- Strength (1RM) gains are largest with heavy loads (≤8RM). Moderate loads (9–15RM) are close behind. Light loads (>15RM) are clearly worse ([Lopez 2021, network meta-analysis](https://jyx.jyu.fi/handle/123456789/75929)).
-- Hypertrophy is similar across a wide range of loads when sets are taken close to failure (same source).
-- Progressing by reps and progressing by load gave similar hypertrophy and strength in trained lifters over 8 weeks ([Plotkin 2022](https://peerj.com/articles/14142)). Either one counts as progressive overload.
+- Strength gains: heavy (≤8RM) and moderate (9–15RM) loads both beat light (>15RM) loads. Heavy was slightly better than moderate,
+  but not significantly (SMD 0.26–0.28, p = .068). All sets were to failure ([Lopez 2021, network meta-analysis, MSSE](https://jyx.jyu.fi/handle/123456789/75929)).
+- Hypertrophy was load-independent across those ranges when sets went to failure (same source).
+- Progressing by reps and progressing by load gave similar hypertrophy and strength in trained lifters over 8 weeks ([Plotkin 2022](https://peerj.com/articles/14142)).
+  The study tested lower-body exercises only (squat, leg extension, calf raises, 8–12 reps). Either one counts as progressive overload.
 
 **[convention] Default ranges** (a card overrides these with exercise-specific reasons):
 
@@ -40,9 +42,10 @@ ranges; the app needs exact numbers. The conventions are where we picked them.
 | Skill work | Explosive Pull Up (muscle-up prep) | quality-limited | stop when speed drops | ≥2, never grind |
 
 Why this split:
-- Heavy barbell sets carry a technique and safety cost near failure, so they stay at RIR 1–2.
-  Strength gains are not clearly tied to proximity to failure ([Robinson 2024 meta-regression](https://sportrxiv.org/index.php/server/preprint/view/295)).
-- Machine and cable isolations are stable and safe to push closer to failure. Hypertrophy improves as sets get closer to failure (same source).
+- Heavy barbell sets carry a technique and safety cost near failure, so they stay at RIR 1–2 (**[convention]**, practical reasoning, no direct study).
+  This costs little: strength gains were similar across a wide range of RIR ([Robinson 2024 meta-regressions, Sports Med 54(9):2209–2231](https://doi.org/10.1007/s40279-024-02069-2); preprint [here](https://sportrxiv.org/index.php/server/preprint/view/295)).
+  RIR was estimated from protocols, not measured, and the authors call the analysis exploratory.
+- Machine and cable isolations are stable and safe to push closer to failure (Nippard says this too, section 12). Hypertrophy improved as sets got closer to failure (same source).
 
 ## 3. Double progression: when to add reps vs. weight
 
@@ -75,10 +78,12 @@ It is also Jeff Nippard's default rule: *"Add reps each week, once at the top of
 ## 5. RIR targets and accuracy
 
 **[evidence]**
-- Lifters under-predict RIR by about **1 rep** on average, and are more accurate near failure and on sets of ≤12 reps
-  ([Halperin 2022 meta-analysis](https://sportrxiv.org/index.php/server/preprint/view/67);
+- Lifters under-predict the reps they have left by about **1 rep** on average (0.95, 95% CI 0.17–1.73, very high heterogeneity).
+  Accuracy is slightly better near failure and on sets of ≤12 reps
+  ([Halperin 2022 meta-analysis, Sports Med](https://doi.org/10.1007/s40279-021-01559-x), preprint [here](https://sportrxiv.org/index.php/server/preprint/view/67);
   [Stronger By Science summary](https://www.strongerbyscience.com/reps-in-reserve)).
-- Load chosen by RIR and load chosen by %1RM gave similar results (Helms 2018, summarised in the same SBS article).
+- Load chosen by RPE/RIR and load chosen by %1RM gave no significant difference in strength or muscle thickness over 8 weeks in 21 trained men
+  (Helms 2018, summarised in the same SBS article).
 
 **[convention]**
 - RPE/RIR is empty in Mateusz's Hevy export (Q-04), so the engine infers effort from reps.
@@ -92,7 +97,8 @@ It is also Jeff Nippard's default rule: *"Add reps each week, once at the top of
 - **Stall** = `stall_sessions` consecutive exposures (default **3**) with neither a load increase nor more total reps
   than the best exposure at the current load. Exposures excluded under sections 7–8 do not count.
 - **Response ladder:**
-  1. First stall: **reset**. Load −10% (rounded down), then double progression again. This usually passes the old best within 3–5 exposures.
+  1. First stall: **reset**. Load −10% (rounded down), then double progression again. The expectation that this passes the old best within
+     about 3–5 exposures is a **[convention]** (a planning assumption, not a measured result). The checkpoint rule in each card tests it.
   2. Second stall at the same load within 12 weeks: the card's `on_stall` alternative applies (e.g. change the rep range or set structure),
      plus a note to Mateusz suggesting a volume or frequency change. The plan itself is fixed by Mateusz (R-15), so the app only suggests.
 - Before calling a stall, check for gaps (section 7) and concurrent-activity fatigue (section 10). Neither is a true stall.
@@ -102,20 +108,25 @@ It is also Jeff Nippard's default rule: *"Add reps each week, once at the top of
 **[evidence]**
 - Deload = "a period of reduced training stress designed to mitigate physiological and psychological fatigue"
   ([Bell 2023, international Delphi consensus](https://shura.shu.ac.uk/32417/)).
-- A full week **off** in the middle of a 9-week block gave slightly worse strength gains than continuous training, and similar hypertrophy
-  ([Coleman 2024](https://peerj.com/articles/16777)). So a deload should reduce stress, not stop training.
-- Maximal strength is mostly unaffected by up to ~4 weeks without training; losses accelerate after that
-  ([Bosquet 2013 meta-analysis via Stronger By Science](https://www.strongerbyscience.com/detraining/)).
+- A full week **off** (week 5 of a 9-week block) gave slightly worse strength gains than continuous training (squat 1RM, isometric knee extension;
+  probability favouring continuous training 0.85–0.92, credible intervals overlapping zero) and similar hypertrophy
+  ([Coleman 2024, PeerJ](https://peerj.com/articles/16777)). So a deload should reduce stress, not stop training (inference; reduced-load deloads were not tested).
+- Maximal strength is mostly unaffected by up to 28 days without training; losses accelerate after that
+  ([Bosquet 2013 meta-analysis, Scand J Med Sci Sports](https://doi.org/10.1111/sms.12047), as summarised by
+  [Stronger By Science](https://www.strongerbyscience.com/detraining/)).
 
 **[convention]**
 - **Deload week** (reactive, not scheduled): working sets halved (rounded up), load −10%, RIR 3–4, normal exercise selection.
   Triggered when ≥2 plan exercises stall in the same 2-week window, or when Mateusz reports accumulated fatigue.
-  Mateusz trains each lift only 1×/week, so routine scheduled deloads are not needed.
+  Mateusz trains most lifts 1×/week (bench 2×/week since PD-004, with only one heavy day), so routine scheduled deloads are not needed.
+  The numbers (½ sets, −10%, RIR 3–4) are **[convention]**: the Delphi consensus (Bell 2023) defines a deload but gives no exact doses.
 - **Bad day** (one exposure clearly below trend with no other cause): hold the load. A single bad day never triggers a stall or a reduction by itself.
 - **Gaps** since the last exposure of that exercise:
   - < 14 days: normal progression.
   - 14–27 days: repeat the last load, with no progression required. A result below `lo` here does not count toward a stall.
   - ≥ 28 days: start at −10% and rebuild.
+  - The 28-day cut-off follows Bosquet 2013. The 14-day step and the −10% size are **[convention]** (cautious, since
+    a gap usually also means missed sessions of the other lifts and the sports).
 
 ## 8. Anomalous sessions (different gym / machine) — R-10, R-11
 
@@ -125,8 +136,9 @@ It is also Jeff Nippard's default rule: *"Add reps each week, once at the top of
 - **Strong anomaly signals:**
   - an exercise-note mentioning another gym (e.g. Mateusz's Apr 2026 note *"Skala KTW fabryka formy (nie wiem ile kg)"*,
     meaning "KTW Fabryka Formy scale, I don't know how many kg");
-  - a machine load that jumps by a factor (Chest Fly 20–27.5 kg vs. the usual 55–87.5 kg);
-  - non-standard barbell loads (e.g. 64 or 67 kg, which a 20 kg bar with standard plate pairs cannot make).
+  - a machine load that jumps by a factor (Chest Fly 15–27.5 kg vs. the usual 55–87.5 kg, from his data);
+  - non-standard barbell loads (e.g. 64 or 67 kg). A 20 kg bar with standard plate pairs (smallest 1.25 kg) only makes multiples of 2.5 kg,
+    and 0.625 kg microplates only multiples of 1.25 kg. 64 and 67 kg need 1 kg or 0.5 kg plates, or a bar that is not 20 kg.
 - **Handling:** an anomalous exposure is stored and shown on the dashboard. It is **excluded** from progression decisions,
   stall counting and anomaly baselines. The next target is computed from the last normal exposure.
 - **Equipment risk by type:** a barbell (20 kg bar, calibrated plates) transfers across gyms. Machines and cables do **not**:
@@ -146,11 +158,12 @@ It is also Jeff Nippard's default rule: *"Add reps each week, once at the top of
 Mateusz plays football 1×/week, boulders 1×/week and does rope climbing 1×/week, on top of the 2 gym sessions.
 
 **[evidence]**
-- Concurrent aerobic and strength training **did not** compromise hypertrophy or maximal strength. It reduced
-  explosive-strength gains, more so when both were done in the same session (separating them by ≥3 h removed the effect)
-  ([Schumann 2022 meta-analysis](https://sportrxiv.org/index.php/server/preprint/view/37)).
-- An older meta-analysis found interference mainly with **running** (not cycling). It grew with endurance frequency and duration
-  ([Wilson 2012, JSCR](https://pubmed.ncbi.nlm.nih.gov/22002517/)). Football is intermittent running, so its interference is mostly with the **lower body**.
+- Concurrent aerobic and strength training **did not** compromise hypertrophy (SMD −0.01) or maximal strength (SMD −0.06). It reduced
+  explosive-strength gains (SMD −0.28), more so when both were done in the same session. With sessions separated by ≥3 h the attenuation was not significant
+  ([Schumann 2022 meta-analysis, Sports Med](https://sportrxiv.org/index.php/server/preprint/view/37)).
+- An older meta-analysis found that running, but not cycling, reduced hypertrophy and strength gains, and interference grew with endurance frequency and duration
+  ([Wilson 2012, JSCR 26(8):2293–2307](https://doi.org/10.1519/JSC.0b013e31823a3e2d)). Football is intermittent running, so we expect its interference to be mostly with the
+  **lower body** (**[convention]**, inference: neither meta-analysis studied football or upper-body outcomes separately).
 
 **[convention]**
 - **Muscle overlap decides local fatigue:**
@@ -158,6 +171,7 @@ Mateusz plays football 1×/week, boulders 1×/week and does rope climbing 1×/we
   - Football loads the legs and glutes.
   - **Pressing muscles (pecs, front delts, triceps) are mostly spared**, so bench and dip targets are not reduced because of these sports.
 - Count each climbing session as roughly **2–3 indirect sets** of vertical pulling when reading pulling volume. It is real stimulus, not noise.
+  The number is a rough estimate with no study behind it; it is used only for reading volume, never for load targets.
 - **Systemic fatigue still matters:** sleep, total weekly load, and sessions on back-to-back days.
   If a gym session is within 24 h after football or climbing, flag the session as "possibly fatigued".
   A below-trend result there is treated as a bad day, not a stall (section 7).
@@ -167,28 +181,33 @@ Mateusz plays football 1×/week, boulders 1×/week and does rope climbing 1×/we
 ## 11. Volume and frequency (context for goal docs)
 
 **[evidence]**
-- More weekly sets → more hypertrophy, with diminishing returns ([Schoenfeld 2017](https://pubmed.ncbi.nlm.nih.gov/27433992/);
-  [Pelland 2026, Sports Medicine](https://pubmed.ncbi.nlm.nih.gov/41343037/), preprint [here](https://sportrxiv.org/index.php/server/preprint/download/460/967/908)).
-- Strength also has a graded dose-response to weekly sets ([Ralston 2017](https://pubmed.ncbi.nlm.nih.gov/28755103/)).
-  Returns diminish much faster for strength than for hypertrophy (Pelland).
-- **Frequency matters more for strength than for size.** Pelland's model predicts ~12.7% strength gain at 1 session/week vs. ~17.3% at 2.
-  [Grgic 2018](https://vuir.vu.edu.au/37695/) found higher frequency helped strength, notably for **multi-joint and upper-body** lifts,
-  but not when volume was equated.
-- For hypertrophy, 2×/week beat 1×/week (ES 0.49 vs 0.30) ([Schoenfeld 2016](https://pubmed.ncbi.nlm.nih.gov/27102172/)).
-- Indirect sets (e.g. bench for triceps) are best counted as **half a set** (the "fractional" method, Pelland).
-- Longer rest (3 min vs 1 min) gave more strength and hypertrophy in trained men ([Schoenfeld 2016, JSCR](https://www.ncbi.nlm.nih.gov/pubmed/26605807)).
-  Heavy compounds therefore keep ≥2–3 min rest.
+- More weekly sets → more hypertrophy, with diminishing returns ([Schoenfeld 2017, J Sports Sci](https://doi.org/10.1080/02640414.2016.1210197): +0.37% per extra weekly set;
+  [Pelland 2026, Sports Med 56(2):481–505](https://pubmed.ncbi.nlm.nih.gov/41343037/), 67 studies; preprint [here](https://sportrxiv.org/index.php/server/preprint/download/460/967/908)).
+- Strength also has a graded dose-response to weekly sets ([Ralston 2017, Sports Med](https://doi.org/10.1007/s40279-017-0762-7); the high- vs low-volume difference on 1RM tests alone was marginal, p = 0.06).
+  Returns diminish more strongly for strength than for hypertrophy, with a functional plateau (Pelland).
+- **Frequency matters more for strength than for size.** In Pelland's model, frequency had a consistent effect only on strength, and its effect on hypertrophy was compatible with negligible.
+  The preprint's model predicts **12.72% strength gain at 1 session/week vs. 17.32% at 2** (fractional frequency, control-adjusted), with sharply diminishing returns beyond 2.
+  [Grgic 2018, Sports Med](https://doi.org/10.1007/s40279-018-0872-x) ([accepted manuscript](https://vuir.vu.edu.au/37695/)) found higher frequency helped strength
+  for **multi-joint** (p < 0.001) and **upper-body** (p = 0.004) lifts, but **not when volume was equated** (p = 0.42). Its benefit seems to work largely through more weekly volume.
+- For hypertrophy, higher frequency beat lower frequency in volume-equated studies (ES 0.49 vs 0.30), i.e. 2×/week beat 1×/week ([Schoenfeld 2016, Sports Med](https://pubmed.ncbi.nlm.nih.gov/27102172/)).
+  (Pelland 2026, with more studies, found the frequency effect on size negligible; the newer, larger analysis takes priority.)
+- Indirect sets (e.g. bench for triceps) are best counted as **half a set** (the "fractional" method had the strongest support in Pelland; the authors note it is a simplification).
+- Longer rest (3 min vs 1 min) gave significantly more strength (bench and squat 1RM) and some hypertrophy (anterior thigh; triceps p = 0.06) in 21 trained men over 8 weeks, training 3 × 8–12RM
+  ([Schoenfeld 2016, JSCR](https://pubmed.ncbi.nlm.nih.gov/26605807/); group numbers from the [Brookbush Institute review](https://brookbushinstitute.com/article/longer-interset-rest-periods-enhance-muscle-strength-hypertrophy-resistance-trained-men):
+  3-min group bench 1RM 93.4 → 105.2 kg, +12.7%; squat +15.2% vs +7.6%). Heavy compounds therefore keep ≥2–3 min rest (**[convention]** extension to heavier, lower-rep work).
 
 ## 12. Jeff Nippard's general approach (Mateusz's preferred coach)
 
 | Nippard says | Source | Research check |
 |---|---|---|
 | Double progression: add reps until the top of the range, then add weight | [Min-Max program notes](https://www.boostcamp.app/users/XIZgUP-jeff-nippards-min-max-4xweek) | Agrees ([Plotkin 2022](https://peerj.com/articles/14142)) |
-| First sets at RIR 1–2, last set (mostly machines/isolations) to failure | [BarBend summary of his hypertrophy tips video](https://barbend.com/news/jeff-nippard-5-science-backed-tips-for-hypertrophy/) | Agrees for hypertrophy ([Robinson 2024](https://sportrxiv.org/index.php/server/preprint/view/295)). For strength, failure is not required. |
-| "Stop one rep shy of ugly"; failure techniques only on the last set | [Min-Max notes](https://www.boostcamp.app/users/XIZgUP-jeff-nippards-min-max-4xweek) | Consistent with keeping barbell work at RIR ≥1 |
-| Strength programs: heavy top sets plus RPE and %1RM, main lifts 2–3×/week | [Powerbuilding System](https://jeffnippard.com/products/the-powerbuilding-system), [Bench Press Specialization](https://oldshop.jeffnippard.com/?p=5955) | Agrees on frequency for strength (Pelland, Grgic) |
-| Beginner programs: simple linear progression | [Fundamentals Hypertrophy Program](https://jeffnippard.com/products/fundamentals-hypertrophy-program) | Standard for novices; Mateusz is past this stage on bench |
-| Machines and cables are low-fatigue and safer to take to failure | [BarBend summary](https://barbend.com/news/jeff-nippard-5-science-backed-tips-for-hypertrophy/) | Practical; matches our RIR 0–1 default for isolations |
+| Hypertrophy: 2–3 sets on most exercises, first two sets at RIR 1–2, last set to failure | Video [How To Train For Pure Muscle Growth](https://www.youtube.com/watch?v=71op1DQ2gyo) (2023), via [BarBend summary](https://barbend.com/news/jeff-nippard-5-science-backed-tips-for-hypertrophy/) | Agrees for hypertrophy ([Robinson 2024](https://doi.org/10.1007/s40279-024-02069-2)). For strength, failure is not required. |
+| Intermediates: most working sets at 1–2 RIR; final set to failure only on **low-risk** exercises (not squats/deadlifts) | [Fitness Volt summary, "how hard should you train"](https://fitnessvolt.com/jeff-nippard-how-hard-should-you-train/) (secondary) | Consistent with keeping barbell work at RIR ≥1 |
+| "If in doubt, stop one rep shy of ugly"; last set ~1 rep shy of failure, intensity techniques only on the last set | [Min-Max program notes](https://www.boostcamp.app/users/XIZgUP-jeff-nippards-min-max-4xweek) | Consistent with keeping barbell work at RIR ≥1 |
+| Strength programs: high-effort top sets, RPE + %1RM programming | [Powerbuilding System](https://jeffnippard.com/products/the-powerbuilding-system) (product page; it does not state per-lift frequency) | — |
+| Bench-focused program: bench **3×/week** (block 1), **2×/week** (block 2) | [Bench Press Specialization](https://oldshop.jeffnippard.com/?p=5955) | Agrees on frequency for strength (Pelland, Grgic) |
+| Beginner programs: "a simple, linear progression" | [Fundamentals Hypertrophy Program](https://jeffnippard.com/products/fundamentals-hypertrophy-program) | Standard for novices; Mateusz is past this stage on bench |
+| Machines and cables give less fatigue than free weights and are safer to take to failure | Same video, via [BarBend summary](https://barbend.com/news/jeff-nippard-5-science-backed-tips-for-hypertrophy/) | Practical; matches our RIR 0–1 default for isolations |
 
 ## 13. Default YAML values
 
@@ -211,23 +230,25 @@ progression:
 **[evidence]**
 - Warming up helps more often than not and is rarely harmful: it improved performance in 79% of the criteria examined
   ([Fradkin 2010, meta-analysis, JSCR](https://pubmed.ncbi.nlm.nih.gov/19996770/)). For the upper body, high-load dynamic warm-ups
-  are rated strong evidence for strength and power ([McCrary 2015, systematic review, BJSM](https://bjsm.bmj.com/content/49/14/935)),
-  although the review's own discussion notes few direct tests.
-- **The specific (loaded) warm-up is what matters, and the heavier set matters most.** Before 3 × 6 @ 80% 1RM, one set of
-  6 @ 80% of the working load beat one set of 6 @ 40% (squat velocity). For bench, 6 @ 40% + 6 @ 80% of the working load was
-  the best of the three protocols ([Ribeiro 2020, IJERPH](https://www.mdpi.com/1660-4601/17/18/6882)). The same two sets raised
-  first-set bench velocity compared with no warm-up ([Ribeiro 2021, J Men's Health](https://www.jomh.org/articles/10.31083/jomh.2021.069)).
-  One set of 5 @ 80% of 10RM gave more total volume than 15 @ 40% or 10 @ 60% (bench, leg press, lat pulldown)
-  ([Viveiros 2024](https://www.sciencedirect.com/science/article/abs/pii/S1360859224004017)).
+  are rated strong (Level 1) evidence for strength and power ([McCrary 2015, systematic review, BJSM](https://bjsm.bmj.com/content/49/14/935)),
+  although only one included study tested it on the bench press, and that one found no strength or power benefit.
+- **The specific (loaded) warm-up is what matters, and a heavier set matters most.** Before 3 × 6 @ 80% 1RM (Smith machine, 40 trained men), one set of
+  6 @ 80% of the working load beat one set of 6 @ 40% (squat velocity, sets 2–3). For **bench**, the two-set protocol 6 @ 40% + 6 @ 80% of the working load was
+  the best of the three (shorter time to peak velocity, more total work than 40% alone); a single 80% set was not shown to beat it
+  ([Ribeiro 2020, IJERPH](https://www.mdpi.com/1660-4601/17/18/6882)). The same two sets raised
+  first-set bench velocity compared with no warm-up (0.52 vs 0.47 m/s; [Ribeiro 2021, J Men's Health](https://www.jomh.org/articles/10.31083/jomh.2021.069)).
+  One set of 5 @ 80% of 10RM gave more total volume than 15 @ 40% or 10 @ 60% (bench, incline leg press, lat pulldown; recreationally trained)
+  (Viveiros 2024, J Bodyw Mov Ther, [abstract](https://www.sciencedirect.com/science/article/abs/pii/S1360859224004017); verified via the
+  [SBS review](https://www.strongerbyscience.com/heavier-warm-ups/), the publisher page blocks automated access).
 - **The benefit is small, and more sets add little.** At 10RM loads, 1 set (3–4 @ 75% of 10RM) and 2 sets (55% + 75%) were no
   better than no specific warm-up (Smith bench, leg press; [Enes/Schoenfeld 2025 preprint](https://sportrxiv.org/index.php/server/preprint/view/559)).
-  A heavy single set (3 @ 90% 1RM) did not raise multi-set squat volume over a usual light warm-up ([Souza 2024, PeerJ](https://peerj.com/articles/17347)).
+  A heavy single set (3 @ 90% 1RM) did not raise total multi-set squat volume over a usual light warm-up (8 @ 45%); only first-set volume was higher ([Souza 2024, PeerJ](https://peerj.com/articles/17347)).
   A 2026 scoping review found benefits mainly for 1RM, velocity at heavy loads, and reps at 70–75% 1RM
   ([Neves 2026](https://link.springer.com/article/10.1007/s42978-025-00361-9)).
   So heavy, low-rep work (bench 4 × 6 at ~80% e1RM) justifies a short specific warm-up. Moderate-load machine work hardly needs one.
 - **General warm-up (cardio):** findings are inconsistent ([Ribeiro 2021 systematic review, Motricidade](https://revistas.rcaap.pt/motricidade/article/view/21143)).
-  Adding cardio helped leg-press 1RM in one study ([Abad 2011, JSCR](https://journals.lww.com/nsca-jscr/fulltext/2011/08000/combination_of_general_and_specific_warm_ups.23.aspx)), not in others
-  ([StrengthLog review of the studies](https://www.strengthlog.com/warm-up-before-lifting/)). It is optional.
+  Adding cardio helped leg-press 1RM by >8% in one study ([Abad 2011, JSCR](https://journals.lww.com/nsca-jscr/fulltext/2011/08000/combination_of_general_and_specific_warm_ups.23.aspx); figure via StrengthLog, the journal page could not be read), not in others
+  (squat, bench, curl, high pull; [StrengthLog review of the studies](https://www.strengthlog.com/warm-up-before-lifting/)). It is optional.
 - **Stronger By Science:** use 1–2 sets and prioritise the heavier one, a lighter set at ~20–50% 1RM is optional, and the heavier set
   at ~50–85% 1RM matters most ([SBS, Heavier warm-ups, 2024](https://www.strongerbyscience.com/heavier-warm-ups/)).
 - **Jeff Nippard** ([Min-Max program notes](https://www.boostcamp.app/users/XIZgUP-jeff-nippards-min-max-4xweek)): a general warm-up
@@ -235,16 +256,22 @@ progression:
   1 set = ~60% × 6–10; 2 sets = ~50% × 6–10, ~70% × 4–6; 3 sets = ~45% × 6–10, ~65% × 4–6, ~85% × 3–4.
   Each program states the number of sets per exercise. The 1-set option is marked "unless loose and ready to lift", so 0 is allowed.
 
-**[convention] Project protocol** (minimal; percentages of the **working** load, rounded to the nearest 2.5 kg; logged in Hevy as *warm-up*):
+**[convention] Project protocol: ONE warm-up set per compound, the heavier one** (decided by Mateusz,
+[PD-008](../docs/product/decisions/PD-008-single-warm-up-set.md); percentages of the **working** load, rounded to the nearest 2.5 kg; logged in Hevy as *warm-up*).
+Why one heavy set is a reasonable default: when only one set is done, the heavier one beat the lighter one (Ribeiro 2020 squat; Viveiros 2024),
+SBS ranks the heavier set as the priority, and the total benefit of extra warm-up sets is small (Enes 2025, Souza 2024).
+Honest caveat: for the **bench** specifically, Ribeiro 2020's best protocol was the 2-set one (40% + 80%); a single 80% set was not tested
+against it on bench in a way that showed it equal. The cost of dropping the light set is judged small (PD-008).
 
 | Situation | Warm-up sets | Basis |
 |---|---|---|
-| General warm-up | Optional: ~5 min light cardio. On Sunday, the muscle-up technique block replaces it. | Nippard; evidence mixed (Ribeiro 2021 review) |
-| **First heavy compound of the session** (Bench Press, ≤8 reps) | **2 sets: ~50% × 6–8, then ~75–80% × 3–4.** About 1 min between them, 2–3 min before the first working set. | Ribeiro 2020/2021 (40% + 80% of working load), Nippard's 2-set scheme, SBS. The heavy set uses 3–4 reps instead of Ribeiro's 6 **[convention]**, to stay far from fatigue (Viveiros used 5, Enes 3–4). |
-| Later compound, **same muscles already warm** (Weighted Dips after bench) | **1 set** ~60% × ~5, or 0 if it feels ready | Nippard's 1-set option; Enes 2025 (little benefit) |
-| Compound, **muscles not yet trained** that session, moderate loads (machine rows, Leg Press) | **1 set** ~60% × 6–8 | Nippard's 1-set option; SBS "heavier set first priority" |
-| Bodyweight-based compound (Weighted Pull-up) | **1 set: bodyweight × 3–5.** Bodyweight is already ~90%+ of the working system load, so it plays the role of the heavy set. | **[convention]**, nearest source: SBS/Ribeiro (one heavier set) |
-| **Isolations** after compounds (fly, raises, curls, pushdowns, extensions) | **None.** Optional 1 light set (~50% × 10) only if that joint or muscle has not been used yet that session. | Enes 2025 (no benefit at ~10RM loads); **[convention]** for the optional set |
+| General warm-up | Optional: ~5 min light cardio. On Sunday, the muscle-up technique block replaces it. | Nippard (Min-Max: 5–10 min, 5 min is fine); evidence mixed (Ribeiro 2021 review, StrengthLog) |
+| **Heavy barbell compound** (Bench Press) | **1 set: ~75–80% × ~5**, then 2–3 min before the first working set. Wednesday (65 kg): **50 kg × 5**. Sunday (57.5 kg): **45 kg × 5**. | PD-008. Load from Ribeiro 2020 (80% of working load) and SBS (heavier set ~50–85% 1RM); 5 reps as in Viveiros 2024 (5 @ 80% of 10RM). Ribeiro used 6 reps; ~5 is **[convention]** to limit fatigue. |
+| *Alternative, if the first working set feels poor or the shoulders are stiff* | 2 sets: ~50% × 6–8, then ~75–80% × 3–5 | Ribeiro 2020/2021 (40% + 80%, best for bench), Nippard's 2-set scheme (~50% × 6–10, ~70% × 4–6) |
+| Later compound, **same muscles already warm** (Weighted Dips after bench) | **1 set** ~60–75% × ~5, or 0 if it feels ready | Nippard's 1-set option (~60% × 6–10, "unless loose and ready"); Enes 2025 (little benefit) |
+| Compound, **muscles not yet trained** that session, moderate loads (machine rows, Leg Press) | **1 set** ~60–75% × ~5–8 | PD-008; Nippard's 1-set option; SBS "heavier set first priority" |
+| Bodyweight-based compound (Weighted Pull-up) | **1 set: bodyweight × 3–5.** At +5–10 kg added and a typical adult bodyweight, bodyweight is roughly 85–95% of the working system load (his bodyweight is not in the CSV), so it plays the role of the heavy set. | PD-008; **[convention]**, nearest source: SBS/Ribeiro (one heavier set) |
+| **Isolations** after compounds (fly, raises, curls, pushdowns, extensions) | **None.** Optional 1 light set (~50% × 10) only if that joint or muscle has not been used yet that session. | PD-008; Enes 2025 (no benefit at ~10RM loads); **[convention]** for the optional set |
 | Skill / explosive work (Explosive Pull Up) | Covered by the technique block | Section 10 |
 
 Why the old bench warm-up was cut: the previous **empty bar × 5–8 + 3 ramp sets** (12–14 reps) had no source. The research
@@ -255,27 +282,27 @@ tested 1–2 sets. The empty bar is optional only if the shoulders feel stiff **
 Research:
 - Lopez P. et al. 2021, *Resistance Training Load Effects on Muscle Hypertrophy and Strength Gain: network meta-analysis*, MSSE. https://jyx.jyu.fi/handle/123456789/75929
 - Plotkin D. et al. 2022, *Progressive overload without progressing load?*, PeerJ. https://peerj.com/articles/14142
-- Robinson Z. P. et al. 2024, *Dose-response between estimated proximity to failure, strength gain, and hypertrophy*. https://sportrxiv.org/index.php/server/preprint/view/295
-- Halperin I. et al. 2022, *Accuracy in predicting repetitions to task failure* (meta-analysis). https://sportrxiv.org/index.php/server/preprint/view/67
+- Robinson Z. P. et al. 2024, *Exploring the dose-response relationship between estimated RT proximity to failure, strength gain, and muscle hypertrophy: a series of meta-regressions*, Sports Med 54(9):2209–2231. https://doi.org/10.1007/s40279-024-02069-2 (preprint: https://sportrxiv.org/index.php/server/preprint/view/295)
+- Halperin I. et al. 2022, *Accuracy in predicting repetitions to task failure in resistance exercise: a scoping review and exploratory meta-analysis*, Sports Med. https://doi.org/10.1007/s40279-021-01559-x (preprint: https://sportrxiv.org/index.php/server/preprint/view/67)
 - Zourdos M. C. et al. 2016, *Novel RT-specific RPE scale measuring RIR*, JSCR. https://openrepository.aut.ac.nz/items/efef3b25-6701-4fb5-bb82-55fcd2a26027/full
-- Mayhew J. L. et al. 2008, *Accuracy of prediction equations for 1RM bench press*, JSCR. https://pubmed.ncbi.nlm.nih.gov/18714230/
+- Mayhew J. L. et al. 2008, *Accuracy of prediction equations for determining 1RM bench press in women before and after resistance training*, JSCR 22(5):1570–1577. https://doi.org/10.1519/JSC.0b013e31817b02ad (PubMed 18714230)
 - Bell L. et al. 2023, *Integrating deloading … Delphi consensus*, Sports Med Open. https://shura.shu.ac.uk/32417/
 - Coleman M. et al. 2024, *Gaining more from doing less? One-week deload*, PeerJ. https://peerj.com/articles/16777
-- Bosquet L. et al. 2013, training cessation meta-analysis, summarised by Stronger By Science. https://www.strongerbyscience.com/detraining/
+- Bosquet L. et al. 2013, *Effect of training cessation on muscular performance: a meta-analysis*, Scand J Med Sci Sports 23(3). https://doi.org/10.1111/sms.12047 ; summarised by Stronger By Science: https://www.strongerbyscience.com/detraining/
 - Schumann M. et al. 2022, *Compatibility of concurrent aerobic and strength training*, Sports Med. https://sportrxiv.org/index.php/server/preprint/view/37
-- Wilson J. M. et al. 2012, *Concurrent training: a meta-analysis*, JSCR. https://pubmed.ncbi.nlm.nih.gov/22002517/
-- Schoenfeld B. J. et al. 2017, *Dose-response of weekly volume and muscle mass*, J Sports Sci. https://pubmed.ncbi.nlm.nih.gov/27433992/
-- Ralston G. W. et al. 2017, *Weekly set volume and strength gain*, Sports Med. https://pubmed.ncbi.nlm.nih.gov/28755103/
-- Pelland J. C. et al. 2026, *The Resistance Training Dose Response*, Sports Med. https://pubmed.ncbi.nlm.nih.gov/41343037/ (preprint: https://sportrxiv.org/index.php/server/preprint/download/460/967/908)
-- Grgic J. et al. 2018, *Effect of RT frequency on gains in muscular strength*, Sports Med. https://vuir.vu.edu.au/37695/
+- Wilson J. M. et al. 2012, *Concurrent training: a meta-analysis examining interference of aerobic and resistance exercises*, JSCR 26(8):2293–2307. https://doi.org/10.1519/JSC.0b013e31823a3e2d
+- Schoenfeld B. J. et al. 2017, *Dose-response relationship between weekly RT volume and increases in muscle mass*, J Sports Sci 35(11):1073–1082. https://doi.org/10.1080/02640414.2016.1210197
+- Ralston G. W. et al. 2017, *The effect of weekly set volume on strength gain: a meta-analysis*, Sports Med 47(12):2585–2601. https://doi.org/10.1007/s40279-017-0762-7
+- Pelland J. C. et al. 2026, *The resistance training dose response: meta-regressions exploring the effects of weekly volume and frequency on muscle hypertrophy and strength gains*, Sports Med 56(2):481–505. https://pubmed.ncbi.nlm.nih.gov/41343037/ (record: https://sponet.de/sponet/Record/4097139?lng=en) (preprint: https://sportrxiv.org/index.php/server/preprint/download/460/967/908)
+- Grgic J. et al. 2018, *Effect of RT frequency on gains in muscular strength: a systematic review and meta-analysis*, Sports Med 48(5):1207–1220. https://doi.org/10.1007/s40279-018-0872-x (accepted manuscript: https://vuir.vu.edu.au/37695/)
 - Schoenfeld B. J. et al. 2016, *Effects of RT frequency on hypertrophy*, Sports Med. https://pubmed.ncbi.nlm.nih.gov/27102172/
-- Schoenfeld B. J. et al. 2016, *Longer interset rest periods enhance strength and hypertrophy*, JSCR. https://www.ncbi.nlm.nih.gov/pubmed/26605807
+- Schoenfeld B. J. et al. 2016, *Longer interset rest periods enhance muscle strength and hypertrophy in resistance-trained men*, JSCR. https://pubmed.ncbi.nlm.nih.gov/26605807/ ; group percentages from the Brookbush Institute review: https://brookbushinstitute.com/article/longer-interset-rest-periods-enhance-muscle-strength-hypertrophy-resistance-trained-men
 - Fradkin A. J. et al. 2010, *Effects of warming-up on physical performance: a systematic review with meta-analysis*, JSCR 24(1):140–148. https://pubmed.ncbi.nlm.nih.gov/19996770/
 - McCrary J. M. et al. 2015, *A systematic review of the effects of upper body warm-up on performance and injury*, BJSM 49(14):935. https://bjsm.bmj.com/content/49/14/935
 - Ribeiro B. et al. 2020, *The Role of Specific Warm-up during Bench Press and Squat Exercises: A Novel Approach*, IJERPH 17(18):6882. https://www.mdpi.com/1660-4601/17/18/6882
 - Ribeiro B. et al. 2021, *Specific warm-up enhances movement velocity during bench press and squat resistance training*, J Men's Health 17(4):226–233. https://www.jomh.org/articles/10.31083/jomh.2021.069
 - Ribeiro B. et al. 2021, *The effect of warm-up in resistance training and strength performance: a systematic review*, Motricidade 17(1):87–94. https://revistas.rcaap.pt/motricidade/article/view/21143
-- Viveiros et al. 2024, *High-load and low-volume warm-up increases performance in a resistance training session*. https://www.sciencedirect.com/science/article/abs/pii/S1360859224004017
+- Viveiros et al. 2024, *High-load and low-volume warm-up increases performance in a resistance training session*, J Bodyw Mov Ther (abstract page blocks automated reading; protocol verified via SBS). https://www.sciencedirect.com/science/article/abs/pii/S1360859224004017
 - Souza et al. 2024, *Effect of warm-up protocols using lower and higher loads on multiple-set back squat volume-load*, PeerJ 12:e17347. https://peerj.com/articles/17347
 - Enes A., …, Schoenfeld B. J. 2025, *Warming up to improved performance? Effects of different specific warm-up protocols…* (preprint, not peer-reviewed). https://sportrxiv.org/index.php/server/preprint/view/559
 - Neves P. P. et al. 2026, *Acute Effects of Resistance Training Warm-Up and Re-Warm-Up on Dynamic Strength Performance: A Scoping Review*, J Sci Sport Exerc. https://link.springer.com/article/10.1007/s42978-025-00361-9
@@ -289,4 +316,52 @@ Coaches:
 - Jeff Nippard: Min-Max program (Boostcamp) https://www.boostcamp.app/users/XIZgUP-jeff-nippards-min-max-4xweek ;
   Powerbuilding System https://jeffnippard.com/products/the-powerbuilding-system ;
   Fundamentals https://jeffnippard.com/products/fundamentals-hypertrophy-program ;
-  hypertrophy tips (BarBend) https://barbend.com/news/jeff-nippard-5-science-backed-tips-for-hypertrophy/
+  *How To Train For Pure Muscle Growth* (video, 2023) https://www.youtube.com/watch?v=71op1DQ2gyo , summary (BarBend) https://barbend.com/news/jeff-nippard-5-science-backed-tips-for-hypertrophy/ ;
+  Bench Press Specialization https://oldshop.jeffnippard.com/?p=5955 ;
+  how hard to train (Fitness Volt summary) https://fitnessvolt.com/jeff-nippard-how-hard-should-you-train/
+
+## Source audit (2026-10-25)
+
+Every source below was opened (abstract, publisher/repository page, preprint, or a named summary when the primary page was blocked).
+Verdicts: **supported** = the source says it; **corrected** = the claim was changed to match the source; **convention** = tagged as a project choice; **removed** = dropped.
+
+| § | Claim checked | Verdict | What changed |
+|---|---|---|---|
+| 1 | RPE ≈ 10 − RIR (Zourdos 2016) | supported | — |
+| 1 | Prediction equations accurate at ≤10 reps (Mayhew 2008) | corrected | Study was in women; "<10 reps to fatigue"; Epley choice tagged convention; DOI added |
+| 2 | Heavy loads best for strength, moderate close behind (Lopez 2021) | corrected | Heavy vs moderate not significant (p = .068); all sets to failure |
+| 2 | Hypertrophy similar across loads (Lopez 2021) | supported | — |
+| 2 | Rep vs load progression similar (Plotkin 2022) | supported | Added: lower body only, 8–12 reps |
+| 2 | Strength not tied to proximity to failure; hypertrophy is (Robinson 2024) | supported | Cited published Sports Med version; caveat that RIR was estimated |
+| 2 | Barbell RIR 1–2 for safety | convention | Tagged |
+| 3 | Nippard "Add reps each week… add weight" (Min-Max) | supported | Quote verified on Boostcamp program page |
+| 3–4 | Algorithm, −5% reduce, +2 reps cap, increments, rounding, 5% relative-jump rule | convention | Already tagged |
+| 5 | Under-predict by ~1 rep, better ≤12 reps (Halperin) | supported | Added CI, heterogeneity, Sports Med DOI |
+| 5 | RIR vs %1RM similar (Helms 2018 via SBS) | supported | Made precise (no significant difference, 21 men, 8 wk) |
+| 5 | "Stop one rep shy of ugly" (Min-Max) | supported | — |
+| 6 | Reset −10% "usually passes old best within 3–5 exposures" | convention | Was an unsourced factual claim; now tagged as a planning assumption |
+| 7 | Deload definition (Bell 2023) | supported | — |
+| 7 | Week off → slightly worse strength, similar size (Coleman 2024) | supported | Added that the evidence was suggestive (CIs overlap zero) and that it was full cessation |
+| 7 | Strength kept ~4 weeks (Bosquet 2013 via SBS) | supported | Wording "28 days"; primary DOI added |
+| 7 | Deload doses; 14/28-day gap rules | convention | Tagged; noted bench is now 2×/week (PD-004) |
+| 8 | 15% anomaly threshold; strong signals | convention | Fly range corrected to 15–27.5 kg (data); plate arithmetic for 64/67 kg made exact |
+| 9 | Working-set inference | convention | — |
+| 10 | No interference with size/max strength; explosive reduced; ≥3 h (Schumann 2022) | supported | Added SMDs; "≥3 h removed the effect" softened to "not significant" |
+| 10 | Running not cycling, frequency/duration (Wilson 2012) | supported | DOI added |
+| 10 | Football interferes mostly with lower body | convention | Was presented as evidence; now tagged inference |
+| 10 | Climbing = 2–3 indirect sets; 24 h fatigue flag | convention | Tagged as estimate |
+| 11 | Volume dose-response (Schoenfeld 2017, Pelland 2026) | supported | Pelland 2026 Sports Med 56(2):481–505 confirmed to exist |
+| 11 | Strength dose-response (Ralston 2017) | supported | Added: 1RM-only difference marginal (p = 0.06) |
+| 11 | Pelland 12.7% at 1×/wk vs 17.3% at 2× | supported | Verified in preprint text (12.72% / 17.32%) |
+| 11 | Grgic: multi-joint, upper body, not when volume-equated | supported | Added p-values and the "works through volume" caveat |
+| 11 | Hypertrophy 2× > 1× (ES 0.49 vs 0.30) | supported | Added that Pelland 2026 finds the frequency effect on size negligible |
+| 11 | Indirect sets = ½ set (Pelland) | supported | — |
+| 11 | 3 vs 1 min rest → more strength and size (Schoenfeld 2016) | supported | Added 8–12RM protocol, bench +12.7% (via Brookbush review); ≥2–3 min for heavy work tagged convention |
+| 12 | Nippard: last set to failure "mostly machines/isolations" | corrected | Source says "last set to failure"; the low-risk-exercise limit comes from his "how hard" advice; primary video linked |
+| 12 | Nippard Powerbuilding: main lifts 2–3×/week | corrected | The product page states no per-lift frequency; the 2–3× claim now rests on Bench Press Specialization (3×, then 2×) |
+| 12 | Fundamentals = linear progression; machines safer to failure | supported | — |
+| 14 | Fradkin 79%; McCrary Level 1 | supported | McCrary caveat made exact (only bench study found no benefit) |
+| 14 | Ribeiro 2020 protocols and results | corrected | Added Smith machine; for bench the 2-set protocol was best (matters for PD-008) |
+| 14 | Ribeiro 2021 velocity; Enes 2025; Souza 2024; Neves 2026; Ribeiro review; SBS; Nippard % scheme | supported | Small precision edits |
+| 14 | Viveiros 2024; Abad 2011 | supported | Primary pages blocked; verified via SBS and StrengthLog summaries (marked) |
+| 14 | Protocol | convention | Rewritten to PD-008 (one heavier set ~75–80% × ~5 default; 2-set option kept as an alternative); "~90%+ of system load" for pull-ups corrected to 85–95% estimate |

@@ -26,5 +26,10 @@ following the template `gym-researcher/exercises/_template.md`. Read `gym-resear
   (weight progression week to week, 2 workouts a week).
 - Write progression rules in the `progression` YAML block (format in the template), because the app reads it.
 - Account for equipment specifics: machine/barbell load increments, differences between machines (relevant for anomaly detection).
+- Every number either has a source that actually states it (open the source and check) or is tagged **[convention]**
+  with a one-line rationale. Do not cite a study for a number it does not contain, and state study limits
+  (population, exercise, rep range) when extrapolating.
+- Prefer primary Nippard material (his videos, articles, program PDFs) over secondary write-ups (Fitness Volt, BarBend,
+  Boostcamp previews); if only a secondary source exists, say so.
 - Do not make things up. If sources disagree, describe the disagreement and pick a variant with a justification.
 - Write in English, concisely. Finish with a short summary of the changes.
