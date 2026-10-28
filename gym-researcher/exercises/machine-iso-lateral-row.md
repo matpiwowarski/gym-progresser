@@ -2,10 +2,10 @@
 
 - slug: `machine-iso-lateral-row`
 - CSV aliases: `Iso-Lateral Row (Machine)`. Do **not** merge with `Iso-Lateral Low Row` or `Seated Row (Machine)`: these are different machines (different load scales) that appear in other sessions.
-- last updated: 2026-10-25
+- last updated: 2026-10-28
 
 ## Technique
-**[convention]** The setup and tempo cues below are standard coaching cues with no specific source; the "full stretch" emphasis follows Nippard's ranking criteria [N1].
+**[convention]** The setup and tempo cues below are standard coaching cues with no specific source, except: the "full stretch" emphasis follows Nippard's ranking criteria [N1], and the shoulder-blade squeeze is Nippard's cue for a chest-supported machine row ("actively squeezing our shoulder blades together", primary video [N3]).
 - Chest firmly on the pad, feet planted; set the seat so the handles sit at lower-chest height.
 - Start each rep from a full stretch (arms long, shoulder blades protracted), then drive the elbows back and squeeze the shoulder blades together. Pause ~1 s at the back, lower under control (~2 s).
 - Pull with both arms together (stable) or alternate arms; keep the torso still on the pad.
@@ -28,7 +28,7 @@
 | | Reps per set | Why |
 |---|---|---|
 | Minimum | 6 | **[convention]** Below 6 at the working load: the load is too heavy (or a different machine), reduce it |
-| Optimal range | 8–12 | Adaptations occur "across a wide spectrum of loading zones" [S1], so any moderate range works; 8–12 itself is **[convention]** (methodology default for machine compounds). The earlier claim that RippedBody [S8] calls 8–12 "the traditional range" was not in that source and is removed. |
+| Optimal range | 8–12 | Nippard programs a chest-supported machine row at **3 × 10–12** (primary video [N3]), inside this range. Adaptations occur "across a wide spectrum of loading zones" [S1], so any moderate range works; 8–12 itself is **[convention]** (methodology default for machine compounds). The earlier claim that RippedBody [S8] calls 8–12 "the traditional range" was not in that source and is removed. |
 | Maximum | 12 | **[convention]** All 3 sets at 12 at RIR 2: add weight next session |
 | Target RIR | 2 (last set 1–2) | Failure vs. non-failure: trivial hypertrophy advantage (ES 0.19) [S2], though hypertrophy improves somewhat as sets end closer to failure (Robinson 2024, see methodology). RIR 2 is a **[convention]** because climbing adds back/grip fatigue (R-18). Overrides the methodology default (RIR 1) for that reason. |
 
@@ -81,6 +81,7 @@ Source: `data/raw/2026-10-25_hevy.csv`, 12 sessions (2026-04-12 to 2026-10-25). 
 - [S8] Andy Morgan (RippedBody), Progression guide (coach, not research): autoregulated double progression, "adjust load ~4% up or down for every rep outside the range". https://rippedbody.com/progression/
 - [S9] Schoenfeld BJ, Grgic J, Ogborn D, Krieger JW (2017). Strength and hypertrophy adaptations between low- vs. high-load resistance training: a systematic review and meta-analysis. *JSCR* 31(12):3508–3523. https://doi.org/10.1519/JSC.0000000000002200
 - [N1] Jeff Nippard, "The Best And Worst Back Exercises (Ranked By Science)" (BarBend summary): https://barbend.com/news/jeff-nippard-ranks-best-and-worst-back-exercises/ (video: https://www.youtube.com/watch?v=jLvqKgW-_G8; the previously linked video 664VPfta8bA is a Maui Athletics clip embedded in the article, not Nippard's ranking)
+- [N3] Jeff Nippard, "The Ultimate PULL Workout For Muscle Growth [Back, Biceps, Rear Delts] (2023)" (2023-02-12), video https://www.youtube.com/watch?v=spKGN0XzErU, transcript https://rosetta.to/u/jeffnippard/the-ultimate-pull-workout-for-muscle-growth-back-biceps-rear-delts-2023 (primary; auto-captions): chest-supported machine row 3 × 10–12, a different grip each set, squeeze the shoulder blades.
 - [N2] Jeff Nippard, how hard to train (Fitness Volt summary of his newsletter / Instagram post https://www.instagram.com/p/C5L5TPtu3CA/): https://fitnessvolt.com/jeff-nippard-how-hard-should-you-train/
 - Project methodology: [`../methodology.md`](../methodology.md)
 
@@ -103,3 +104,15 @@ Every claim was checked against the linked page (WebFetch).
 | Nippard 1–2 RIR, last set to failure [N2] | supported | Secondary; primary Instagram link added |
 | Rep progression ≈ load progression [S3] | supported | – |
 | History: 12 sessions, 70 × 10 plateau, 80 × 4, anomaly 2026-08-15 | supported (from his data) | – |
+
+## Review 2026-10-28
+Second, deeper pass (row is B#3, right after the pull-up/dip superset; climbing Mon + Fri).
+
+| Item | Finding | Change |
+|---|---|---|
+| Technique cues | Shoulder-blade squeeze now sourced to a primary Nippard video [N3]; seat height, 1 s pause, 2 s eccentric still unsourced | Partly sourced; rest stays **[convention]** (standard machine-row cues, no source found that sets the numbers) |
+| Range 8–12, RIR 2 | Nippard uses 3 × 10–12 on a chest-supported machine row [N3]; RIR 2 kept for climbing (R-18) | No change |
+| Warm-up | None in the plan: the back is already warm from 4 pull-up sets (methodology §14, "same muscles already warm") | No change |
+| Position after explosive pull-ups | Pull-ups are at ~RIR 3 and short, so little carry-over fatigue; on 2026-10-25 the row also came after pull-ups (70×8, 65×8, 60×8, reps capped by the Hevy target 8) | No change |
+| Weekly pulling volume | ~14 direct back sets/week + 2 climbing days; diminishing returns per extra set (Pelland 2026, methodology §11) argue against adding sets, not for removing them | No change |
+| 2026-11-01 target 3 × 10 @ 65 kg | He has done 70 × 10 (07-12, 07-19, 09-13) and 65 × 10; 65 kg × 10 at RIR 2 is realistic | **No change** |

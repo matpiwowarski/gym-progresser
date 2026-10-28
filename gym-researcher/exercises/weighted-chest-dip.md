@@ -2,14 +2,15 @@
 
 - slug: `weighted-chest-dip`
 - CSV aliases: `Chest Dip (Weighted)` (`weight_kg` = added load; empty = bodyweight). `Chest Dip` = bodyweight version of the same movement (count as added load 0). Do **not** merge `Triceps Dip` / `Triceps Dip (Weighted)` (April–June 2026: upright torso, different emphasis) or any assisted dip.
-- last updated: 2026-10-25
+- last updated: 2026-10-28
 - related: bench press is priority #1 (R-13); muscle-up goal [`../goals/muscle-up.md`](../goals/muscle-up.md)
 
 ## Technique
-- Parallel bars, grip about shoulder width; dip belt with the plate hanging between the legs.
-- Start locked out at the top, shoulders depressed (not shrugged).
-- **Slight forward lean** and controlled descent to bias the chest: a quote **attributed** to Nippard by BoxRox with no link to where he said it [N2]; treat it as coaching opinion. No study found that measures chest activation vs. torso lean. Elbows travel back and slightly out (**[convention]**, common cue, no source).
-- Depth: go down until the upper arm is about parallel to the floor / a strong stretch in the chest, without forcing extra shoulder extension. On a bar dip the shoulder already reaches ~88% (±10%) of the lifter's own maximal extension range on average [S6]. That deeper reps add shoulder stress without extra chest work is **[convention]**: a reasonable inference from [S6], which did not test depth.
+- Parallel bars, grip just outside shoulder width (Nippard [N5]); dip belt with the plate hanging between the legs (Nippard names a loading belt [N5]). Knees together, hips extended so the body does not tip [N5].
+- Start locked out at the top, shoulder blades **retracted and depressed**, upper back extended, and keep them there for the whole rep. Nippard calls anterior tipping of the shoulder blades (shoulders rolling forward) "the most common error on the dip" and links it to shoulder problems [N5].
+- **Slight forward lean** to bias the chest, not so far that it looks like a floating push-up; staying fully upright reduces pec involvement and can stress the shoulder (Nippard, primary video [N5]). No study found that measures chest activation vs. torso lean. Elbows travel back and slightly out (**[convention]**, common cue; Nippard's video does not address elbow flare).
+- Lower under control in ~2 s with no pause at the bottom (Nippard [N5]).
+- Depth: go down until the upper arm is about parallel to the floor (Nippard: for most people with healthy shoulders; some stop slightly short of 90° [N5]), without forcing extra shoulder extension. On a bar dip the shoulder already reaches ~88% (±10%) of the lifter's own maximal extension range on average [S6]. That deeper reps add shoulder stress without extra chest work is **[convention]**: a reasonable inference from [S6], which did not test depth.
 - Drive up to full elbow lockout (the lockout is the muscle-up's final phase, see goal doc).
 
 ## Common mistakes
@@ -32,7 +33,7 @@
 | | Reps per set | Why |
 |---|---|---|
 | Minimum | 6 | **[convention]** Fewer than 6 on the first working set: load too heavy, remove one increment |
-| Optimal range | 6–10 | Hevy target 5–10. Heavier loads (>60% 1RM) gave larger 1RM gains, hypertrophy was similar [S1]; adaptations occur "across a wide spectrum of loading zones" [S2]. The exact 6–10 window is **[convention]** (methodology default for weighted dips). |
+| Optimal range | 6–10 | Hevy target 5–10. Nippard's own zone for **loaded** dips is about 6–12 reps (primary video [N5]); 6–10 sits inside it. Heavier loads (>60% 1RM) gave larger 1RM gains, hypertrophy was similar [S1]; adaptations occur "across a wide spectrum of loading zones" [S2]. The exact 6–10 window is **[convention]** (methodology default for weighted dips). |
 | Maximum | 10 | **[convention]** All 3 sets at 10 reps at target RIR: add weight |
 | Target RIR | 2 (last set 1) | Failure vs. non-failure: only a trivial hypertrophy advantage (ES 0.19) [S3b]; but a meta-regression finds hypertrophy improves as sets end closer to failure while strength is similar across RIR [S3]. RIR 2 is a **[convention]** trade-off (bench priority, shoulder stress). |
 
@@ -67,7 +68,8 @@ Source: `data/raw/2026-10-25_hevy.csv`: 9 sessions of `Chest Dip (Weighted)` (20
 - Always a ramp: e.g. 2026-07-19: bw×10, 10×8, 20×6, 15×8; latest 2026-10-25: **10×10, 15×6, 20×5, 20×5**.
 - Best sets: **+25 kg × 3** (2026-09-13), **+20 kg × 6** (07-19, 09-13), +15 kg × 8 (07-19), +10 kg × 10 (10-25). Bodyweight: **12 reps** (2026-08-15).
 - Trend: top sets stuck around +20 kg × 4–6 since July; 2026-10-25 had two sets at +20 kg (more volume at top load than before).
-- Suggested next session: **3 × +15 kg**, aim 6–10 (he has done 15×6–8); move to 17.5/20 kg once 3×10 is done.
+- **Only post-bench data point: 2026-10-18** (bench 60×6, 65×6, 70×4, 65×8 first): dips were bw×9, **+10×6, +10×6**, versus +15×6–8 and +20×5–6 when dips came first. So bench before dips cost roughly 3–4 reps at a given load that day (one session; RIR not logged).
+- Suggested next session (review 2026-10-28, dips now after bench 4 × 8 @ 60 kg): **3 × 7 @ +10 kg** (the 2026-10-18 post-bench result +1 rep); +12.5 kg is fine if set 1 is clearly RIR ≥3. Then double progression to 3 × 10.
 
 ## Equipment and anomaly notes
 - Added load is exact, so gym/machine anomalies (R-11) mostly do not apply; bodyweight changes and bar width do. Narrow vs. wide dip stations change difficulty noticeably; note a different station in Hevy.
@@ -92,6 +94,7 @@ Jeff Nippard:
 - [N1] Chest exercise ranking (summaries): https://barbend.com/jeff-nippard-ranks-chest-exercises-for-hypertrophy, https://fitnessvolt.com/jeff-nippard-best-and-worst-chest-exercises (video: https://www.youtube.com/watch?v=fGm-ef-4PVk)
 - [N2] BoxRox, dips for chest and shoulders (Nippard quotes, embedded video): https://www.boxrox.com/?p=201304
 - [N3] Fundamentals Hypertrophy Program (Boostcamp listing): https://www.boostcamp.app/users/vmY3Wd-jeff-nippard-lu-fundamentals-hypertrophy-program
+- [N5] Jeff Nippard, "How To Do Dips For A Bigger Chest and Shoulders (Fix Mistakes!)" (2019-03-05), video https://www.youtube.com/watch?v=yN6Q1UI_xkE, transcript https://rosetta.to/u/jeffnippard/how-to-do-dips-for-a-bigger-chest-and-shoulders-fix-mistakes (primary; auto-captions). Supersedes [N2] for the lean cue.
 - [N4] How hard to train (Fitness Volt summary of his newsletter / Instagram post https://www.instagram.com/p/C5L5TPtu3CA/): https://fitnessvolt.com/jeff-nippard-how-hard-should-you-train/
 - Project methodology: [`../methodology.md`](../methodology.md)
 
@@ -119,3 +122,16 @@ Every claim was checked against the linked page (WebFetch). Sets stay at 3 (PD-0
 | Nippard 1–2 RIR [N4] | supported | Applies to >1 year of training; primary Instagram link added |
 | History numbers (sessions, best sets, 12 bw reps) | supported (from his data) | – |
 | No study on dip → bench 1RM transfer | supported | Kept as stated |
+
+## Review 2026-10-28
+Second, deeper pass (Sunday: bench 4 × 8 → pull-up/dip superset, PD-006/PD-007).
+
+| Item | Finding | Change |
+|---|---|---|
+| Forward lean (was weak, BoxRox only) | Primary Nippard video confirms: slight lean, not fully upright [N5] | Source upgraded |
+| Shoulder position, depth, tempo | Nippard: retract + depress the shoulder blades, anterior scapular tilt is the most common error, upper arm ~parallel, ~2 s down [N5] | Cues added with source |
+| Elbows back and slightly out | Not in Nippard's video or any other source found | Stays **[convention]** |
+| Range 6–10 | Nippard: ~6–12 for loaded dips [N5] | Partly sourced; no change |
+| Warm-up bw × 5 (PD-008) | Methodology §14 "later compound, same muscles warm" (after bench) | No change |
+| Superset with pull-ups | Agonist-antagonist pairing keeps volume (see `pull-up.md` [S14]–[S16]); dips spare the lats mostly, shoulders get both | No change |
+| 2026-11-01 target 3 × 7 @ +15 kg | The only post-bench session (2026-10-18) managed +10 × 6 twice; +15 × 7 is likely RIR 0 or a miss | **RECOMMENDED PLAN CHANGE: 3 × 7 @ +10 kg** |

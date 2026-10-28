@@ -2,10 +2,10 @@
 
 - slug: `cable-behind-the-back-curl`
 - CSV aliases: `Behind the Back Curl (Cable)` (exercise note: "Single arm"). Also known as the face-away Bayesian cable curl.
-- last updated: 2026-10-25
+- last updated: 2026-10-28
 
 ## Technique
-- Performed **single arm**: stand facing away from a low/mid cable, one step forward, staggered stance. The working arm is slightly behind the torso, so the biceps starts stretched ("arms back behind your torso, you get maximum stretch", Nippard [N1]). Stance details are **[convention]**.
+- Performed **single arm**: set the cable at about hand height and stand facing away from it, one or two steps forward (Nippard, primary video [N4]; he curls both arms together but says "you can always do one arm at a time" [N4]). The working arm is slightly behind the torso, so the biceps starts stretched ("by placing your arms back behind your torso you get maximum stretch on the biceps" [N4]). Staggered stance is **[convention]**.
 - Keep the upper arm still (the elbow may drift forward slightly at the top). Curl to full flexion, squeeze, lower slowly (~2 s) back to a full stretch.
 - Do both arms with the same load and reps; start with the weaker arm (**[convention]**, common practice, no source).
 
@@ -75,6 +75,7 @@ Source: `data/raw/2026-10-25_hevy.csv`, 4 sessions (2026-07-19, 2026-09-13, 2026
 - [S3] Plotkin D et al. (2022). Progressive overload without progressing load? *PeerJ* 10:e14142. https://peerj.com/articles/14142
 - [S5] Pedrosa GF, Simões MG, Figueiredo MOC, Lacerda LT, Schoenfeld BJ, Lima FV, Chagas MH, Diniz RCR (2023). Training in the initial range of motion promotes greater muscle adaptations than at final in the arm curl. Peer-reviewed, open access (journal not shown on the DOAJ record). https://doaj.org/article/824ca148bd994cfeb0d59b21d834e8ee
 - [N1] Jeff Nippard, "Best and worst biceps exercises" (summary): https://fitnessvolt.com/jeff-nippard-ranks-best-and-worst-bicep-exercises/ (video: https://www.youtube.com/watch?v=GNO4OtYoCYk)
+- [N4] Jeff Nippard, "The Best And Worst Biceps Exercises" (2024-10-19), video https://www.youtube.com/watch?v=GNO4OtYoCYk, transcript https://rosetta.to/u/jeffnippard/the-best-and-worst-biceps-exercises (primary; auto-captions): S tier, cable at hand height, 1–2 steps forward, one arm at a time is fine; no rep prescription.
 - [N2] Jeff Nippard, how hard to train (Fitness Volt summary of his newsletter / Instagram post https://www.instagram.com/p/C5L5TPtu3CA/): https://fitnessvolt.com/jeff-nippard-how-hard-should-you-train/
 - [N3] Jeff Nippard, 1-year transformation workout (Fitness Volt summary): https://fitnessvolt.com/jeff-nippard-workout-blueprint-1-year-to-transform-his-physique/
 - Project methodology: [`../methodology.md`](../methodology.md)
@@ -95,3 +96,15 @@ Every claim was checked against the linked page (WebFetch).
 | Stall / climbing no-stall / climber's-elbow rule | convention | Tagged; climber's-elbow link marked unsourced |
 | "10 × 10, 10 × 6/8 every time" | corrected | Latest session was 10 × 8, 10 × 8; listed per session (his data) |
 | History: 4 sessions, flat at 10 kg, best 7.5 × 12 | supported (from his data) | – |
+
+## Review 2026-10-28
+Second, deeper pass (B#5, after three pulling exercises; climbing Mon + Fri loads biceps and forearms).
+
+| Item | Finding | Change |
+|---|---|---|
+| S tier, stretch rationale (was via Fitness Volt) | Confirmed in the primary transcript [N4] | Source upgraded |
+| Setup (cable height, steps forward, single arm) | Now from Nippard [N4]; staggered stance, weaker arm first and 2 s tempo still unsourced | Partly sourced; rest stays **[convention]** (common cues, no source sets them) |
+| 8–15 range, RIR 2 | Nippard gives no reps in the ranking; his 1-year program 2 × 8–10 [N3] (secondary). Wide range needed for the 2.5 kg step (25% of 10 kg, methodology §4) | No change |
+| Rest 1:30 alternating arms (PD-006) | Each arm rests while the other works (~3 min per arm) | No change |
+| Climbing load | Monday climbing is ~24 h after; RIR 2 and only 3 sets keep it moderate | No change |
+| 2026-11-01 target 3 × 12 @ 7.5 kg per arm | He did 7.5 × 12 after two 10 kg sets (09-13) and 10 × 10 several times; 3 × 12 at RIR 2 is realistic | **No change** |

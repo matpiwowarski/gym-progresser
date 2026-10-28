@@ -2,12 +2,13 @@
 
 - slug: `cable-lat-pulldown`
 - CSV aliases: `Lat Pulldown (Cable)`. Do **not** merge with `Lat Pulldown (Machine)` (a different machine with a different load scale: 35–72.5 kg there vs. 35–60 kg on the cable). One `Lat Pulldown (Machine)` session (2026-07-29) carries the note "Muscle up"; its meaning is unknown (open question), it is not part of this card.
-- last updated: 2026-10-25
+- last updated: 2026-10-28
 
 ## Technique
-- Thigh pads snug, slight backward lean (~10–20°), chest up (**[convention]**: common cue; no source found for the angle).
-- Grip: wide pronated bar or close neutral handle; both are tier 1 / S tier for Nippard [N1].
-- Start from a full overhead stretch (arms long, shoulders allowed to rise), pull the elbows down towards the ribs until the bar is at upper chest; pause briefly, return in ~2 s to the full stretch (stretch emphasis: Nippard's criteria [N1]; pause and tempo **[convention]**).
+- Thigh pads snug. Before the first rep lift the chest (upper back extended) and depress the shoulder blades; a moderate lean back is fine if it feels natural, but the cable should still travel in a fairly straight line seen from the side (Nippard, primary video [N5]). The earlier "~10–20°" angle had no source and is dropped.
+- Grip: medium double-overhand, about 1–1.5× shoulder width (Nippard [N5]); a wide pronated bar or close neutral handle are both top tier in his ranking [N1].
+- Pull the elbows **down and in** (not just the hands): seen from above, the elbows move forward only ~10–15°; ~45° shifts the work towards shoulder extension (Nippard [N5]). Pull until the bar lightly touches the upper sternum [N5].
+- Resist the negative so the lats stretch at the top, then lift the chest and depress the shoulder blades again before the next rep [N5]. Pause and ~2 s eccentric: **[convention]** (Nippard gives no tempo numbers).
 - Pull until the upper arm is aligned with the body; pulling further back, behind the torso, costs the lats leverage (Nippard cue for the one-arm pulldown, via Fitness Volt) [N2].
 
 ## Common mistakes
@@ -28,7 +29,7 @@
 | | Reps per set | Why |
 |---|---|---|
 | Minimum | 8 | **[convention]** Fewer than 8 on the first set: load too heavy (or a different stack), reduce one increment |
-| Optimal range | 8–12 | Hypertrophy slot: adaptations occur across a wide spectrum of loading zones [S2]. 8–12 itself is **[convention]** (moderate loads, kinder to elbows already loaded by climbing, R-18; the elbow point is our reasoning, not sourced). Nippard's beginner program has lat pulldown 3 × 10 @8 [N3] |
+| Optimal range | 8–12 | Nippard calls moderate weight for about 8–12 reps the sweet spot for pulldowns (primary video [N5]); adaptations occur across a wide spectrum of loading zones [S2]; his beginner program has 3 × 10 @8 [N3]. (Kinder to elbows already loaded by climbing: our reasoning, not sourced.) |
 | Maximum | 12 | **[convention]** All 3 sets at 12 at target RIR: add weight |
 | Target RIR | 2 (last set 1) | Failure vs. non-failure: trivial hypertrophy advantage (ES 0.19) [S3b], although hypertrophy improves somewhat closer to failure (Robinson 2024, methodology). RIR 2 is a **[convention]** because of climbing fatigue; it overrides the methodology default (RIR 1) |
 
@@ -61,7 +62,7 @@ Source: `data/raw/2026-10-25_hevy.csv`, 11 sessions of `Lat Pulldown (Cable)` (2
 - Since late June: higher reps, ramped sets: 42.5×12, 50×10, 60×4 (07-05); 45×12, 45×8, 45×10 (07-19); 45×12, 50×8, 50×8 (08-23); latest **45×10, 50×8, 50×8** (2026-10-18).
 - Best sets: 60 × 4 (07-05), **50 × 10** (07-05), 45 × 12 (07-19, 08-23).
 - Trend: flat since July (50 kg × 8–10). Not logged on 2026-10-25.
-- Suggested next session: **3 × 47.5 kg**, aim 10–12; then 50 kg once 3 × 12 is done.
+- Suggested next session (review 2026-10-28): **3 × 9 @ 47.5 kg**. Reason: his ramp sets suggest ~10–11 reps to failure at 47.5 kg (50 × 8 twice on 10-18, 50 × 10 once on 07-05; RIR not logged), the pulldown is now the third pulling exercise after pull-ups and rows, and the gap since 10-18 is 14 days (methodology §7: repeat, no progression required). 3 × 10 is possible on set 1 but would put sets 2–3 near failure. Then double progression to 3 × 12 → 50 kg.
 
 ## Equipment and anomaly notes
 - Cable stacks differ between gyms (pulley ratios, stack plate size), so the same number is not comparable across gyms (R-11). If reps jump/drop >~30% at the same load, suspect a different station (**[convention]**; the engine's actual rule is the >15% e1RM deviation in methodology section 8).
@@ -84,6 +85,7 @@ Jeff Nippard:
 - [N1] Back exercise ranking (summaries): https://barbend.com/jeff-nippard-ranks-best-and-worst-back-exercises, https://fitnessvolt.com/jeff-nippard-best-and-worst-back-exercises (video: https://www.youtube.com/watch?v=jLvqKgW-_G8)
 - [N2] Back & biceps workout: https://fitnessvolt.com/jeff-nippard-back-and-biceps-workout-backed-by-science/ (video: https://www.youtube.com/watch?v=DXL18E7QRbk)
 - [N3] Fundamentals Hypertrophy Program (Boostcamp listing): https://www.boostcamp.app/users/vmY3Wd-jeff-nippard-lu-fundamentals-hypertrophy-program
+- [N5] Jeff Nippard, "How To Build A V-Tapered Back: Lat Training Dos and Don'ts" (2019-09-17), video https://www.youtube.com/watch?v=O94yEoGXtBY, transcript https://rosetta.to/u/jeffnippard/how-to-build-a-v-tapered-back-lat-training-dos-and-don-ts (primary; auto-captions)
 - [N4] How hard to train (Fitness Volt summary of his newsletter / Instagram post https://www.instagram.com/p/C5L5TPtu3CA/): https://fitnessvolt.com/jeff-nippard-how-hard-should-you-train/
 - Project methodology: [`../methodology.md`](../methodology.md)
 
@@ -106,3 +108,15 @@ Every claim was checked against the linked page (WebFetch).
 | Climbing 24–48 h no-stall rule [S7] | corrected | Flagged as extrapolated from a competition study |
 | 2.5 kg stack steps; 10% stall drop; >30% rep jump = other station | convention | Tagged; steps confirmed in his data |
 | History: 11 sessions, ramps, best sets, flat since July | supported (from his data) | – |
+
+## Review 2026-10-28
+Second, deeper pass (pulldown is B#4: after pull-ups and the row; climbing Mon + Fri).
+
+| Item | Finding | Change |
+|---|---|---|
+| Lean "~10–20°" (convention) | Nippard: moderate lean is fine if natural, cable path fairly vertical [N5]; no source gives an angle | Angle dropped, Nippard's cue used |
+| Elbow path, bar height, grip, scapular depression | All stated in a primary Nippard video [N5] | Cues added with source |
+| 8–12 range (convention) | Nippard: about 8–12 reps is the sweet spot for pulldowns [N5] | **Convention tag replaced** |
+| Tempo / pause numbers | Not in any source found | Stays **[convention]** |
+| Pulling volume | Third pulling exercise on Sunday + climbing Monday ~24 h later; RIR 2 keeps it moderate; adding sets is not supported (diminishing returns, Pelland 2026) | No change |
+| 2026-11-01 target 3 × 10 @ 47.5 kg | ~10–11 RM estimate, 14-day gap, after two other pulls → sets 2–3 would be ~RIR 0 | **RECOMMENDED PLAN CHANGE: 3 × 9 @ 47.5 kg** (small) |

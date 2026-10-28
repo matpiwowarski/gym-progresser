@@ -2,7 +2,7 @@
 
 - slug: `cable-overhead-triceps-extension`
 - CSV aliases: `Overhead Triceps Extension (Cable)`
-- last updated: 2026-10-25
+- last updated: 2026-10-28
 
 ## Technique
 - Face away from the cable (rope or straight bar), staggered stance, torso slightly forward, elbows pointing up/forward, roughly shoulder-width apart (**[convention]**: setup cues, no source).
@@ -63,7 +63,7 @@ Source: `data/raw/2026-10-25_hevy.csv`, 5 sessions. The first three (2026-06-24 
 - The workout position matters: compare only sessions from the same slot (B#6) for stall logic (**[convention]**).
 
 ## Jeff Nippard's take
-- Nippard ranks the **cable overhead extension S tier with a straight bar (A tier with a rope)** and calls it the top all-around triceps exercise, "validated as a superior exercise in long-term hypertrophy studies" [N1]. The "~40% more triceps growth than pushdowns" figure is stated by the BarBend summary, not quoted from him; it matches Maeo's whole-triceps result (+19.9% vs +13.9%, i.e. ~43% more) [S4].
+- Nippard ranks the **cable overhead extension S tier with a straight bar (A tier with a rope)** and calls it the top all-around triceps exercise, "validated as a superior exercise in long-term hypertrophy studies" [N1]. **Correction 2026-10-28:** the "~40%" figure *is* his: in the video he says "this 2023 study found that overhead extensions caused about 40% more triceps growth than press downs" (primary transcript [N4]); it matches Maeo's whole-triceps result (+19.9% vs +13.9%, i.e. ~43% more) [S4]. On the rope (A tier) he adds that he does not think the difference from the bar is huge long term if you push hard and track progress [N4].
 - In his own 1-year program: cable overhead triceps extension 2 × 8–10 [N3].
 - **Cross-check (agrees):** Maeo et al. found +28.5% vs. +19.6% long-head volume, and +14.6% vs. +10.5% for the lateral/medial heads, overhead vs. pushdown (21 **untrained** adults, 12 weeks, 2×/week, 5 × 10, 90° elbow range) [S4, S7]. His rule of the last set to failure on low-risk exercises [N2] is reflected in the last-set RIR 0–1.
 
@@ -74,6 +74,7 @@ Source: `data/raw/2026-10-25_hevy.csv`, 5 sessions. The first three (2026-06-24 
 - [S7] Stronger By Science, analysis of [S4]. https://www.strongerbyscience.com/?p=57800
 - [S8] Andy Morgan (RippedBody), Progression guide (coach, not research). https://rippedbody.com/progression/
 - [N1] Jeff Nippard, "The Best & Worst Triceps Exercises" (summary): https://barbend.com/news/jeff-nippard-ranks-best-and-worst-triceps-exercises/ (video: https://youtu.be/OpRMRhr0Ycc)
+- [N4] Jeff Nippard, "The Best & Worst TRICEPS Exercises (Ranked Using Science)" (2024-05-24), video https://www.youtube.com/watch?v=OpRMRhr0Ycc, transcript https://rosetta.to/u/jeffnippard/the-best-worst-triceps-exercises-ranked-using-science (primary; auto-captions). Gives no stance/elbow cues and no reps for this exercise.
 - [N2] Jeff Nippard, how hard to train (Fitness Volt summary of his newsletter / Instagram post https://www.instagram.com/p/C5L5TPtu3CA/): https://fitnessvolt.com/jeff-nippard-how-hard-should-you-train/
 - [N3] Jeff Nippard, 1-year transformation workout (Fitness Volt summary): https://fitnessvolt.com/jeff-nippard-workout-blueprint-1-year-to-transform-his-physique/
 - Project methodology: [`../methodology.md`](../methodology.md)
@@ -96,3 +97,15 @@ Every claim was checked against the linked page (WebFetch). Maeo protocol detail
 | Same-slot stall comparison "B#7" | corrected | B#6 |
 | ~4% per rep rebase [S8] | supported | Labelled coach rule of thumb |
 | History: 5 sessions, 17.5 × 12 best, Sunday 17.5 × 7 / × 6 | supported (from his data) | Causes labelled as interpretation |
+
+## Review 2026-10-28
+Second, deeper pass (B#6, after bench 4 × 8 and dips 3 sets on the same day).
+
+| Item | Finding | Change |
+|---|---|---|
+| "~40% figure is BarBend's, not Nippard's" (2026-10-25 audit) | Wrong: he says it himself in the video [N4] | **Corrected** |
+| Bar S tier / rope A tier | Confirmed in the primary transcript [N4] | Source upgraded |
+| Setup cues (stance, elbows) | Nippard's ranking gives none [N4]; no other source checked sets them | Stay **[convention]** (standard cable cues) |
+| 8–12, RIR 1 (last set 0–1) | Isolation, low risk; Nippard takes the last set of low-risk exercises to failure [N2] | No change |
+| Pre-fatigue | Comes after bench + dips (both triceps-heavy). On 2026-10-25 it came after dips, incline and OHP and he still did 15 × 12 | No change |
+| 2026-11-01 target 3 × 11 @ 15 kg | 15 × 12 done on 10-25 (before a 17.5 kg set), and the pressing load before it is now smaller (no incline/OHP) | **No change** |

@@ -1,7 +1,7 @@
 # Goal: first bar muscle-up
 
 - requirement: R-14 (skill goal), with R-18 (football 1×, bouldering 1×, rope climbing 1× per week)
-- last updated: 2026-10-25
+- last updated: 2026-10-28
 - related cards: [`weighted-pull-up.md`](../exercises/weighted-pull-up.md) (A#2), [`pull-up.md`](../exercises/pull-up.md) (B#2a), [`weighted-chest-dip.md`](../exercises/weighted-chest-dip.md) (B#2b), [`machine-iso-lateral-row.md`](../exercises/machine-iso-lateral-row.md) (B#3), [`cable-lat-pulldown.md`](../exercises/cable-lat-pulldown.md) (B#4). Slot numbers follow PD-006.
 - methodology: [`../methodology.md`](../methodology.md)
 
@@ -28,8 +28,8 @@ Gates are this project's proposal built from the benchmarks above (coach consens
 
 ### Stage 1: strength + height base (now)
 - Gate to Stage 2 (**[convention]**, lower end of the coach ranges): **≥ 10 strict pull-ups** in one set and **3 × 3 chest-to-bar**.
-- Plan slots: A#2 weighted 4 × 4–6 (strength), B#2a explosive 4 × 5–8 to the chest (power/height), B#2b dips 3 sets (lockout), B#3 row + B#4 pulldown (volume).
-- Technique work (slot 0 block, PD-006): false-grip hangs / false-grip pull-ups (the r/bwf wiki lists false-grip pull-ups as the first drill [S15]); scapular pulls [S9]; hollow-body hold (**[convention]**, no source checked).
+- Plan slots: A#2 weighted 4 × 4–6 (strength), B#2a explosive 4 × 3–6 to the chest (power/height; range changed 2026-10-28, see `pull-up.md`), B#2b dips 3 sets (lockout), B#3 row + B#4 pulldown (volume).
+- Technique work (slot 0 block, PD-006): false-grip hangs / false-grip pull-ups (the r/bwf wiki lists false-grip pull-ups as the first drill [S15]; CrossFit lists false-grip hangs in its ring muscle-up progression [S19]); scapular pulls [S9]; hollow-body hold (sourced 2026-10-28, see "Technique block" below).
 
 ### Stage 2: transition drills
 - Low-bar transitions with feet on the floor: 2–3 × 5–6. **Note:** this dosage is from CrossFit's **ring** template (low-ring transitions: week 1 2 × 5, week 2 2 × 6, week 3 3 × 5) [S12]; using it on a low bar is our adaptation. BarBend step 3: assisted transitions, then remove floor contact and raise the rings/bar [S13].
@@ -55,11 +55,22 @@ StrengthLog lists the false grip as a key element, used "to pull yourself higher
 | Slot | Role for the muscle-up | Card rule |
 |---|---|---|
 | A#2 Pull Up (Weighted), 4 sets | Max pulling strength (more reserve at bodyweight) | 4–6 reps, RIR 2, +2.5 kg at 4 × 6 |
-| B#2a Pull Up "Dynamic & high", 4 sets | Speed and pull height, the most specific slot | 5–8 fast reps, RIR 3; at 4 × 8 raise the height standard (chest → sternum → waist), no load |
+| B#2a Pull Up "Dynamic & high", 4 sets | Speed and pull height, the most specific slot | 3–6 fast reps, stop at slowdown (~RIR 3); at 4 × 6 raise the height standard (chest → sternum → waist), no load |
 | B#2b Chest Dip (Weighted), 3 sets (PD-007) | Dip/lockout strength (already sufficient) + bench (R-13) | 6–10 reps, RIR 2 |
 | B#3 Iso-Lateral Row, B#4 Lat Pulldown | Back volume / hypertrophy | 8–12 reps, RIR 2 |
 
 Since PD-006 the plan has a 5–10 min technique block (slot 0) on Sunday for transitions, kip and negatives. That strength alone is not enough is our reading of the coaches' step-by-step skill progressions [S11][S13], not a quoted claim.
+
+## Technique block (slot 0, Sunday, 5–10 min)
+Quality only, far from fatigue. Doses are low on purpose: the block is also the general warm-up (PD-006) and Mateusz climbs on Monday.
+
+| Drill | Dose | What the sources say | Status |
+|---|---|---|---|
+| Scapular pulls (dead hang → shoulders down, no elbow bend) | 2 × 8 | Antranik: "a scapular pull at the start of each rep", shoulders down and away from the ears before bending the elbows [S9]; Nippard gives the same setup for pull-ups/pulldowns (see `pull-up.md` [N4]) | Drill sourced; **dose [convention]** (no source gives sets/reps for the drill) |
+| False-grip hangs | 3 × 10–20 s | CrossFit: false-grip hangs are part of the progression to build "the grip and forearm endurance to hold the position under load" [S19]; practise it "in short holds" well before using it in a muscle-up, and it is "taxing on your forearms" [S20]. StrengthLog: the false grip helps pull higher and eases the transition [S11] | Drill and "short holds" sourced; **10–20 s × 3 [convention]**. Kept short because of climbing grip load (R-18). Note the grip choice below: for the first kipping bar muscle-up the plan uses the hand slide, so this drill is a lower priority than pulls and hollow body; it may be cut first if time is short |
+| Hollow-body hold on the floor (lower back pressed down, arms overhead or by the sides) | 2 × 20–30 s | Kipping and butterfly pull-ups are taught as a swing between an **arched** and a **hollow** position (Williamson & Price 2021, EMG study, 11 CrossFit athletes [S21]); kipping raised rectus abdominis (+16.6%) and external oblique (+14.6%) activity vs. strict pull-ups (Dinunzio 2017, 11 men, conference abstract [S22]). The r/bwf wiki cue for the muscle-up is "keep a hollow body position during the movement" [S15]. Coaches: keep the lower back "married to the floor", regress with bent knees (Ryan Hurst, GMB, ex-gymnast [S23]); hold the basic position for "at least 20 seconds" before progressing [S24]; a 20–30 s max hold is a "C+" grade, and under 30–45 s she prescribes 3–5 × 45 s of the bent-leg version (Emily Beers, BarBend [S25]) | Drill sourced (relevance: Stage 3 kip). **Dose 2 × 20–30 s [convention]**: below the BarBend practice dose because this is a warm-up block, not core training. If he cannot hold 20 s with the back flat, use the bent-knee regression [S23] |
+
+No research shows that hollow-body holds improve the kip or the muscle-up; the link is coaching practice plus the EMG data above (the kip uses the trunk muscles more). Jeff Nippard has no material on these drills.
 
 ## Climbing, football and recovery (R-18)
 - Weekly pulling: 14 direct back sets in the gym + bouldering + rope climbing. Gains per added weekly set diminish, much more for strength than for hypertrophy [S5]; per session, the "point of undetectable outcome superiority" for strength is ~2 direct sets (the authors warn it is not a firm threshold) [S16]. **Do not add pulling sets for the muscle-up** (**[convention]**, our conclusion); replace effort with skill practice instead.
@@ -87,6 +98,8 @@ Research:
 - [S8] Vereide V et al. (2022). Upper-body peak force and RFD in intermediate, advanced and elite climbers. *Front Sports Act Living* 4:888061. https://pmc.ncbi.nlm.nih.gov/articles/PMC9274001
 - [S16] Remmert JF, Pelland JC, Robinson ZP, Hinson SR, Zourdos MC (2025). Is there too much of a good thing? Meta-regressions of per-session volume on hypertrophy and strength (preprint). https://sportrxiv.org/index.php/server/preprint/view/537
 - [S17] Zieliński J, Grygorowicz M, Lewandowski J (2025). Epidemiology of musculoskeletal injuries among climbers: a systematic review. *J Funct Morphol Kinesiol* 11(1):19. https://pmc.ncbi.nlm.nih.gov/articles/PMC12821603
+- [S21] Williamson T, Price P (2021). A comparison of muscle activity between strict, kipping and butterfly pull-ups. *J Sport Exerc Sci* 5(2):149–155. https://research.stmarys.ac.uk/id/eprint/4703/1/Williamson-Price-2021.pdf (hollow/arch described in the methods, not measured kinematically)
+- [S22] Dinunzio C, Van Scoy J, Porter N, Cordice D, McCulloch R (2017). Kinematic and muscle activation differences between a standard pull-up and a dynamic CrossFit "kipping" pull-up. *Int J Exerc Sci: Conf Proc* 8(5):61. https://digitalcommons.wku.edu/ijesab/vol8/iss5/61 (abstract only)
 Coaches:
 - [S9] Antranik Kizirian, chest-to-bar pull-ups. https://antranik.org/chest-to-bar/
 - [S10] Lattice Training, pull-up session for climbers. https://latticetraining.com/blog/pull-up-workout-session-upper-body-strength-for-climbing.md
@@ -94,6 +107,11 @@ Coaches:
 - [S12] CrossFit, Developing a muscle-up (**ring** muscle-up). https://crossfit.com/pro-coach/developing-a-muscle-up
 - [S13] Mike Dewar (BarBend), Steps for the muscle-up (mainly rings; says the principles apply to the bar). https://barbend.com/steps-for-muscle-up
 - [S14] WODprep, Bar muscle-ups 3-step progression. https://wodprep.com/blog/bar-muscle-ups-3-step-progression/
+- [S19] CrossFit, Ring Training Part 3: Building Toward the Muscle-Up. https://www.crossfit.com/essentials/crossfit-ring-training-part-3
+- [S20] Stephane Rochet (CF-L3), CrossFit Ring Training Part 2: The Ring Positions You Need to Own. https://www.crossfit.com/essentials/crossfit-ring-training-part-2
+- [S23] Ryan Hurst (GMB Fitness), Hollow body. https://gmb.io/hollow-body/
+- [S24] The Barbell Physio, Keys to the hollow body hold (with Pamela Gagnon, gymnastics coach). https://thebarbellphysio.com/keys-hollow-body-hold/
+- [S25] Emily Beers (BarBend), The hollow body position. https://barbend.com/hollow-body-position-fitness/
 - [S15] r/bodyweightfitness wiki, Muscle-up (third-party mirror of a community wiki: **coaching opinion only**, used for technique drills, never for numbers). https://twt.omada.cafe/r/bodyweightfitness/wiki/exercises/muscle-up
 
 ## Source audit (2026-10-25)
@@ -126,3 +144,16 @@ Every claim was checked against the linked page (WebFetch).
 | Slot numbers (B#1 pull-up, B#2 dips 4 sets, B#5 pulldown) | corrected | B#2a, B#2b with 3 sets (PD-007), B#4 |
 | Best strict pull-up 7 | supported (from his data) | Unconfirmed bw × 8 on 2026-04-01 noted |
 | r/bwf wiki mirror [S15] | corrected | Kept only for technique drills, labelled community opinion |
+
+## Review 2026-10-28
+Second, deeper pass of the goal and the Sunday technique block.
+
+| Item | Finding | Change |
+|---|---|---|
+| Hollow-body hold had no source | Found: kip mechanics (hollow/arch swing [S21], more trunk activity in kipping [S22]), r/bwf cue [S15], coach cues and doses [S23][S24][S25] | **Sourced**; dose stays a labelled convention |
+| False-grip hangs dose | CrossFit lists the drill and advises short holds; forearm-taxing [S19][S20] | Drill sourced; 3 × 10–20 s stays **[convention]**; marked lowest priority (hand-slide method chosen for the bar) |
+| Scapular pulls 2 × 8 | Drill from Antranik [S9]; no dose found | Dose stays **[convention]** |
+| B#2a explosive pull-ups | Rep range changed to 3–6 (Lattice, Antranik, Sánchez-Moreno 2020 velocity-loss study; see `pull-up.md`) | Tables updated; **RECOMMENDED PLAN CHANGE: 4 × 4 fast C2B on 2026-11-01** (was 4 × 6) |
+| Superset pull-ups + weighted dips | Agonist-antagonist pairing keeps volume and gives more reps than traditional sets (Zhang 2025); not tested for explosive pull-ups (see `pull-up.md`) | Keep; fallback = PD-006 alternative order |
+| Pulling volume | ~14 direct back sets/week + 2 climbing days; Sunday's pulling is ~24 h before Monday climbing. Lattice advises against pull-ups **before** climbing [S10] (same-day advice, so this is an extrapolation) | No change; keep RIR 2–3 on all Sunday pulls, never to failure |
+| Stage 1 gate (≥10 strict pull-ups) | Low-velocity-loss pull-up training still raised maximal reps in [S12 of `pull-up.md`] (VL25 improved all variables) | No change; re-test max strict pull-ups once in ~4 weeks |
