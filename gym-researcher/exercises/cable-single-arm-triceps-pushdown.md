@@ -2,13 +2,19 @@
 
 - slug: `cable-single-arm-triceps-pushdown`
 - CSV aliases: `Single Arm Triceps Pushdown (Cable)` (Hevy). Different exercise: `Triceps Rope Pushdown`.
-- last updated: 2026-10-25
+- last updated: 2026-10-28
 - general rules: [methodology.md](../methodology.md)
 
 ## Technique
 *Cues are coaching practice **[convention]** unless linked; the ~90° return matches the range Maeo 2022 trained.*
 - High pulley, single handle; upper arm pinned to the side, slight forward lean.
 - Extend the elbow fully, pause briefly, control the return to ~90° or a bit more of elbow flexion.
+  The lockout matters: Nippard calls "the second half of the press down … the hardest part of that exercise"
+  ([*The Ultimate Push Workout* 2023](https://www.youtube.com/watch?v=c3pbe3qzatQ), via [transcript](https://rosetta.to/u/jeffnippard/the-ultimate-push-workout-for-muscle-growth-chest-shoulders-triceps-2023)).
+  He uses second-half partials there only as a superset finisher; this card keeps full range (full ROM ≥ partial on average, [Wolf 2023](https://journal.iusca.org/index.php/Journal/article/view/182)).
+- Elbows "comfortably tucked in and locked into place" and the shoulder kept still is Nippard's cue for skull crushers
+  ([*How To Build Huge Triceps*](https://www.youtube.com/watch?v=popGXI-qs98), 2018, via [transcript](https://rosetta.to/u/jeffnippard/how-to-build-huge-triceps-with-optimal-training-technique));
+  it applies to any elbow extension, but no primary Nippard cue for the single-arm pushdown itself was found.
 - Weaker arm first, match reps on the other arm. Same handle and pulley every session.
 
 ## Common mistakes
@@ -28,7 +34,7 @@
 | | Reps per set | Why |
 |---|---|---|
 | Minimum | 8 | below 8: drop one step **[convention]** |
-| Optimal range | 8–15 | hypertrophy accessory; Maeo 2022 grew the triceps with 5 × 10 reps 2×/week (untrained subjects, 12 wk); growth similar across loads when sets are hard ([Schoenfeld 2017](https://vuir.vu.edu.au/42281/)) |
+| Optimal range | 8–15 | hypertrophy accessory; Maeo 2022 grew the triceps with 5 × 10 reps 2×/week (untrained subjects, 12 wk); growth similar across loads when sets are hard ([Schoenfeld 2017](https://vuir.vu.edu.au/42281/)). Nippard advises "moderate weight somewhere in the 8 to 20 rep zone" for skull crushers to spare the elbows (same triceps video; a different exercise, context only) |
 | Maximum | 15 | all 3 sets at 15 → +1.25 kg **[convention]**: overrides the methodology's 10–15 default downwards (8) so heavier straight sets fit |
 | Target RIR | 1 (last set 0) | low-risk isolation; hypertrophy improves closer to failure ([Robinson 2024](https://lida.sport-iat.de/ta/Record/4089104?lng=en)) |
 
@@ -37,6 +43,9 @@ and dips (B#2b). The 3 sets are fixed by Mateusz (R-15). Per-session volume has 
 point is ~11 fractional sets per session ([Remmert/Pelland 2025 preprint](https://sportrxiv.org/index.php/server/preprint/view/537)),
 so the research does not say 3 is "enough"; it is a plan constraint. The wider range (8–15) absorbs the
 12–14% jump of each 1.25 kg step **[convention]**.
+
+**Rest 1:30** (plan, PD-006): each arm rests while the other works; no appreciable extra hypertrophy beyond 90 s
+([Singer 2024](https://frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2024.1429789/abstract)).
 
 ## Progression
 Double progression with straight sets (thresholds **[convention]**, methodology §3):
@@ -85,7 +94,9 @@ Source: `data/raw/2026-10-25_hevy.csv`, 6 sessions, 18 sets (2026-07-22 to 2026-
 - Plotkin D et al. 2022, PeerJ: load vs. rep progression. https://peerj.com/articles/14142
 - Remmert JF, Pelland JC et al. 2025, SportRxiv preprint: per-session volume. https://sportrxiv.org/index.php/server/preprint/view/537
 - Micro-progressions (coach article, no research cited; practical tip only): https://triagemethod.com/how-to-use-micro-progressions-in-the-gym/
-- Jeff Nippard: triceps ranking https://youtu.be/OpRMRhr0Ycc ; Min-Max https://www.boostcamp.app/users/p1xXzM-jeff-nippards-min-max
+- Wolf M et al. 2023, IJSC 3(1): partial vs full ROM meta-analysis. https://doi.org/10.47206/ijsc.v3i1.182
+- Singer A et al. 2024, Front Sports Act Living: inter-set rest and hypertrophy. https://frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2024.1429789/abstract
+- Jeff Nippard: push workout 2023 https://www.youtube.com/watch?v=c3pbe3qzatQ (transcript https://rosetta.to/u/jeffnippard/the-ultimate-push-workout-for-muscle-growth-chest-shoulders-triceps-2023) ; triceps technique 2018 https://www.youtube.com/watch?v=popGXI-qs98 (transcript https://rosetta.to/u/jeffnippard/how-to-build-huge-triceps-with-optimal-training-technique) ; triceps ranking https://youtu.be/OpRMRhr0Ycc ; Min-Max https://www.boostcamp.app/users/p1xXzM-jeff-nippards-min-max
 
 ## Source audit (2026-10-25)
 Each source was opened and checked against the claim.
@@ -104,3 +115,17 @@ Each source was opened and checked against the claim.
 | Range 8–15, +1.25 kg, stall 3, deload 10%, start 3×10 kg, 2× load = different machine | convention | tagged |
 | Micro-progression tip (Triage Method) | weak, kept | marked as practical tip only |
 | History: 6 sessions/18 sets, best 10×12, heavy set at 3–6 reps | supported (his data) | re-counted |
+
+## Review 2026-10-28
+
+Second, deeper pass (`../audits/2026-10-28-review-wednesday.md`).
+
+| Area | Finding | Change |
+|---|---|---|
+| Technique | All cues were [convention] | Lockout emphasis now from Nippard (2023 push workout); elbow/shoulder cue from his skull-crusher video, flagged as a transfer. No primary Nippard single-arm pushdown cue exists that we could find; pulley/handle and ~90° return stay [convention] |
+| ROM | No source | Wolf 2023 (full ROM); his second-half partials are a finisher, not used here |
+| Rep range | 8–15 | Context from Nippard's 8–20 for another elbow-extension exercise; kept |
+| Rest | 1:30 had no source | Singer 2024 |
+| Order / interference | After bench (triceps pre-fatigued, intended); sports do not load triceps | No change |
+| Next target | Skipped on 2026-10-28; 15 days since 2026-10-20 (gap rule: repeat the load) | Carries over: **3 × 8–15 @ 10 kg** per arm, RIR 1 |
+| RIR, increment, stall rules | Still sensible | No change |

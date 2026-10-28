@@ -2,17 +2,22 @@
 
 - slug: `machine-bicep-curl`
 - CSV aliases: `Bicep Curl (Machine)` (Hevy). Different exercises: `Preacher Curl (Machine)`, `Preacher Curl (Dumbbell)`.
-- last updated: 2026-10-25
+- last updated: 2026-10-28
 - general rules: [methodology.md](../methodology.md)
 
 ## Technique
 *Cues are coaching practice **[convention]** unless linked.*
 - Elbows aligned with the machine's pivot, upper arms flat on the pad, seat at the same setting every session.
 - Full range: from almost straight arms (control the stretch, ~2 s down) to full flexion without lifting the elbows off the pad.
-- No swinging or leaning back.
+  **Do not cut the bottom:** training the first part of the curl (elbow 0–68°, the stretched part) grew the biceps more at 70% of its length (CSA, p = 0.001) and raised full-ROM 1RM more
+  than training the last part (68–135°) ([Pedrosa 2023, Sports (Basel)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9960616); 19 untrained women, one arm per condition, 8 wk, 3×/week; no full-ROM group).
+  Full ROM is slightly better than partial ROM on average ([Wolf 2023](https://journal.iusca.org/index.php/Journal/article/view/182)). The ~2 s tempo is **[convention]**.
+- Control the eccentric: "the eccentric is just as or more important than the concentric" (Nippard, [*How To Build Huge Biceps*](https://www.youtube.com/watch?v=i1YgFZB6alI), 2018, via
+  [transcript](https://rosetta.to/u/jeffnippard/how-to-build-huge-biceps-optimal-training-explained)). Wrist neutral, no curling in.
+- No swinging or leaning back: going too heavy leads to "progressive cheating" where other muscles take over (same video).
 
 ## Common mistakes
-- Cutting the bottom (stretched) part of the range to lift more.
+- Cutting the bottom (stretched) part of the range to lift more (the part that grew the biceps most in Pedrosa 2023).
 - Elbows misaligned with the pivot (elbow discomfort, shifting tension).
 - Grinding to failure every set while also climbing twice a week (see recovery note).
 
@@ -28,7 +33,7 @@
 | | Reps per set | Why |
 |---|---|---|
 | Minimum | 8 | below 8: drop one step **[convention]** |
-| Optimal range | 8–12 | hypertrophy; similar growth across loads when sets are hard ([Schoenfeld 2017](https://vuir.vu.edu.au/42281/), [SBS](https://www.strongerbyscience.com/?p=57109)); preferring moderate loads for the elbows is **[convention]** (no study checked) |
+| Optimal range | 8–12 | hypertrophy; similar growth across loads when sets are hard ([Schoenfeld 2017](https://vuir.vu.edu.au/42281/), [SBS](https://www.strongerbyscience.com/?p=57109)). Nippard recommends "a relatively higher rep zone around 8 to 20 reps" with light to moderate loads for biceps (video above); 8–12 is the lower part of it. Preferring moderate loads for the elbows is **[convention]** (no study checked) |
 | Maximum | 12 | all 3 sets at 12 → +2.5 kg **[convention]**; 8–12 overrides the 10–15 isolation default because a 2.5 kg step is ~7% |
 | Target RIR | 2 (last set 1) | **[convention]** not to failure: elbow flexors already get heavy weekly load (see below); failure adds only a trivial benefit ([Refalo 2023](https://openrepository.aut.ac.nz/items/78679612-6ff4-4d00-95d1-7920d072a760/full)) |
 
@@ -43,7 +48,7 @@ is counted as 0.5 ("fractional" method; [Pelland 2026](https://pubmed.ncbi.nlm.n
 as a cause of brachialis overuse without adequate rest ([The Climbing Doctor](https://theclimbingdoctor.com/brachialis-tendinopathy-in-climbers/);
 written by a physical-therapy student, not peer-reviewed: **weak source, used for context only**).
 **[convention]** Hence: keep 3 sets, RIR 2, no failure or intensity techniques; if the front of the elbow hurts, hold or reduce the weight
-("let pain be your guide", same article), try a neutral grip or drop the exercise for a week. Avoid curling the day before rope climbing if the schedule allows.
+("let pain be your guide", same article), try a neutral grip or drop the exercise for a week. Avoid curling the day before climbing if the schedule allows. Current week (Q-14): climbing Mon + Fri, so Wednesday's curls are ~48 h after and ~48 h before climbing: acceptable.
 
 ## Progression
 Double progression with straight sets (thresholds **[convention]**, methodology §3):
@@ -80,8 +85,9 @@ Source: `data/raw/2026-10-25_hevy.csv`, 8 sessions, 24 sets (2026-05-27 to 2026-
 - Ranks the **machine preacher curl S tier**; *"I only do these in the bottom half of the range to emphasize the stretch more"*
   ([video "The Best And Worst Biceps Exercises"](https://www.youtube.com/watch?v=GNO4OtYoCYk); [Fitness Volt summary](https://fitnessvolt.com/jeff-nippard-ranks-best-and-worst-bicep-exercises/)). A plain (non-preacher) machine curl is not ranked.
 - Min-Max, week 1: EZ-bar preacher curl (Day 1) and Bayesian curl (Day 5), each 2 × 6–8 @9/@10 ([Boostcamp](https://www.boostcamp.app/users/p1xXzM-jeff-nippards-min-max)).
-- Research check: his effort advice is consistent with Robinson 2024 / Refalo 2023 (failure is not required). His bottom-half partials were
-  not checked against research here, so the card keeps full range **[convention]**. We deviate on purpose: RIR 2 instead of failure, because of
+- Research check: his effort advice is consistent with Robinson 2024 / Refalo 2023 (failure is not required). His bottom-half partials fit
+  Pedrosa 2023 (the stretched half beat the shortened half) and the Wolf 2023 subgroup (possible benefit of long-length partials, not significant).
+  Neither compared bottom-half partials with **full** ROM, so the card keeps full range, which includes the stretched part. We deviate on purpose: RIR 2 instead of failure, because of
   Mateusz's climbing load **[convention]**.
 
 ## Sources
@@ -91,8 +97,11 @@ Source: `data/raw/2026-10-25_hevy.csv`, 8 sessions, 24 sets (2026-05-27 to 2026-
 - Remmert JF, Pelland JC et al. 2025, SportRxiv preprint: volume, fractional counting. https://sportrxiv.org/index.php/server/preprint/view/537
 - Pelland JC et al. 2026, Sports Med 56:481-505: weekly volume/frequency, fractional counting. https://pubmed.ncbi.nlm.nih.gov/41343037/
 - Kleiber T et al. 2015, Front Physiol 6:215: biceps/brachioradialis EMG by hand position. https://frontiersin.org/journals/physiology/articles/10.3389/fphys.2015.00215/full
+- Singer A et al. 2024, Front Sports Act Living: inter-set rest and hypertrophy. https://frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2024.1429789/abstract
 - The Climbing Doctor (PT-student article, weak, context only): brachialis tendinopathy in climbers. https://theclimbingdoctor.com/brachialis-tendinopathy-in-climbers/
-- Jeff Nippard: biceps ranking https://www.youtube.com/watch?v=GNO4OtYoCYk ; Min-Max https://www.boostcamp.app/users/p1xXzM-jeff-nippards-min-max
+- Pedrosa GF et al. 2023, Sports (Basel) 11(2):39: initial vs final ROM arm curl. https://pmc.ncbi.nlm.nih.gov/articles/PMC9960616 (PubMed https://pubmed.ncbi.nlm.nih.gov/36828324/)
+- Wolf M et al. 2023, IJSC 3(1): partial vs full ROM meta-analysis. https://doi.org/10.47206/ijsc.v3i1.182
+- Jeff Nippard: biceps technique 2018 https://www.youtube.com/watch?v=i1YgFZB6alI (transcript https://rosetta.to/u/jeffnippard/how-to-build-huge-biceps-optimal-training-explained) ; biceps ranking https://www.youtube.com/watch?v=GNO4OtYoCYk ; Min-Max https://www.boostcamp.app/users/p1xXzM-jeff-nippards-min-max
 
 ## Source audit (2026-10-25)
 Each source was opened and checked against the claim.
@@ -112,3 +121,15 @@ Each source was opened and checked against the claim.
 | Plan references (pull-ups B#1, BtB curl B#6) | corrected | current plan: B#2a, B#5 |
 | Range 8–12, RIR 2, +2.5 kg, stall 3, deload 10%, start 35 kg, recovery rules | convention | tagged |
 | History: 8 sessions/24 sets, 30×10 → 35×12, best 40×8 | supported (his data) | 40×8 also on 2026-08-19 added |
+
+## Review 2026-10-28
+
+Second, deeper pass (`../audits/2026-10-28-review-wednesday.md`).
+
+| Area | Finding | Change |
+|---|---|---|
+| Technique / ROM | "Do not cut the bottom" and Nippard's partials were unchecked | Pedrosa 2023 (stretched half > shortened half, untrained women) and Wolf 2023 added; Nippard eccentric and anti-cheating cues from his primary biceps video. Pad/pivot setup and ~2 s tempo stay [convention] |
+| Rep range | 8–12 | Inside Nippard's 8–20 for biceps; kept |
+| Interference | Text assumed rope climbing on an unknown day | Updated for climbing Mon + Fri: Wednesday is 48 h from both; RIR 2 (no failure) kept because of weekly elbow-flexor load |
+| Next target | Skipped on 2026-10-28; 70 days since 2026-08-26 | Carries over: **3 × 8–12 @ 35 kg**, RIR 2. 35 kg ≈ −10% of his last 37.5–40 kg sets, consistent with the ≥28-day restart rule |
+| Rest 1:30, increment, stall rules | Still sensible (Singer 2024: no detectable benefit beyond 90 s) | No change |

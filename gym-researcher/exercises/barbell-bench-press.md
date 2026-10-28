@@ -2,18 +2,27 @@
 
 - slug: `barbell-bench-press`
 - CSV aliases: `Bench Press (Barbell)` (Hevy). Not aliases: `Iso-Lateral Horizontal Bench Press`, `Chest Press (Machine)`, `Incline Bench Press (Barbell)`. Those are different exercises.
-- last updated: 2026-10-25
+- last updated: 2026-10-28
 - priority: **#1 progression goal** (R-13). See [`goals/flat-bench-press.md`](../goals/flat-bench-press.md).
   General rules: [`methodology.md`](../methodology.md).
 
 ## Technique
-Jeff Nippard's 5-point checklist, from his Instagram reel as summarised by [Fitness Volt](https://fitnessvolt.com/jeff-nippard-bench-press-tips/)
-(secondary; his longer YouTube video [How To Get A Huge Bench Press with Perfect Technique](https://www.youtube.com/watch?v=vcBig73ojpE) covers the same topic):
-1. **Set-up:** shoulder blades tucked, chest up, a slight arch for bodybuilding (bigger for powerlifting). Feet, glutes, upper back and head stay planted.
-2. **Grip:** about 1.5× shoulder width. Squeeze the bar hard.
-3. **Unrack:** with locked elbows, bring the bar over the shoulders.
-4. **Descent:** elbows tucked to about 45°. Lower the bar under control, slightly forward, to a soft touch on the lower chest. No bounce.
-5. **Press:** up and slightly back, toward the face, while driving the feet into the floor.
+Primary source: Jeff Nippard's video [How To Get A Huge Bench Press with Perfect Technique](https://www.youtube.com/watch?v=vcBig73ojpE)
+(2018-12-04; checked against the auto-generated [transcript](https://rosetta.to/u/jeffnippard/how-to-get-a-huge-bench-press-with-perfect-technique), so wording may differ slightly).
+His short 5-point checklist (Instagram reel, via [Fitness Volt](https://fitnessvolt.com/jeff-nippard-bench-press-tips/), secondary) says the same things.
+1. **Set-up:** "squeeze your shoulder blades together", keep them retracted and pulled down toward the glutes; keep "some arch" (more for powerlifting, less for bodybuilding).
+   Feet "as far back as you comfortably can", heels planted. Feet, glutes, upper back and head stay planted.
+2. **Grip:** the checklist says about 1.5× shoulder width. In the video Nippard uses a wider grip because he is "simply stronger" with it, and notes that wider grips bias the sternal pecs and front delts, closer grips the triceps and upper chest.
+   Wrists stacked over the elbows, "wrist directly below your knuckles" (no bent-back wrists). Squeeze the bar hard.
+3. **Unrack:** "lift out, not up" (with a spotter); bring the bar over the shoulders with locked elbows.
+4. **Breath and descent:** big breath into the belly before each descent. Elbows at about **45° to the torso** (seen from above). Lower under control to a touch "just below nipple level toward the bottom of your sternum".
+   A pause is optional; the touch is controlled, **no bounce**.
+5. **Press:** "back toward your face and off your chest", not straight up, with leg drive. His three common errors: elbows over- or under-tucked, a completely flat back, no leg drive.
+
+**Full range of motion (research).** Touching the chest is not only a coaching cue: in 50 trained men over 10 weeks (60–80% 1RM, velocity-based),
+full-ROM bench training gave the largest strength gains in all three ROM tests (ES 0.52–1.96), and gains shrank as ROM got shorter (2/3 ROM 0.29–0.78; 1/3 ROM −0.01–0.66)
+([Martínez-Cava 2022, JSCR 36(1):10–15](https://www.pubmed.gov/31567719/)). Across all exercises, full ROM is slightly better than partial ROM on average (SMD 0.12, trivial)
+([Wolf 2023 meta-analysis, IJSC](https://journal.iusca.org/index.php/Journal/article/view/182)).
 
 For the reps in this card: the same grip width every session (use a knurling mark), and the same touch point.
 That makes the reps comparable week to week (**[convention]**, for data consistency).
@@ -28,6 +37,7 @@ That makes the reps comparable week to week (**[convention]**, for data consiste
 | Alternative | When to choose it |
 |---|---|
 | Dumbbell bench press | Shoulder discomfort, or no rack or spotter. Nippard puts it in the same A tier as the barbell, noting the deeper stretch ([BarBend summary](https://barbend.com/news/jeff-nippard-ranks-chest-exercises-for-hypertrophy/) of his [ranking video](https://www.youtube.com/watch?v=fGm-ef-4PVk)). |
+| Bench + weighted pull-up as antagonist paired sets | Short on time on Wednesday (see the review below). Alternating bench and a pulling exercise kept or raised bench volume load in less time (Paz 2017, Robbins 2010). |
 | Paused bench press (1 s on the chest) | Second weekly bench exposure; fixes bouncing. Used in Nippard's [Bench Press Specialization](https://www.boostcamp.app/users/PbS2GC-jeff-nippard-bench-specialist-program) (5×5 @ 68%). |
 | Smith machine bench | No spotter for close-to-limit sets. Loads are not comparable to the barbell (treat as an anomaly if logged under this name) **[convention]**. |
 | Machine chest press (`Chest Press (Machine)`) | Hypertrophy without technique cost. Nippard ranks it S tier for chest ([BarBend](https://barbend.com/news/jeff-nippard-ranks-chest-exercises-for-hypertrophy/)). Not a 1RM-specific substitute. |
@@ -57,7 +67,7 @@ That makes the reps comparable week to week (**[convention]**, for data consiste
 1. **Warm-up: ONE set, the heavier one** (Mateusz's decision, [PD-008](../../docs/product/decisions/PD-008-single-warm-up-set.md);
    log in Hevy as a *warm-up* set, not normal; protocol and sources in `../methodology.md` §14):
    **~75–80% of the working load × 5**, rounded to the nearest 2.5 kg, then 2–3 min before set 1.
-   Wednesday (65 kg): **50 kg × 5**. Sunday (57.5 kg): **45 kg × 5**.
+   Wednesday (65 kg): **50 kg × 5**. Sunday (60 kg): **47.5 kg × 5**.
    Basis: when only one set is done, a heavier specific set (80% of the working load) beat a light one before 3 × 6 @ 80% 1RM (squat;
    [Ribeiro 2020](https://www.mdpi.com/1660-4601/17/18/6882)) and 5 @ 80% of 10RM beat lighter sets for volume (Viveiros 2024, via
    [SBS](https://www.strongerbyscience.com/heavier-warm-ups/)). Caveat: on bench, Ribeiro's best protocol was two sets (40% + 80%).
@@ -77,6 +87,16 @@ That makes the reps comparable week to week (**[convention]**, for data consiste
    Strength is mostly retained for up to 28 days ([Bosquet 2013](https://doi.org/10.1111/sms.12047), via [SBS](https://www.strongerbyscience.com/detraining/)).
    Mateusz had gaps of 14–32 days 4 times in 2026 (May–Oct).
 7. **Deload:** none scheduled (1 heavy exposure per week). Use the methodology's reactive deload if ≥2 lifts stall together.
+8. **RIR logging:** RIR is unknown for 2026-10-28. Logging RPE on set 4 in Hevy (RIR = 10 − RPE, Q-04) lets the engine tell a comfortable 4 × 6 from a grind.
+   Without it the rule above (add reps to the earliest sets, max +2 per session) applies.
+
+### Sunday volume day (B#1)
+- **4 × 6–8 at ~90% of Wednesday's load, RIR 2–3, rest 2:30** (PD-004, PD-007). Not progressed on its own: it follows Wednesday's load.
+- Current: **4 × 8 @ 60 kg** (92% of 65 kg; raised from 57.5 kg after 4 × 6 @ 65 kg was completed on 2026-10-28). Warm-up **47.5 kg × 5** (79%, PD-008).
+- Effort check (estimate, no RPE logged): 60 kg is ~71–75% of his e1RM 80–84 kg. By Epley, 8 reps at e1RM 80 kg is ≈ RIR 2; by his own data (65 kg ≈ 9–10RM fresh)
+  it is ≈ RIR 4. The two estimates bracket the RIR 2–3 target, so 60 kg is sensible **[convention: data estimate]**.
+- If set 1 feels like RIR ≤1, keep 60 kg but stop sets 2–4 at 6–7 reps (still inside 6–8) and use 57.5 kg next Sunday. If it feels like RIR ≥4, finish at 60 kg anyway
+  and let next Wednesday's result move the load: changing the load mid-session would turn it back into a pyramid (methodology §15) **[convention]**.
 
 ### Starting point and 12-week projection
 His working 65 kg results (from his data): 65 × 8 *after* three harder sets (2026-06-24, 2026-10-18) and 65 × 7 (2026-07-08).
@@ -94,8 +114,9 @@ This is a projection, not a target. The rules above decide each session.
 **12-week goal: 70 kg × 4 × 6.** Today he gets 70 × 4–6 on **one** set and ~3 on the next ones, so 4 × 6 is equivalent to an ~84–86 kg e1RM
 and breaks the 7-month plateau. Checkpoint: if weeks 1–6 do not reach 67.5 × 4 × 7, apply the stall rule and add the second exposure (goal doc).
 
-**Next bench workout (Workout A #1, next Wednesday 2026-10-28):** warm-up 50 kg × 5 (PD-008, methodology §14) →
-**65 kg × 4 sets × 6 reps**, RIR 1–2, 3:00 rest. If set 1 clearly felt like RIR ≥3, do 7 reps on the remaining sets.
+**Last result (2026-10-28, Workout A, `data/manual/2026-10-28.csv`):** 4 × 6 @ 65 kg, all sets on target, RIR not logged. Best-set e1RM 78.0 kg (Epley).
+**Next bench workout (Workout A #1, Wednesday 2026-11-04):** warm-up 50 kg × 5 (PD-008, methodology §14) →
+**65 kg × 7, 7, 6, 6**, RIR 1–2, 3:00 rest (rule 2: +2 total reps, earliest sets first). Then 65 × 4 × 7 → 67.5 kg.
 
 ```yaml
 progression:
@@ -107,7 +128,8 @@ progression:
   stall_sessions: 3
   on_stall: deload_10_percent  # reset −10% and rebuild
   plan_position: "A#1, B#1"
-  start_load_kg: 65            # next session 2026-10-28: 4 x 6 @ 65 kg
+  start_load_kg: 65            # 2026-10-28: 4 x 6 @ 65 kg done; next 2026-11-04: 7,7,6,6 @ 65 kg
+  # B#1 (Sunday volume day) derives its load from A#1: ~90% (currently 4 x 8 @ 60 kg), RIR 2-3
   set_structure: straight      # same load on all working sets; warm-ups logged separately
 ```
 
@@ -192,8 +214,13 @@ Research:
 - Warm-up decision: PD-008 (`../../docs/product/decisions/PD-008-single-warm-up-set.md`); evidence summary: `../methodology.md` §14.
 - Robinson Z. P. et al. 2024, published version, Sports Med 54(9):2209–2231. https://doi.org/10.1007/s40279-024-02069-2
 
+- Martínez-Cava A. et al. 2022, full vs partial ROM bench press, JSCR 36(1):10–15. https://www.pubmed.gov/31567719/
+- Wolf M. et al. 2023, partial vs full ROM meta-analysis, IJSC 3(1). https://doi.org/10.47206/ijsc.v3i1.182 ; https://journal.iusca.org/index.php/Journal/article/view/182
+- Paz G. A. et al. 2017, paired sets (bench press + seated row, 10RM) vs traditional sets, JSCR 31(10):2777–2784. https://paulogentil.com/pdf/Volume%20Load%20and%20Neuromuscular%20Fatigue%20During%20an%20Acute%20Bout%20of%20Agonist-antagonist%20Paired-set%20Versus%20Traditional-set%20Training.pdf
+- Robbins D. W. et al. 2010, paired sets (bench press + bench pull, 4RM, 16 trained men), JSCR (PMID 20847705). https://read.qxmd.com/read/20847705/the-effect-of-an-upper-body-agonist-antagonist-resistance-training-protocol-on-volume-load-and-efficiency
+
 Coaches:
-- Jeff Nippard, *How To Get A Huge Bench Press with Perfect Technique*. https://www.youtube.com/watch?v=vcBig73ojpE
+- Jeff Nippard, *How To Get A Huge Bench Press with Perfect Technique*. https://www.youtube.com/watch?v=vcBig73ojpE (transcript https://rosetta.to/u/jeffnippard/how-to-get-a-huge-bench-press-with-perfect-technique)
 - Nippard bench checklist (Fitness Volt). https://fitnessvolt.com/jeff-nippard-bench-press-tips/
 - Nippard 3 bench mistakes (Fitness Volt / BarBend). https://fitnessvolt.com/jeff-nippard-3-bench-press-mistakes/ ; https://barbend.com/news/bench-press-mistakes-jeff-nippard/
 - Nippard chest exercise ranking (BarBend summary; video https://www.youtube.com/watch?v=fGm-ef-4PVk). https://barbend.com/news/jeff-nippard-ranks-chest-exercises-for-hypertrophy/
@@ -238,3 +265,17 @@ Each source was opened; history claims were re-computed from `data/raw/2026-10-2
 | Nippard: bench-focused programs 2–3×/week; Full Body 4x | corrected | Bench Specialization 3×/2× supported; Full Body 4x week 1 has flat bench only once |
 | Nippard strength work 68–85% "mostly short of failure" | corrected | "Short of failure" not stated in the previews; removed |
 | Nippard Powerbuilding "percentage or RPE waves" | corrected | Product page says "RPE and %1RM" with top sets; reworded |
+
+## Review 2026-10-28
+
+Second, deeper pass (Workout A review, `../audits/2026-10-28-review-wednesday.md`).
+
+| Area | Finding | Change |
+|---|---|---|
+| Technique source | Card relied on a secondary write-up of an Instagram reel | Now cites the primary YouTube video (via its transcript): wrist stacking, feet back, breath, "lift out, not up", touch point "just below nipple level", his three common errors. Grip nuance added (he benches wider than 1.5×) |
+| ROM | "Touch the chest" was coach-only | Added research: Martínez-Cava 2022 (full-ROM bench > partial for strength, 50 trained men, 10 wk) and Wolf 2023 meta-analysis |
+| Sunday B#1 | Card still said 57.5 kg / warm-up 45 kg | Updated to 4 × 8 @ 60 kg, warm-up 47.5 kg; RIR estimate and in-session rule (adjust reps, not load) added; flagged that the plan's "+2.5 kg on sets 2–4" contradicts straight sets |
+| Next Wednesday | Card still pointed to 2026-10-28 | 2026-10-28 result recorded (4 × 6 @ 65 kg); next target **65 kg × 7, 7, 6, 6** confirmed by rule 2 |
+| Rep range, RIR, increment, rest, warm-up, stall/gap rules | Still sensible: 5–7 at ~81% e1RM, 3 min rest (Schoenfeld 2016), one 50 kg warm-up (PD-008) | No change |
+| Time | 2026-10-28 was cut short after bench | Antagonist paired sets with weighted pull-ups added as an alternative ([Paz 2017, JSCR](https://paulogentil.com/pdf/Volume%20Load%20and%20Neuromuscular%20Fatigue%20During%20an%20Acute%20Bout%20of%20Agonist-antagonist%20Paired-set%20Versus%20Traditional-set%20Training.pdf); [Robbins 2010](https://read.qxmd.com/read/20847705/the-effect-of-an-upper-body-agonist-antagonist-resistance-training-protocol-on-volume-load-and-efficiency)); a plan change for Mateusz to decide |
+| Remaining [convention] tags | Rep-range numbers, increments, gap thresholds, the 65 kg ≈ 9–10RM estimate | No study gives exact numbers for these; kept, with the reasons already stated |

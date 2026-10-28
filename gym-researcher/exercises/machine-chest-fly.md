@@ -2,14 +2,20 @@
 
 - slug: `machine-chest-fly`
 - CSV aliases: `Chest Fly (Machine)` (Hevy). Related but different: `Iso-Lateral Horizontal Bench Press`, `Chest Press (Machine)`.
-- last updated: 2026-10-25
+- last updated: 2026-10-28
 - general rules: [methodology.md](../methodology.md)
 
 ## Technique
-*Technique cues are standard coaching practice **[convention]**, not study results, unless a link is given.*
-- Seat height so the handles are at mid-chest; shoulders down and back, chest up, slight fixed elbow bend.
-- Move only at the shoulder (horizontal adduction). Control the eccentric (~2 s) into a deep but pain-free stretch,
-  then bring the handles together without letting the shoulders roll forward.
+Nippard's fly cues come from his cable-fly video *The Best Way To Isolate The Chest For Growth* ([video](https://www.youtube.com/watch?v=-EIhKMDSjBY), 2019-04-16;
+checked via the auto-generated [transcript](https://rosetta.to/u/jeffnippard/the-best-way-to-isolate-the-chest-for-growth-upper-chest-focus)). They transfer to the machine because the movement is the same (horizontal adduction).
+- Seat height so the handles are at mid-chest (**[convention]**, machine-specific; no source gives a seat rule).
+- Shoulder blades "retracted and depressed", as in a bench press; do not let the shoulders roll forward [Nippard].
+- Keep the elbow angle "pretty much constant" so the triceps stay out; the fly is "bringing your arm across your body" [Nippard].
+- Start from a position where you feel a slight stretch in the pecs; the most common error is "not controlling the movement well" [Nippard].
+  Control the eccentric into a deep but pain-free stretch; ~2 s is a **[convention]** (no number in the source).
+- Do not shorten the stretched end. Full ROM is slightly better than partial ROM on average, and partials at **long** muscle lengths *may* help hypertrophy
+  (SMD −0.28, 95% CI −0.81 to 0.16, not significant) ([Wolf 2023 meta-analysis, IJSC](https://journal.iusca.org/index.php/Journal/article/view/182)).
+  No fly-specific ROM trial was found, so the card keeps full ROM with the emphasis on the stretch.
 - Same seat and handle settings every session (write them in the Hevy exercise note), otherwise loads are not comparable.
 
 ## Common mistakes
@@ -29,7 +35,7 @@
 | | Reps per set | Why |
 |---|---|---|
 | Minimum | 8 | below 8 on the first set: weight too heavy, drop one step **[convention]** |
-| Optimal range | 8–12 | hypertrophy accessory for the bench press; loads ≥ ~30% 1RM grow muscle similarly when sets are hard ([Schoenfeld 2017](https://vuir.vu.edu.au/42281/), [SBS summary](https://www.strongerbyscience.com/?p=57109)) |
+| Optimal range | 8–12 | hypertrophy accessory for the bench press; loads ≥ ~30% 1RM grow muscle similarly when sets are hard ([Schoenfeld 2017](https://vuir.vu.edu.au/42281/), [SBS summary](https://www.strongerbyscience.com/?p=57109)). Nippard uses 6–8 (Min-Max pec deck) up to 15–20 (cable flyes, video above), so 8–12 sits inside his span |
 | Maximum | 12 | all 3 sets at 12 → add weight **[convention]**: overrides the methodology's 10–15 isolation default so that a 2.5 kg step (~4% of 65 kg) is reachable |
 | Target RIR | 1–2 (last set 0–1) | growth improves closer to failure, strength does not depend on it ([Robinson 2024](https://lida.sport-iat.de/ta/Record/4089104?lng=en)); failure itself adds only a trivial benefit ([Refalo 2023](https://openrepository.aut.ac.nz/items/78679612-6ff4-4d00-95d1-7920d072a760/full)) |
 
@@ -38,6 +44,9 @@ Low-risk machine, so near-failure work is safe, but it comes after 4 sets of ben
 without extra intensity techniques. The 3 sets are fixed by Mateusz (R-15). Note: per-session volume does show diminishing returns,
 but the point where more sets stop helping detectably is ~11 fractional sets per session for hypertrophy
 ([Remmert/Pelland 2025 preprint](https://sportrxiv.org/index.php/server/preprint/view/537)), far above 3, so this is **not** a reason to stop at 3.
+
+**Rest 2:00** (plan). Inter-set rest >60 s gave a small hypertrophy benefit, with no appreciable difference beyond 90 s
+([Singer 2024, Bayesian meta-analysis, Front Sports Act Living](https://frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2024.1429789/abstract)), so 1:30–2:00 is enough.
 
 ## Progression
 Double progression with **straight sets** (same weight for all 3 sets). Thresholds below are **[convention]** (methodology §3):
@@ -93,7 +102,9 @@ Source: `data/raw/2026-10-25_hevy.csv`, 16 sessions, 47 sets, all `normal` sets,
 - Plotkin D et al. 2022, PeerJ 10:e14142: load vs. rep progression. https://peerj.com/articles/14142
 - Remmert JF, Pelland JC et al. 2025, SportRxiv preprint: per-session volume. https://sportrxiv.org/index.php/server/preprint/view/537
 - Solstad TE et al. 2020, J Sports Sci Med 19:645-651: bench vs. fly EMG. https://www.jssm.org/jssm-19-645.xml-abst ; coach analysis https://mennohenselmans.com/bench-press-vs-flys/
-- Jeff Nippard: chest ranking https://www.youtube.com/watch?v=fGm-ef-4PVk ; Min-Max https://www.boostcamp.app/users/p1xXzM-jeff-nippards-min-max ; effort https://fitnessvolt.com/jeff-nippard-how-hard-should-you-train/
+- Wolf M et al. 2023, IJSC 3(1): partial vs full ROM meta-analysis. https://doi.org/10.47206/ijsc.v3i1.182
+- Singer A et al. 2024, Front Sports Act Living: inter-set rest and hypertrophy. https://frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2024.1429789/abstract
+- Jeff Nippard: cable fly technique https://www.youtube.com/watch?v=-EIhKMDSjBY (transcript https://rosetta.to/u/jeffnippard/the-best-way-to-isolate-the-chest-for-growth-upper-chest-focus) ; chest ranking https://www.youtube.com/watch?v=fGm-ef-4PVk ; Min-Max https://www.boostcamp.app/users/p1xXzM-jeff-nippards-min-max ; effort https://fitnessvolt.com/jeff-nippard-how-hard-should-you-train/
 
 ## Source audit (2026-10-25)
 Each source was opened and checked against the claim. Verdicts: supported / corrected / convention / removed.
@@ -114,3 +125,17 @@ Each source was opened and checked against the claim. Verdicts: supported / corr
 | < 50% of rolling median = different machine | convention | tagged with rationale from his data |
 | Technique cues (seat height, 2 s eccentric) | convention | tagged as coaching practice |
 | History: 16 sessions/47 sets, 70 kg top set ≤ 8 reps since July, KTW anomalies at ~30–40% | supported (his data) | re-counted from `data/raw/2026-10-25_hevy.csv` |
+
+## Review 2026-10-28
+
+Second, deeper pass (`../audits/2026-10-28-review-wednesday.md`).
+
+| Area | Finding | Change |
+|---|---|---|
+| Technique | All cues were [convention] | Scapulae retracted/depressed, constant elbow angle, start from a slight stretch, control: now from Nippard's fly video (transcript). Seat height and ~2 s eccentric stay [convention] |
+| ROM | No source for "deep stretch" | Wolf 2023: full ROM ≥ partial; possible (non-significant) benefit of long-length partials. No fly-specific trial |
+| Rep range | 8–12 was only research-based | Nippard's own span (6–8 to 15–20) added; 8–12 inside it |
+| Rest | 2:00 had no source | Singer 2024: >60 s small benefit, nothing detectable beyond 90 s |
+| Order / interference | After bench + weighted pull-ups; pecs pre-fatigued, sports do not load pecs | No change |
+| Next target | Skipped on 2026-10-28; 22 days since 2026-10-13 (14–27-day gap: repeat the load) | Carries over: **3 × 8–12 @ 65 kg**, RIR 1, rest 2:00 |
+| RIR, increment, stall rules | Still sensible | No change |
