@@ -155,7 +155,7 @@ It is also Jeff Nippard's default rule: *"Add reps each week, once at the top of
 
 ## 10. Concurrent activity (R-18): football, bouldering, rope climbing
 
-Mateusz plays football 1×/week, boulders 1×/week and does rope climbing 1×/week, on top of the 2 gym sessions.
+Mateusz plays football 1×/week (Tuesday), boulders 1×/week and does rope climbing 1×/week (Monday and Friday), on top of the 2 gym sessions (Wednesday, Sunday).
 
 **[evidence]**
 - Concurrent aerobic and strength training **did not** compromise hypertrophy (SMD −0.01) or maximal strength (SMD −0.06). It reduced
@@ -266,7 +266,7 @@ against it on bench in a way that showed it equal. The cost of dropping the ligh
 | Situation | Warm-up sets | Basis |
 |---|---|---|
 | General warm-up | Optional: ~5 min light cardio. On Sunday, the muscle-up technique block replaces it. | Nippard (Min-Max: 5–10 min, 5 min is fine); evidence mixed (Ribeiro 2021 review, StrengthLog) |
-| **Heavy barbell compound** (Bench Press) | **1 set: ~75–80% × ~5**, then 2–3 min before the first working set. Wednesday (65 kg): **50 kg × 5**. Sunday (57.5 kg): **45 kg × 5**. | PD-008. Load from Ribeiro 2020 (80% of working load) and SBS (heavier set ~50–85% 1RM); 5 reps as in Viveiros 2024 (5 @ 80% of 10RM). Ribeiro used 6 reps; ~5 is **[convention]** to limit fatigue. |
+| **Heavy barbell compound** (Bench Press) | **1 set: ~75–80% × ~5**, then 2–3 min before the first working set. Wednesday (65 kg): **50 kg × 5**. Sunday (60 kg): **47.5 kg × 5**. | PD-008. Load from Ribeiro 2020 (80% of working load) and SBS (heavier set ~50–85% 1RM); 5 reps as in Viveiros 2024 (5 @ 80% of 10RM). Ribeiro used 6 reps; ~5 is **[convention]** to limit fatigue. |
 | *Alternative, if the first working set feels poor or the shoulders are stiff* | 2 sets: ~50% × 6–8, then ~75–80% × 3–5 | Ribeiro 2020/2021 (40% + 80%, best for bench), Nippard's 2-set scheme (~50% × 6–10, ~70% × 4–6) |
 | Later compound, **same muscles already warm** (Weighted Dips after bench) | **1 set** ~60–75% × ~5, or 0 if it feels ready | Nippard's 1-set option (~60% × 6–10, "unless loose and ready"); Enes 2025 (little benefit) |
 | Compound, **muscles not yet trained** that session, moderate loads (machine rows, Leg Press) | **1 set** ~60–75% × ~5–8 | PD-008; Nippard's 1-set option; SBS "heavier set first priority" |

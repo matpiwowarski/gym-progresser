@@ -68,7 +68,7 @@ Their job here is size, so they are not tuned to bench numbers. The app should *
 *The plan (exercises, order, sets) is Mateusz's decision (R-15). The app only shows these as suggestions.*
 
 1. **Bench twice a week: done** (PD-004, then 4 sets by PD-007). Sunday "volume day":
-   **4 × 6–8 at ~90% of Wednesday's working load, RIR 2–3** (90% and RIR 2–3 are **[convention]**). With Wednesday at 65 kg, that is 57.5–60 kg.
+   **4 × 6–8 at ~90% of Wednesday's working load, RIR 2–3** (90% and RIR 2–3 are **[convention]**). With Wednesday at 65 kg, that is 60 kg × 8 (set 2026-10-28; 57.5 kg was judged too easy).
    As an alternative, use **paused** bench with a 1 s pause on the chest at the same load.
    - Same total Sunday set count, so the workout does not get longer.
    - Rationale: the frequency effect on strength (Pelland 2026, Grgic 2018). Jeff Nippard's bench programs bench 2–3×/week,
