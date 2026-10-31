@@ -82,7 +82,7 @@ No research shows that hollow-body holds improve the kip or the muscle-up; the l
 
 ## Suggestions for Mateusz
 The plan (exercises, order, sets) is fixed by you; these are only proposals.
-1. **Done (PD-006):** a 5–10 min muscle-up technique block (slot 0) at the start of Workout B. CrossFit suggests 10–15 min blocks 2–3×/week [S12]; ours is shorter and 1×/week, a deliberate **[convention]** given the climbing load. Content by stage (above). Keep it low-fatigue: quality reps only.
+1. **Done (PD-006):** a 5–10 min muscle-up technique block (slot 0) at the start of Workout B. CrossFit suggests 10–15 min blocks 2–3×/week [S12]; ours is ~10 min on Sunday plus a ~5 min short block on Wednesday (PD-014, 2×/week; the short block's dose is **[convention]**). A meta-analysis found spaced practice beats massed practice, most clearly for simple motor tasks and barely for complex ones [S26] (spacing in general, not sessions per week: indirect support). Content by stage (above). Keep it low-fatigue: quality reps only.
 2. **Log the pull height in Hevy notes** for B#1 (e.g. "C2B", "sternum") and test once: max strict pull-ups + how many chest-to-bar reps. Without this the engine cannot tell where you are on benchmark #2.
 3. **Log your bodyweight** occasionally (needed for weighted pull-up as % bodyweight and to read rep changes).
 4. Optionally swap the last set of B#2b dips for straight-bar dips once in Stage 2 (muscle-up specific lockout; **[convention]**).
@@ -113,6 +113,7 @@ Coaches:
 - [S23] Ryan Hurst (GMB Fitness), Hollow body. https://gmb.io/hollow-body/
 - [S24] The Barbell Physio, Keys to the hollow body hold (with Pamela Gagnon, gymnastics coach). https://thebarbellphysio.com/keys-hollow-body-hold/
 - [S25] Emily Beers (BarBend), The hollow body position. https://barbend.com/hollow-body-position-fitness/
+- [S26] Donovan JJ, Radosevich DJ (1999). A meta-analytic review of the distribution of practice effect: now you see it, now you don't. *J Appl Psychol* 84(5):795–805. https://www.gwern.net/docs/spaced-repetition/1999-donovan.pdf (63 studies, d = 0.46; d = 0.97 for simple motor tasks, ~0.1 for complex tasks)
 - [S15] r/bodyweightfitness wiki, Muscle-up (third-party mirror of a community wiki: **coaching opinion only**, used for technique drills, never for numbers). https://twt.omada.cafe/r/bodyweightfitness/wiki/exercises/muscle-up
 
 ## Source audit (2026-10-25)

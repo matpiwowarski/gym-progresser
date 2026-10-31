@@ -14,6 +14,7 @@ To be decided by `gym-researcher`: optimal rep range, maximum reps, and how to p
 | # | Exercise (Hevy name) | Sets | Hevy reps | Rest |
 |---|---|---|---|---|
 | 1 | Bench Press (Barbell) | 4 | 4–6 | 3:00 |
+| 1b | Muscle-up drills (short, PD-014) | – | – | – |
 | 2 | Pull Up (Weighted) | 4 | 5 | 3:00 |
 | 3 | Chest Fly (Machine) | 3 | 5–10 | 2:00 |
 | 4 | Single Arm Lateral Raise (Cable) | 3 | 10–15 | 1:30 |
