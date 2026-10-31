@@ -50,7 +50,7 @@ progression:
   rep_range: [8, 12]
   sets: 3
   target_rir: 2
-  increment_kg: 2.5
+  increment_kg: 5              # Mateusz's machine: 45 or 50 kg only (2026-10-31)
   stall_sessions: 3
   on_stall: deload_10_percent
   plan_position: "B#4"
