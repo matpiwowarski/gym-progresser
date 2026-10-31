@@ -33,7 +33,7 @@ Gates are this project's proposal built from the benchmarks above (coach consens
 
 ### Stage 2: transition drills
 **Status 2026-10-31 (PD-013):** Mateusz reports dips are strong and he can get the pull with a band, but the **transition** is his main problem, so the technique block moves to Stage 2 drills now, without waiting for the strength gate (the drills are low-fatigue; skipping the gate is a **[convention]**).
-- Low-bar transitions with feet on the floor: 2–3 × 5–6. **Note:** this dosage is from CrossFit's **ring** template (low-ring transitions: week 1 2 × 5, week 2 2 × 6, week 3 3 × 5) [S12]; using it on a low bar is our adaptation. BarBend step 3: assisted transitions, then remove floor contact and raise the rings/bar [S13].
+- Low-bar transitions with feet on the floor: 2–3 × 5–6. **Note:** this dosage is from CrossFit's **ring** template (low-ring transitions: week 1 2 × 5, week 2 2 × 6, week 3 3 × 5) [S12]; using it on a low bar is our adaptation. A bar-specific version exists: CrossFit's bar muscle-up plan uses a low-bar transition with the bar at about hip height, legs helping to get over the bar, 3 × 3 [S27]. BarBend step 3: assisted transitions, then remove floor contact and raise the rings/bar [S13].
 - Jumping muscle-ups from a box (StrengthLog: "a great way to practice the full movement" [S11]); lowering the box over time is **[convention]**.
 - Muscle-up negatives: from the top (box/chair), lower slowly to a hang [S15] (community source). Dose **[convention]**: ≤ 10 eccentric reps per session, borrowed from CrossFit's cap for negative pull-ups / ring dips [S12], not muscle-up negatives.
 - Straight-bar dips (**[convention]**) and 20–30 s support holds [S13].
@@ -113,6 +113,7 @@ Coaches:
 - [S23] Ryan Hurst (GMB Fitness), Hollow body. https://gmb.io/hollow-body/
 - [S24] The Barbell Physio, Keys to the hollow body hold (with Pamela Gagnon, gymnastics coach). https://thebarbellphysio.com/keys-hollow-body-hold/
 - [S25] Emily Beers (BarBend), The hollow body position. https://barbend.com/hollow-body-position-fitness/
+- [S27] CrossFit, CAP Open Training Plans 03: Bar muscle-up (2025). https://www.crossfit.com/wp-content/uploads/2025/10/30140558/CAP_Open_Training_Plans_03_BMU_20251027_R1.pdf
 - [S26] Donovan JJ, Radosevich DJ (1999). A meta-analytic review of the distribution of practice effect: now you see it, now you don't. *J Appl Psychol* 84(5):795–805. https://www.gwern.net/docs/spaced-repetition/1999-donovan.pdf (63 studies, d = 0.46; d = 0.97 for simple motor tasks, ~0.1 for complex tasks)
 - [S15] r/bodyweightfitness wiki, Muscle-up (third-party mirror of a community wiki: **coaching opinion only**, used for technique drills, never for numbers). https://twt.omada.cafe/r/bodyweightfitness/wiki/exercises/muscle-up
 
