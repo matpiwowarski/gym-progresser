@@ -30,6 +30,6 @@ Final message (this is the email, write it in POLISH, short, readable on a phone
   - The warm-up goes on the line of the exercise it belongs to: "rozgrzewka: 50 kg × 5" (only for compounds, PD-008).
 - Sunday: the 5–10 min muscle-up technique block as point 0, and mark the superset on the pull-up/dip lines.
 - One short line at the end: "Cel = tyle powtórzeń w każdej serii, z 1–2 w zapasie."
-- No notes about sports, data uploads, tool logs or technical details. (If there is no new Hevy data, keep targets unchanged and put "(bez zmian)".)
+- Keep descriptions to a minimum (Mateusz, 2026-10-31): no explanations on the exercise lines. No notes about sports, data uploads, tool logs or technical details. (If there is no new Hevy data, keep targets unchanged and put "(bez zmian)".)
 
 ```
