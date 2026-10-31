@@ -16,3 +16,4 @@ Resolved: Q-01 (CSV format: Hevy export, described in `data/README.md`), Q-02 (p
 | Q-10 | Bodyweight: log it (and how often) so bodyweight/weighted pull-ups and dips can use total load? | R-12, R-14 |  open |
 | Q-11 | Pull Up (B#1): add a note per set with pull height (chest / sternum / waist) to track muscle-up readiness? | R-14 | open |
 | Q-12 | What does the "Muscle up" note on Lat Pulldown (Machine) mean? | R-14 | open |
+| Q-15 | Is Tuesday football still part of the week? (Weekly plan given on 2026-10-31 did not include it.) | R-18 | open |

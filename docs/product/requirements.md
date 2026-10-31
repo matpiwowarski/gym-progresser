@@ -20,7 +20,8 @@ faster/better. The processed form must be reproducible from the raw CSVs.
 **R-18.** Besides the 2 gym workouts, every week Mateusz plays **football once**, goes **bouldering once** and does
 **rope climbing (longer routes) once**. Progression must account for this extra load: a lot of pulling, grip,
 forearm and biceps work (climbing) and leg/conditioning load (football). These activities are not in the CSV.
-Usual days: **climbing Monday and Friday, football Tuesday**. So Wednesday's workout is ~24 h after football and
+Usual days: **climbing Monday and Friday, football Tuesday** (on 2026-10-31 Mateusz listed his week as Mon climbing, Wed gym,
+Fri climbing, Sun gym without football; to be confirmed, Q-15). So Wednesday's workout is ~24 h after football and
 ~48 h after climbing; Sunday's is ~48 h after climbing.
 
 ## Training plan

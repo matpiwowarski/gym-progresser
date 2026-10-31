@@ -49,7 +49,7 @@ That makes the reps comparable week to week (**[convention]**, for data consiste
 | Minimum | **5** | Below 5 on any of the first 3 sets (two exposures in a row): load too heavy → −5% **[convention]**. |
 | Optimal range | **5–7** | Heavy (≤8RM) loads gave the largest strength gains, though not significantly more than 9–15RM ([Lopez 2021](https://jyx.jyu.fi/handle/123456789/75929)). The exact 5–7 range is a **[convention]**: it leaves room to add reps at ~80% e1RM. |
 | Maximum | **7** | When **all 4 sets** reach 7 at RIR ≥1: add weight next session **[convention]**. |
-| Target RIR | **1–2** (never 0) | Strength gains do not depend on reaching failure ([Robinson 2024](https://sportrxiv.org/index.php/server/preprint/view/295)). Barbell failure carries technique and safety cost. |
+| Target RIR | **1–2**; last set may go to **0–1** (last clean rep) | Strength gains do not depend on reaching failure ([Robinson 2024](https://sportrxiv.org/index.php/server/preprint/view/295)), so failure is optional, not needed. Mateusz benches with safety/spotter (2026-10-31), so the safety cost is low; the remaining cost is fatigue for later sets. Allowing the last set only is a **[convention]**. |
 
 - **Strength goal (Mateusz):** 4 straight sets of 5–7 at about 78–85% e1RM, RIR 1–2, 3 min rest (the set/load numbers are **[convention]**).
   Longer rest (3 vs 1 min) increased bench 1RM more in trained men: +12.7% with 3 min ([Schoenfeld 2016](https://pubmed.ncbi.nlm.nih.gov/26605807/);
@@ -123,7 +123,7 @@ progression:
   method: double_progression
   rep_range: [5, 7]
   sets: 4
-  target_rir: 2                # 1–2; never 0 on the barbell
+  target_rir: 2                # 1–2; last set may go to 0–1 (has a spotter/safety, 2026-10-31)
   increment_kg: 2.5            # 1.25 if microplates are available (Q-05)
   stall_sessions: 3
   on_stall: deload_10_percent  # reset −10% and rebuild
