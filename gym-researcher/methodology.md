@@ -1,6 +1,6 @@
 # Progression methodology
 
-- last updated: 2026-10-25
+- last updated: 2026-10-31
 - scope: the default rules behind every card in `exercises/` and every goal in `goals/`.
   A card may override a default, but it must say so and give its reason.
 - status: authoritative for the progression engine (R-01, R-02, R-08, R-10, R-11, R-15, R-18)
@@ -64,6 +64,9 @@ It is also Jeff Nippard's default rule: *"Add reps each week, once at the top of
    load −5%, rounded down.
 5. After a weight increase, a drop of 1–2 reps per set is expected and is **not** a regression.
 
+Card override (2026-10-31): `barbell-bench-press` gates the +2 cap in step 2 by logged RIR (+4 at RIR ≥3, +1 at RIR 0; **[convention]**).
+Other cards keep the +2 default until RPE is logged.
+
 ## 4. Increments and rounding
 
 **[convention]** (open question Q-05: which plates and steps are available.)
@@ -74,6 +77,8 @@ It is also Jeff Nippard's default rule: *"Add reps each week, once at the top of
 - **Relative-jump rule:** if the smallest step is more than ~5% of the current load (typical for isolations,
   e.g. +2.5 kg on a 10 kg cable), extend the range by +2–4 reps above `hi` before jumping, so the new load still lands inside the range.
 - Rounding: always **round down** to the nearest achievable load. Never round up past the computed target.
+- **[evidence]** Small increments: on bench, 0.22–0.44 kg steps were "as effective" as ≥1.1 kg steps over 8 weeks and allowed ~4× more frequent load increases
+  ([Hostler 2001, JSCR 15(1):86–91](https://paulogentil.com/pdf/H8.pdf); short-term-trained college students, 9–10 per group). Supports, but does not prove better, microplates.
 
 ## 5. RIR targets and accuracy
 
@@ -83,7 +88,15 @@ It is also Jeff Nippard's default rule: *"Add reps each week, once at the top of
   ([Halperin 2022 meta-analysis, Sports Med](https://doi.org/10.1007/s40279-021-01559-x), preprint [here](https://sportrxiv.org/index.php/server/preprint/view/67);
   [Stronger By Science summary](https://www.strongerbyscience.com/reps-in-reserve)).
 - Load chosen by RPE/RIR and load chosen by %1RM gave no significant difference in strength or muscle thickness over 8 weeks in 21 trained men
-  (Helms 2018, summarised in the same SBS article).
+  (Helms 2018, summarised in the same SBS article). Primary: bench 1RM +10.70 kg (RPE) vs +9.64 kg (%1RM), ES 0.28 ± 0.73 (90% CL);
+  squat +17.05 vs +13.91 kg; squat then bench 3×/week, daily undulating ([Helms 2018, Front Physiol](https://www.frontiersin.org/articles/10.3389/fphys.2018.00247/text)).
+- RIR-based load selection beat fixed %1RM loading for front and back squat 1RM over 12 weeks (back squat +10.8% vs +7.1%, p = 0.006; 31 trained men, 2×/week;
+  bench not tested) ([Graham & Cleather 2021, JSCR 35(9):2451–2456](https://research.stmarys.ac.uk/3067/3/Graham-Cleather-Autoregulation-Repetitions-in-Reserve.pdf)).
+- APRE beat linear periodization for bench and squat 1RM over 6 weeks in 23 college football players
+  ([Mann 2010, JSCR 24(7):1718–1723](https://read.qxmd.com/read/20543732/the-effect-of-autoregulatory-progressive-resistance-exercise-vs-linear-periodization-on-strength-improvement-in-college-athletes)).
+- Pooled: autoregulated vs standardized load, 1RM MD 2.07 kg (95% CI −0.32 to 4.46, p = 0.09), "similar improvements"; no difference for bench or squat analysed separately
+  ([Hickmott 2022 meta-analysis, Sports Med Open](https://link.springer.com/article/10.1186/s40798-021-00404-9)).
+  So autoregulation gives at most a small edge; it is used here to size progression steps when RPE is logged, not as the main method.
 
 **[convention]**
 - RPE/RIR is empty in Mateusz's Hevy export (Q-04), so the engine infers effort from reps.
@@ -206,6 +219,8 @@ Mateusz plays football 1×/week (Tuesday), boulders 1×/week and does rope climb
 | "If in doubt, stop one rep shy of ugly"; last set ~1 rep shy of failure, intensity techniques only on the last set | [Min-Max program notes](https://www.boostcamp.app/users/XIZgUP-jeff-nippards-min-max-4xweek) | Consistent with keeping barbell work at RIR ≥1 |
 | Strength programs: high-effort top sets, RPE + %1RM programming | [Powerbuilding System](https://jeffnippard.com/products/the-powerbuilding-system) (product page; it does not state per-lift frequency) | — |
 | Bench-focused program: bench **3×/week** (block 1), **2×/week** (block 2) | [Bench Press Specialization](https://oldshop.jeffnippard.com/?p=5955) | Agrees on frequency for strength (Pelland, Grgic) |
+| Progressive overload = more weight **or** more reps; "two for two" rule for adding weight | Video [Fundamentals ch. 1](https://rosetta.to/u/jeffnippard/training-basics-theory-chapter-1-the-fundamentals-series) (transcript, primary) | Agrees ([Plotkin 2022](https://peerj.com/articles/14142), lower body only) |
+| Beginners: fixed rep count, add weight; not getting stronger every workout = intermediate | Video [The Smartest Way to Program for Powerlifting](https://rosetta.to/u/jeffnippard/the-smartest-way-to-program-for-powerlifting-science-explained?t=0) (transcript, primary) | No trial compares this with double progression in intermediates |
 | Beginner programs: "a simple, linear progression" | [Fundamentals Hypertrophy Program](https://jeffnippard.com/products/fundamentals-hypertrophy-program) | Standard for novices; Mateusz is past this stage on bench |
 | Machines and cables give less fatigue than free weights and are safer to take to failure | Same video, via [BarBend summary](https://barbend.com/news/jeff-nippard-5-science-backed-tips-for-hypertrophy/) | Practical; matches our RIR 0–1 default for isolations |
 
@@ -333,6 +348,11 @@ a ramp whose first sets are far from failure counted as working sets.
 Research:
 - Lopez P. et al. 2021, *Resistance Training Load Effects on Muscle Hypertrophy and Strength Gain: network meta-analysis*, MSSE. https://jyx.jyu.fi/handle/123456789/75929
 - Plotkin D. et al. 2022, *Progressive overload without progressing load?*, PeerJ. https://peerj.com/articles/14142
+- Helms E. R. et al. 2018, *RPE vs. percentage 1RM loading in periodized programs matched for sets and repetitions*, Front Physiol 9:247. https://www.frontiersin.org/articles/10.3389/fphys.2018.00247/text
+- Graham T., Cleather D. J. 2021, *Autoregulation by "repetitions in reserve" leads to greater improvements in strength over a 12-week training program than fixed loading*, JSCR 35(9):2451–2456. https://research.stmarys.ac.uk/3067/3/Graham-Cleather-Autoregulation-Repetitions-in-Reserve.pdf
+- Hickmott L. M. et al. 2022, *The effect of load and volume autoregulation on muscular strength and hypertrophy*, Sports Med Open. https://link.springer.com/article/10.1186/s40798-021-00404-9
+- Mann J. B. et al. 2010, *The effect of APRE vs. linear periodization on strength improvement in college athletes*, JSCR 24(7):1718–1723. https://doi.org/10.1519/JSC.0b013e3181def4a6
+- Hostler D. et al. 2001, *The effectiveness of 0.5-lb increments in progressive resistance exercise*, JSCR 15(1):86–91. https://paulogentil.com/pdf/H8.pdf
 - Robinson Z. P. et al. 2024, *Exploring the dose-response relationship between estimated RT proximity to failure, strength gain, and muscle hypertrophy: a series of meta-regressions*, Sports Med 54(9):2209–2231. https://doi.org/10.1007/s40279-024-02069-2 (preprint: https://sportrxiv.org/index.php/server/preprint/view/295)
 - Halperin I. et al. 2022, *Accuracy in predicting repetitions to task failure in resistance exercise: a scoping review and exploratory meta-analysis*, Sports Med. https://doi.org/10.1007/s40279-021-01559-x (preprint: https://sportrxiv.org/index.php/server/preprint/view/67)
 - Zourdos M. C. et al. 2016, *Novel RT-specific RPE scale measuring RIR*, JSCR. https://openrepository.aut.ac.nz/items/efef3b25-6701-4fb5-bb82-55fcd2a26027/full

@@ -2,7 +2,7 @@
 
 - slug: `barbell-bench-press`
 - CSV aliases: `Bench Press (Barbell)` (Hevy). Not aliases: `Iso-Lateral Horizontal Bench Press`, `Chest Press (Machine)`, `Incline Bench Press (Barbell)`. Those are different exercises.
-- last updated: 2026-10-28
+- last updated: 2026-10-31
 - priority: **#1 progression goal** (R-13). See [`goals/flat-bench-press.md`](../goals/flat-bench-press.md).
   General rules: [`methodology.md`](../methodology.md).
 
@@ -77,7 +77,11 @@ That makes the reps comparable week to week (**[convention]**, for data consiste
 2. **Working sets: 4 × 5–7 at the same load**, 3:00 rest.
    - All 4 sets at 7 reps (RIR ≥1) → **+2.5 kg** next exposure. Use **+1.25 kg** if 0.625 kg microplates are available (Q-05).
      2.5 kg is ~3.7% of 67.5 kg; microplates halve the jump (preferring the smaller jump is a **[convention]**).
-   - Otherwise → same load, beat the total reps (max +2 total reps per session), adding to the earliest sets first.
+   - Otherwise → same load, beat the total reps, adding to the earliest sets first. **Rep cap per session, gated by logged RIR**
+     (changed 2026-10-31, see "Progression review 2026-10-31"): no RPE logged → max **+2** total reps; last set logged at RIR ≥3 (RPE ≤7) → max **+4**
+     (one per set); last set at RIR 0 → max **+1**. The cap values are **[convention]**; letting effort steer the step follows the
+     autoregulation evidence (Helms 2018, Graham & Cleather 2021, Hickmott 2022).
+   - **In-session check:** if set 2 at the target reps feels RIR ≥3, sets 3–4 may also go to the next rep target (still capped at 7, straight sets, same load) **[convention]**.
    - After an increase, expect 5–6 reps per set. That is normal.
 3. **Bad day** (total reps below last time, all sets ≥5): repeat the load.
 4. **Too heavy** (a set below 5 among sets 1–3 on 2 exposures in a row): −5% (rounded down to 2.5 kg).
@@ -88,7 +92,7 @@ That makes the reps comparable week to week (**[convention]**, for data consiste
    Mateusz had gaps of 14–32 days 4 times in 2026 (May–Oct).
 7. **Deload:** none scheduled (1 heavy exposure per week). Use the methodology's reactive deload if ≥2 lifts stall together.
 8. **RIR logging:** RIR is unknown for 2026-10-28. Logging RPE on set 4 in Hevy (RIR = 10 − RPE, Q-04) lets the engine tell a comfortable 4 × 6 from a grind.
-   Without it the rule above (add reps to the earliest sets, max +2 per session) applies.
+   Without it the rule above (add reps to the earliest sets, max +2 per session) applies; with it, the RIR-gated cap in rule 2 applies.
 
 ### Sunday volume day (B#1)
 - **4 × 6–8 at ~90% of Wednesday's load, RIR 2–3, rest 2:30** (PD-004, PD-007). Not progressed on its own: it follows Wednesday's load.
@@ -116,7 +120,8 @@ and breaks the 7-month plateau. Checkpoint: if weeks 1–6 do not reach 67.5 × 
 
 **Last result (2026-10-28, Workout A, `data/manual/2026-10-28.csv`):** 4 × 6 @ 65 kg, all sets on target, RIR not logged. Best-set e1RM 78.0 kg (Epley).
 **Next bench workout (Workout A #1, Wednesday 2026-11-04):** warm-up 50 kg × 5 (PD-008, methodology §14) →
-**65 kg × 7, 7, 6, 6**, RIR 1–2, 3:00 rest (rule 2: +2 total reps, earliest sets first). Then 65 × 4 × 7 → 67.5 kg.
+**65 kg × 7, 7, 6, 6**, RIR 1–2, 3:00 rest (rule 2: +2 total reps, earliest sets first; confirmed by the 2026-10-31 review).
+If set 2 feels RIR ≥3, go for 7 on sets 3–4 as well (rule 2 in-session check). Log RPE on every set. Then 65 × 4 × 7 → 67.5 kg (or 66.25 kg with microplates).
 
 ```yaml
 progression:
@@ -129,6 +134,9 @@ progression:
   on_stall: deload_10_percent  # reset −10% and rebuild
   plan_position: "A#1, B#1"
   start_load_kg: 65            # 2026-10-28: 4 x 6 @ 65 kg done; next 2026-11-04: 7,7,6,6 @ 65 kg
+  max_rep_gain_per_session: 2  # no RPE logged; card override of methodology §3 (2026-10-31)
+  max_rep_gain_if_rir_ge_3: 4  # last set logged RIR >= 3 (RPE <= 7): one rep per set
+  max_rep_gain_if_rir_0: 1     # last set logged RIR 0
   # B#1 (Sunday volume day) derives its load from A#1: ~90% (currently 4 x 8 @ 60 kg), RIR 2-3
   set_structure: straight      # same load on all working sets; warm-ups logged separately
 ```
@@ -191,6 +199,10 @@ Source: `data/raw/2026-10-25_hevy.csv`, 25 sessions with this exercise, 2026-04-
 - **Progression:** double progression on accessories ([Min-Max](https://www.boostcamp.app/users/XIZgUP-jeff-nippards-min-max-4xweek)).
   A combination of RPE and %1RM, with high-effort top sets, on the main lifts ([Powerbuilding](https://jeffnippard.com/products/the-powerbuilding-system) product page).
   We use double progression here because the app gets no RPE from Hevy (Q-04) and Mateusz has only one bench slot per week.
+  - Primary (his [Fundamentals video, ch. 1](https://rosetta.to/u/jeffnippard/training-basics-theory-chapter-1-the-fundamentals-series), transcript): progressive overload = more weight **or** more reps
+    (e.g. bench 100 lb × 10 → 105 × 10 or 100 × 11); a "two for two" rule for adding weight. In his [powerlifting-programming video](https://rosetta.to/u/jeffnippard/the-smartest-way-to-program-for-powerlifting-science-explained?t=0)
+    a beginner should "stick to a set rep count … and just add weight over time"; once you cannot get stronger every workout you are "flirting with the intermediate territory".
+    His bench-program previews use fixed %1RM per week (weekly changes are behind the app paywall, so not verified).
 - **Research cross-check:**
   - Higher frequency for strength: supported (Pelland 2026, Grgic 2018).
   - Heavy loads for 1RM: supported, with a small and non-significant edge over moderate loads (Lopez 2021).
@@ -217,6 +229,11 @@ Research:
 - Martínez-Cava A. et al. 2022, full vs partial ROM bench press, JSCR 36(1):10–15. https://www.pubmed.gov/31567719/
 - Wolf M. et al. 2023, partial vs full ROM meta-analysis, IJSC 3(1). https://doi.org/10.47206/ijsc.v3i1.182 ; https://journal.iusca.org/index.php/Journal/article/view/182
 - Paz G. A. et al. 2017, paired sets (bench press + seated row, 10RM) vs traditional sets, JSCR 31(10):2777–2784. https://paulogentil.com/pdf/Volume%20Load%20and%20Neuromuscular%20Fatigue%20During%20an%20Acute%20Bout%20of%20Agonist-antagonist%20Paired-set%20Versus%20Traditional-set%20Training.pdf
+- Helms E. R. et al. 2018, RPE vs %1RM loading, Front Physiol 9:247. https://www.frontiersin.org/articles/10.3389/fphys.2018.00247/text
+- Graham T., Cleather D. J. 2021, RIR autoregulation vs fixed loading (squat only), JSCR 35(9):2451–2456. https://research.stmarys.ac.uk/3067/3/Graham-Cleather-Autoregulation-Repetitions-in-Reserve.pdf
+- Hickmott L. M. et al. 2022, load/volume autoregulation meta-analysis, Sports Med Open. https://link.springer.com/article/10.1186/s40798-021-00404-9
+- Mann J. B. et al. 2010, APRE vs linear periodization, JSCR 24(7):1718–1723. https://read.qxmd.com/read/20543732/the-effect-of-autoregulatory-progressive-resistance-exercise-vs-linear-periodization-on-strength-improvement-in-college-athletes
+- Hostler D. et al. 2001, 0.5-lb increments, JSCR 15(1):86–91. https://paulogentil.com/pdf/H8.pdf
 - Robbins D. W. et al. 2010, paired sets (bench press + bench pull, 4RM, 16 trained men), JSCR (PMID 20847705). https://read.qxmd.com/read/20847705/the-effect-of-an-upper-body-agonist-antagonist-resistance-training-protocol-on-volume-load-and-efficiency
 
 Coaches:
@@ -229,6 +246,9 @@ Coaches:
 - Nippard Full Body 4x. https://www.boostcamp.app/users/tGV2vD-jeff-nippard-full-body-4x
 - Nippard Min-Max (incl. warm-up sets by % of working weight). https://www.boostcamp.app/users/XIZgUP-jeff-nippards-min-max-4xweek
 - Nippard Powerbuilding System. https://jeffnippard.com/products/the-powerbuilding-system
+- Nippard, *Training Basics & Theory, Chapter 1: The Fundamentals Series* (transcript). https://rosetta.to/u/jeffnippard/training-basics-theory-chapter-1-the-fundamentals-series
+- Nippard, *The Smartest Way to Program for Powerlifting* (transcript). https://rosetta.to/u/jeffnippard/the-smartest-way-to-program-for-powerlifting-science-explained?t=0
+- Nippard Powerbuilding Phase 1, week-1 preview (bench 1 × 3 @ 85% + 2 × 10 @ 67%; paused 3 × 5 @ 75%). https://www.boostcamp.app/users/CPeAb8-jeff-nippard-powerbuilding-program-phase-1
 
 ## Source audit (2026-10-25)
 
@@ -279,3 +299,26 @@ Second, deeper pass (Workout A review, `../audits/2026-10-28-review-wednesday.md
 | Rep range, RIR, increment, rest, warm-up, stall/gap rules | Still sensible: 5–7 at ~81% e1RM, 3 min rest (Schoenfeld 2016), one 50 kg warm-up (PD-008) | No change |
 | Time | 2026-10-28 was cut short after bench | Antagonist paired sets with weighted pull-ups added as an alternative ([Paz 2017, JSCR](https://paulogentil.com/pdf/Volume%20Load%20and%20Neuromuscular%20Fatigue%20During%20an%20Acute%20Bout%20of%20Agonist-antagonist%20Paired-set%20Versus%20Traditional-set%20Training.pdf); [Robbins 2010](https://read.qxmd.com/read/20847705/the-effect-of-an-upper-body-agonist-antagonist-resistance-training-protocol-on-volume-load-and-efficiency)); a plan change for Mateusz to decide |
 | Remaining [convention] tags | Rep-range numbers, increments, gap thresholds, the 65 kg ≈ 9–10RM estimate | No study gives exact numbers for these; kept, with the reasons already stated |
+
+## Progression review 2026-10-31
+
+Question: after 4 × 6 @ 65 kg (2026-10-28, RIR not logged), what next, and is double progression the best rule? Data: `data/raw/2026-10-31_hevy.csv`
+(28.10: 65 × 6, 6, 6, 6; Sunday 31.10: 60 × 8, 8, 8, 8, all four sets at the top of the 6–8 range). Each source below was opened.
+
+| Option | What the evidence says | Fit for Mateusz |
+|---|---|---|
+| (a) Double progression (reps, then load) | Rep progression and load progression gave similar strength and size over 8 weeks in trained lifters; squat 1RM slightly favoured load progression (2.0 kg, 90% CI −2.4 to 7.8 kg) ([Plotkin 2022](https://peerj.com/articles/14142)). **Lower body only** (Smith squat, leg extension, calves, 8–12RM). Nippard's own rule is "more weight or more reps" ([Fundamentals ch. 1](https://rosetta.to/u/jeffnippard/training-basics-theory-chapter-1-the-fundamentals-series)). | Good: it works in 2.5 kg steps without needing a tested 1RM. **Keep.** |
+| (b) Fixed reps + load every session (4 × 6 → 67.5 × 4 × 6) | No trial shows it beats (a) in intermediates. Nippard recommends it for **beginners**; once you cannot get stronger every workout you are intermediate ([powerlifting video](https://rosetta.to/u/jeffnippard/the-smartest-way-to-program-for-powerlifting-science-explained?t=0)). | Poor now. From his data, 60 × 4 × 8 at an estimated RIR 2–3 puts 60 kg at ~10–11RM, so e1RM ~80–82 kg (Epley) and 67.5 kg ≈ 82–84% ≈ his **6RM** (Epley 6RM = 83%). Four straight sets of 6 at a 6RM is not realistic; sets 3–4 would likely fall to 4–5, which is how the 70 kg plateau looked. **[convention: data estimate]** |
+| (c) RPE/RIR autoregulated load | Bench 1RM: +10.7 kg (RPE) vs +9.6 kg (%1RM), ES 0.28 ± 0.73, not significant, 8 wk, 3×/wk, trained men ([Helms 2018](https://www.frontiersin.org/articles/10.3389/fphys.2018.00247/text)). RIR-based loading beat fixed % loading for back squat (+10.8% vs +7.1%) over 12 wk; **bench not tested** ([Graham & Cleather 2021](https://research.stmarys.ac.uk/3067/3/Graham-Cleather-Autoregulation-Repetitions-in-Reserve.pdf), an RIR study, not APRE). APRE beat linear periodization on bench 1RM in 6 wk in college football players ([Mann 2010](https://read.qxmd.com/read/20543732/the-effect-of-autoregulatory-progressive-resistance-exercise-vs-linear-periodization-on-strength-improvement-in-college-athletes)). Meta-analysis: load autoregulation vs standard, 1RM +2.07 kg (95% CI −0.32 to 4.46, p = 0.09), "similar improvements"; no difference for bench alone ([Hickmott 2022](https://link.springer.com/article/10.1186/s40798-021-00404-9)). | Small, uncertain edge, needs RPE that he does not log yet (Q-04). Lifters misjudge RIR by ~1 rep (methodology §5). **Use RIR to size the rep step, not to pick the load.** |
+| (d) Microloading 1.25 kg | Bench with 0.22–0.44 kg steps was "as effective" as ≥1.1 kg steps over 8 weeks, with about 4× more frequent load increases ([Hostler 2001](https://paulogentil.com/pdf/H8.pdf); short-term-trained students, small groups). | Neutral to helpful: smaller jumps cost fewer reps after an increase. Keep "+1.25 kg if microplates" (Q-05). |
+| (e) Nippard's programs | Main bench work is **fixed %1RM** per week in his previews (Bench Specialization week 1: 4 × 6 @ 73%, 5 × 3 @ 80%; Powerbuilding Phase 1 week 1: 1 × 3 @ 85% + 2 × 10 @ 67%); double progression on accessories (Min-Max); a "two for two" rule for adding weight (Fundamentals ch. 1). Later weeks are behind the app paywall, so his week-to-week bench jumps are **not verified**. | %1RM needs a tested 1RM, which we do not have. Double progression is his accessory rule and his general definition of overload. |
+
+**Recommendation (rule changes slightly):**
+1. **Next Wednesday (2026-11-04): warm-up 50 kg × 5, then 65 kg × 7, 7, 6, 6**, 3:00 rest. Do **not** jump to 67.5 × 4 × 6 (row b).
+   If set 2 (7 reps) feels RIR ≥3, take sets 3–4 to 7 as well (4 × 7 → 67.5 kg, or 66.25 kg with microplates, the next Wednesday).
+2. **Log RPE on every bench set in Hevy** (at least set 4). That is what makes autoregulation possible (row c).
+3. **Rule change:** the per-session rep cap is now gated by logged RIR (rule 2 and YAML): +2 without RPE, +4 at RIR ≥3, +1 at RIR 0.
+   The "+2" was a guess; a fixed cap slows a lifter who has reps in reserve, and the autoregulation studies favour letting effort steer the step.
+   The cap values are **[convention]**. Load still moves only when all 4 sets reach 7.
+4. Sunday 60 × 4 × 8 hit the top of 6–8 on every set; Sunday stays derived from Wednesday (~90%), so it moves when Wednesday moves.
+
