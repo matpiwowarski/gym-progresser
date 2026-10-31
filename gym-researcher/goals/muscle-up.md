@@ -32,6 +32,7 @@ Gates are this project's proposal built from the benchmarks above (coach consens
 - Technique work (slot 0 block, PD-006): false-grip hangs / false-grip pull-ups (the r/bwf wiki lists false-grip pull-ups as the first drill [S15]; CrossFit lists false-grip hangs in its ring muscle-up progression [S19]); scapular pulls [S9]; hollow-body hold (sourced 2026-10-28, see "Technique block" below).
 
 ### Stage 2: transition drills
+**Status 2026-10-31 (PD-013):** Mateusz reports dips are strong and he can get the pull with a band, but the **transition** is his main problem, so the technique block moves to Stage 2 drills now, without waiting for the strength gate (the drills are low-fatigue; skipping the gate is a **[convention]**).
 - Low-bar transitions with feet on the floor: 2–3 × 5–6. **Note:** this dosage is from CrossFit's **ring** template (low-ring transitions: week 1 2 × 5, week 2 2 × 6, week 3 3 × 5) [S12]; using it on a low bar is our adaptation. BarBend step 3: assisted transitions, then remove floor contact and raise the rings/bar [S13].
 - Jumping muscle-ups from a box (StrengthLog: "a great way to practice the full movement" [S11]); lowering the box over time is **[convention]**.
 - Muscle-up negatives: from the top (box/chair), lower slowly to a hang [S15] (community source). Dose **[convention]**: ≤ 10 eccentric reps per session, borrowed from CrossFit's cap for negative pull-ups / ring dips [S12], not muscle-up negatives.
