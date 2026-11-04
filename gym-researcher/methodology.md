@@ -343,6 +343,16 @@ a ramp whose first sets are far from failure counted as working sets.
 
 **Verdict:** Yes, straight sets are fine and are the project default; pyramids are not better (equal at best), and a top set + back-off sets is the only alternative worth switching to.
 
+### 15.1 Rep targets across straight sets (2026-11-04)
+Question from Mateusz: equal reps on every set (e.g. 9, 9, 9) or +1 rep on the last set (e.g. 10, 10, 8)?
+- No study compares these two target styles directly.
+- What matters is effort per set: hypertrophy rises as sets get closer to failure ([Robinson 2024](https://doi.org/10.1007/s40279-024-02069-2)),
+  and stopping 1–2 reps short gives almost the same result ([Refalo 2023](https://doi.org/10.1007/s40279-022-01784-y)). Adding reps is valid overload ([Plotkin 2022](https://peerj.com/articles/14142)).
+- Nippard: on machines/cables, first sets at RIR 1–2, last set to failure (section 12).
+- **Project rule for isolations:** sets before the last at RIR 1–2, last set to failure; at a fixed load the last set naturally has fewer reps,
+  so its target is only a guide (last result +1, **[convention]**). Equal-rep targets are not used, because they would make early sets too easy.
+
+
 ## Sources
 
 Research:
