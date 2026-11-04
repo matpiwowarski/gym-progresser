@@ -22,7 +22,7 @@ One row = one set. The export contains the full history, so subsequent files wil
 | `exercise_notes` | exercise note | e.g. "Skala KTW fabryka formy (nie wiem ile kg)" (KTW Fabryka Formy gym scale, unknown kg): a signal of a different gym/machine |
 | `set_index` | set number from 0 | |
 | `set_type` | set type | only `normal` so far (Hevy also has `warmup`, `dropset`, `failure`) |
-| `weight_kg` | weight | empty for bodyweight; for `(Weighted)` it is the added load; also empty in some `Pull Up (Weighted)` sets |
+| `weight_kg` | weight | empty for bodyweight; for `(Weighted)` it is the added load; also empty in some `Pull Up (Weighted)` sets. From the 2026-11-04 export on, Hevy writes `0` instead of empty for these sets (also in older rows), so the importer must treat empty and `0` as "no added load" |
 | `reps` | reps | |
 | `distance_km`, `duration_seconds` | cardio | only `Stair Machine (Floors)` |
 | `rpe` | RPE | empty so far (Q-04) |
