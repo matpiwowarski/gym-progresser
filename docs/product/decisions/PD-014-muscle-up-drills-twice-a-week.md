@@ -1,7 +1,7 @@
 # PD-014: Muscle-up drills on both gym days
 
 - Date: 2026-10-31
-- Status: accepted (Mateusz)
+- Status: superseded by PD-015 (2026-11-11)
 - Requirements: R-14, R-18
 
 ## Decision

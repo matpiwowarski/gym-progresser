@@ -1,7 +1,7 @@
 # PD-013: Muscle-up technique block focuses on the transition
 
 - Date: 2026-10-31
-- Status: accepted (Mateusz: dips are strong, the pull works with a band, the transition is the biggest problem)
+- Status: superseded by PD-015 (2026-11-11)
 - Requirements: R-14
 
 ## Decision

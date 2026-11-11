@@ -14,7 +14,6 @@ To be decided by `gym-researcher`: optimal rep range, maximum reps, and how to p
 | # | Exercise (Hevy name) | Sets | Hevy reps | Rest |
 |---|---|---|---|---|
 | 1 | Bench Press (Barbell) | 4 | 4–6 | 3:00 |
-| 1b | Muscle-up drills (short, PD-014) | – | – | – |
 | 2 | Pull Up (Weighted) | 4 | 5 | 3:00 |
 | 3 | Chest Fly (Machine) | 3 | 5–10 | 2:00 |
 | 4 | Single Arm Lateral Raise (Cable) | 3 | 10–15 | 1:30 |
@@ -27,7 +26,7 @@ Order changed by PD-006 (bench first, pull-up + dip superset kept together). Set
 
 | # | Exercise (Hevy name) | Sets | Hevy reps | Rest | Notes |
 |---|---|---|---|---|---|
-| 0 | Muscle-up technique block | – | – | – | ~10 min, replaces the general warm-up (PD-006); content: transition focus (PD-013) |
+| ~~0~~ | ~~Muscle-up technique block~~ | – | – | – | **Removed** (PD-015): dedicated muscle-up sessions later |
 | 1 | Bench Press (Barbell), volume day | 4 | 6–8 | 2:30 | ~90% of Wednesday's working load, RIR 2–3 (PD-004) |
 | 2a | Pull Up | 4 | 5–6 | superset | Hevy note: "Dynamic & high" (explosive, muscle-up oriented) |
 | 2b | Chest Dip (Weighted) | 3 | 5–10 | superset | Superset with 2a: ~1:30 after each exercise, ~3:00 between sets of the same exercise |
