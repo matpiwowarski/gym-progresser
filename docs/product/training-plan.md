@@ -27,7 +27,7 @@ Order changed by PD-006 (bench first, pull-up + dip superset kept together). Set
 | # | Exercise (Hevy name) | Sets | Hevy reps | Rest | Notes |
 |---|---|---|---|---|---|
 | ~~0~~ | ~~Muscle-up technique block~~ | – | – | – | **Removed** (PD-015): dedicated muscle-up sessions later |
-| 1 | Bench Press (Barbell), volume day | 4 | 6–8 | 2:30 | ~90% of Wednesday's working load, RIR 2–3 (PD-004) |
+| 1 | Bench Press (Barbell), volume day | 4 | 8–10 | 2:30 | ~90–93% of Wednesday's working load, RIR 2–3 (PD-004); progress by reps (PD-016) |
 | 2a | Pull Up | 4 | 5–6 | superset | Hevy note: "Dynamic & high" (explosive, muscle-up oriented) |
 | 2b | Chest Dip (Weighted) | 3 | 5–10 | superset | Superset with 2a: ~1:30 after each exercise, ~3:00 between sets of the same exercise |
 | 3 | Iso-Lateral Row (Machine) | 3 | 8 | 2:00 | |
