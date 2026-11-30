@@ -1,6 +1,7 @@
 # Requirements: gym-progresser
 
-Source: Mateusz's description from 2026-10-25. IDs (R-xx) are stable so code and ADRs can reference them.
+Source: Mateusz's description from 2026-10-25, updated 2026-11-30 (PD-017: agent only, no app).
+IDs (R-xx) are stable so code and ADRs can reference them.
 
 ## Goal
 **R-01.** The primary goal: help me progress, i.e. lift heavier weights week after week in the most optimal way.
@@ -8,13 +9,14 @@ Source: Mateusz's description from 2026-10-25. IDs (R-xx) are stable so code and
 about how to progress (collected by `gym-researcher`).
 
 ## Environment
-**R-03.** The web app runs **locally only** (on my computer), with no accounts and no cloud.
+**R-03.** There is **no app**: the product is Claude working in this repository (PD-017). No hosted service, accounts
+or database; all data, knowledge and plans live in the repo. The repo is public (since 2026-11-30).
 
 ## Data
 **R-04.** From time to time I upload training `.csv` files. The raw files are stored in the repo as the
 **source of truth** and are never overwritten.
-**R-05.** CSV data may be transformed into a database, JSON files or another form if that makes the app
-faster/better. The processed form must be reproducible from the raw CSVs.
+**R-05.** CSV data may be transformed into JSON files or another form if that makes the agent's work
+easier or more reliable. Any processed form must be reproducible from the raw CSVs.
 
 ## Weekly context
 **R-18.** Besides the 2 gym workouts, every week Mateusz plays **football once**, goes **bouldering once** and does
@@ -27,7 +29,7 @@ Usual days: **climbing Monday and Friday, football Tuesday**. Full week: Mon cli
 **R-06.** I train twice a week, usually on Wednesday and Sunday, but sometimes on other days.
 **R-07.** I have a separate plan for "Wednesday" and a separate plan for "Sunday". The plan defines which
 exercises I want to progress in.
-**R-08.** The app plans the **next workout**: it picks the right plan (A/B) and gives target weights,
+**R-08.** The agent plans the **next workout**: it picks the right plan (A/B) and gives target weights,
 sets and reps for every exercise. The day of the week must not be a hard key (see R-06).
 
 ## Priorities
@@ -47,14 +49,15 @@ progress, so Claude can answer questions about any exercise from that file.
 **R-17.** Knowledge must come from verified research and reliable sources. Jeff Nippard is the preferred coach source.
 
 ## Anomalies
-**R-10.** The app detects anomalies: results much higher or much lower than usual.
+**R-10.** The agent detects anomalies: results much higher or much lower than usual.
 **R-11.** Such an anomaly most likely means a different gym or a different machine with a different
 weight scale. Anomalies must not distort progression planning (they must not be treated as normal progress or regression).
 
-## Delivery: planning and notifications first
+## Delivery: planning and notifications
 **R-19.** First priority is **planning and notifications**, not the visual layer: Mateusz wants to receive the plan for
-the upcoming Wednesday and Sunday workouts (and reminders). The dashboard UI (R-12) is lower priority (PD-005).
+the upcoming Wednesday and Sunday workouts (and reminders).
 **R-20.** Notifications are sent **by email** for now (PD-009).
 
 ## Progress tracking
-**R-12.** The dashboard shows progress over time (weights, volume, records) for exercises in the plan.
+**R-12.** Progress over time (weights, volume, records) for exercises in the plan is shown in a generated Markdown
+report, `reports/progress.md` (`python3 tools/progress_report.py`). No dashboard UI (PD-017).

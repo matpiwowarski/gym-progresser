@@ -1,7 +1,7 @@
 # PD-005: Planning and notifications before the visual dashboard
 
 - Date: 2026-10-25
-- Status: accepted
+- Status: superseded by PD-017 (agent only, no app)
 - Requirements: R-12, R-19
 
 ## Decision

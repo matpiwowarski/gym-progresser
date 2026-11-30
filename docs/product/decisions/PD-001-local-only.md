@@ -1,7 +1,7 @@
 # PD-001: The app runs locally only
 
 - Date: 2026-10-25
-- Status: accepted
+- Status: accepted; amended by PD-017 (no app; the repo is public since 2026-11-30)
 - Requirements: R-03
 
 ## Context
