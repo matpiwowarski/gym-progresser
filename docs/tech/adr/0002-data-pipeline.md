@@ -1,7 +1,8 @@
 # ADR-0002: Data pipeline raw → processed
 
 - Date: 2026-10-25
-- Status: accepted (principle); derived format to be decided in ADR-0003
+- Status: accepted (principle); no importer has been built. Since PD-017 (agent only) the agent reads `data/raw/`
+  directly, and an importer script is only worth writing if reading the raw CSVs becomes error-prone.
 - Requirements: R-04, R-05, PD-002
 
 ## Decision

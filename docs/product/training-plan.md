@@ -38,4 +38,4 @@ Order changed by PD-006 (bench first, pull-up + dip superset kept together). Set
 
 Removed: Incline Bench Press (Barbell) (PD-004), Overhead Press (Barbell) (PD-003).
 
-A machine-readable version (used by the app) will live in `data/plans/` once the format is agreed (ADR-0003).
+Weekly targets for these exercises are in [`plans/`](../../plans/).

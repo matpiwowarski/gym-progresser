@@ -7,18 +7,20 @@
 
 ## Data
 - `data/raw/` is append-only; file name: `YYYY-MM-DD_<source>.csv` (export date).
-- `data/processed/` is generated; regenerated with a single command (to be defined with ADR-0003).
+- `data/processed/` and `reports/` are generated; each is regenerated with a single command.
 - Internal units: kilograms as floating-point numbers; dates in ISO 8601.
 - Exercises are identified by a canonical `slug` (e.g. `barbell-bench-press`); CSV aliases are mapped in the catalog.
 
-## Domain logic
-- Pure, deterministic functions with no file/network/clock access ("today" is passed as a parameter).
-- Every recommendation returns a `reason` (why this target) and a reference to the knowledge source.
-- Anomaly thresholds and progression rules are configurable, not hard-coded.
+## Planning
+- Every target comes with a reason (why this target) and a reference to the knowledge source.
+- Anomaly thresholds and progression rules live in `gym-researcher/methodology.md` and the cards, not in ad-hoc judgement.
 
-## Tests
-- Unit tests for the importer, anomaly detection, progression and scheduling.
-- Fixtures are built from real fragments of CSVs in `data/raw/`.
+## Scripts (`tools/`)
+- Python 3, standard library only, runnable with `python3 tools/<script>.py` from the repo root.
+- Deterministic output, so regenerated files only change when the data changes.
+
+## Public repo
+- The repo is public: no secrets, tokens, email addresses or other private data in files or commit messages.
 
 ## Git
 - One branch, `main`; no PRs and no asking for approval.

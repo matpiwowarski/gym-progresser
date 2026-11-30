@@ -1,6 +1,6 @@
 # Product space
 
-This is where we keep **what** the app should do and **why**.
+This is where we keep **what** the agent should do and **why**.
 
 - [`requirements.md`](requirements.md): requirements (source of truth for scope).
 - [`open-questions.md`](open-questions.md): questions awaiting an answer.

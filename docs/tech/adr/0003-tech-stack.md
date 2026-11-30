@@ -1,7 +1,7 @@
 # ADR-0003: Technology stack
 
 - Date: 2026-10-25
-- Status: **proposed**, awaiting Mateusz's approval
+- Status: **rejected** on 2026-11-30: no app will be built (PD-017)
 - Requirements: R-03, R-05, R-12
 
 ## Context

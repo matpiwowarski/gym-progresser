@@ -1,28 +1,34 @@
-# Architecture (draft)
+# Architecture: the agent workflow
 
-Status: draft pending approval. The stack is not chosen yet (ADR-0003, proposed).
+There is no application (PD-017). The system is Claude Code working in this repository: Markdown and CSV files are
+the data, skills in `.claude/skills/` are the procedures, and `CLAUDE.md` holds the rules.
 
 ## Data flow
 
 ```
-data/raw/*.csv  ──import──▶  data/processed/  ──▶  domain (analysis, anomalies, planning)  ──▶  UI (dashboard)
- (source of truth)          (normalized,                        ▲
-                             reproducible)       data/plans/ ───┤  (plan A/B)
-                                                 gym-researcher/exercises/ ─┘  (rep ranges, progression rules)
+data/raw/*.csv ─────────────┐   (Hevy exports, append-only source of truth)
+data/manual/*.csv ──────────┤   (sessions reported in chat before an export arrives)
+docs/product/training-plan.md ┤ (plan A/B: exercises, order, sets; fixed by Mateusz, R-15)
+gym-researcher/ ────────────┤   (exercise cards with progression rules, methodology.md)
+                            ▼
+                  Claude (skills) ──▶ plans/YYYY-Www.md ──▶ email (scheduled task, PD-009)
+                            │
+                            └──▶ reports/progress.md  (tools/progress_report.py)
 ```
 
-## Modules
+## Components
 
-| Module | Responsibility | Requirements |
+| Component | Responsibility | Requirements |
 |---|---|---|
-| `importer` | Parses CSV (one adapter per source format), normalizes units and exercise names, writes to `data/processed/`. Idempotent. | R-04, R-05 |
-| `exercise-catalog` | Exercise dictionary: canonical identifier + CSV aliases + link to the card in `gym-researcher/`. | R-07, R-09 |
-| `anomaly-detector` | Compares a session with the exercise history (e.g. deviation from the median e1RM of the last N sessions) and flags sessions/sets as anomalies suspected to be a "different gym/machine". | R-10, R-11 |
-| `progression-engine` | For each exercise in the plan, computes the target for the next workout (weight × sets × reps) from anomaly-free history and the rules on the exercise card. Returns a justification. | R-01, R-02, R-08 |
-| `scheduler` | Picks which plan (A/B) comes next based on the last session, not the day of the week. | R-06, R-08 |
-| `dashboard` (UI) | Local interface: next workout, progress charts, list of anomalies. | R-12 |
-| `gym-researcher` | Exercise knowledge base (Markdown + a structured block), built offline by an agent. | R-09 |
+| `import-training-csv` skill | Stores a new export unchanged in `data/raw/`, compares results with the plan, flags new exercise names and suspected anomalies. | R-04, R-10, R-11 |
+| `plan-next-workout` skill | Picks the next workout (A/B) from the last session, applies each card's `progression` block and `methodology.md` to anomaly-free history, writes targets with a reason per exercise. | R-01, R-02, R-06, R-08 |
+| `gym-researcher` agent + `research-exercise` skill | Keeps one sourced card per exercise (technique, alternatives, rep ranges, progression rules). | R-09, R-16, R-17 |
+| `record-decision` skill | Records product (PD) and technical (ADR) decisions. | – |
+| Scheduled task | Fresh Claude Code session on Tuesday and Saturday evening that updates the plan and emails it. | R-19, R-20 |
+| `tools/progress_report.py` | Regenerates the progress report (one chart per exercise) from the newest CSV. Python 3, standard library only. | R-12 |
+| `.claude/hooks/protect_raw_data.py` | Blocks edits to existing files in `data/raw/`. | R-04 |
 
-## Key principle
-Domain logic (`anomaly-detector`, `progression-engine`, `scheduler`) is pure functions with no I/O,
-unit-tested on data from real CSVs. The UI and importer are thin layers around them.
+## Key principles
+- The repo is the only state: every plan, decision and source is a file under version control.
+- Every target has a reason (last result + which rule applied) and a link to its source card (CLAUDE.md rule 4).
+- Anything derived from the CSVs (reports, any `data/processed/` files) is reproducible from `data/raw/` with one command.
