@@ -83,7 +83,7 @@ No research shows that hollow-body holds improve the kip or the muscle-up; the l
 ## Suggestions for Mateusz
 The plan (exercises, order, sets) is fixed by you; these are only proposals.
 1. **Done (PD-006):** a 5–10 min muscle-up technique block (slot 0) at the start of Workout B. CrossFit suggests 10–15 min blocks 2–3×/week [S12]; ours is ~10 min on Sunday plus a ~5 min short block on Wednesday (PD-014, 2×/week; the short block's dose is **[convention]**). A meta-analysis found spaced practice beats massed practice, most clearly for simple motor tasks and barely for complex ones [S26] (spacing in general, not sessions per week: indirect support). Content by stage (above). Keep it low-fatigue: quality reps only.
-2. **Log the pull height in Hevy notes** for B#1 (e.g. "C2B", "sternum") and test once: max strict pull-ups + how many chest-to-bar reps. Without this the engine cannot tell where you are on benchmark #2.
+2. **Log the pull height in Hevy notes** for B#1 (e.g. "C2B", "sternum") and test once: max strict pull-ups + how many chest-to-bar reps. Without this the planner cannot tell where you are on benchmark #2.
 3. **Log your bodyweight** occasionally (needed for weighted pull-up as % bodyweight and to read rep changes).
 4. Optionally swap the last set of B#2b dips for straight-bar dips once in Stage 2 (muscle-up specific lockout; **[convention]**).
 5. Use **straight sets** instead of pyramids on A#2 and B#2b (already in the cards) so progress is measurable.

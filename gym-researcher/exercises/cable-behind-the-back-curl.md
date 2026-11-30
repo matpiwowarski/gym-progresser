@@ -61,7 +61,7 @@ Source: `data/raw/2026-10-25_hevy.csv`, 4 sessions (2026-07-19, 2026-09-13, 2026
 - Suggested next session: **3 × 7.5 kg**, aiming for 12–15 reps; go to 10 kg only after 3 × 15.
 
 ## Equipment and anomaly notes
-- Cable stack loads differ between gyms and stacks (pulley ratios), so a different cable station can show a different number for the same effort. Flag a session where the reps at the same load change by more than ~30% (**[convention]**; the engine rule is methodology section 8).
+- Cable stack loads differ between gyms and stacks (pulley ratios), so a different cable station can show a different number for the same effort. Flag a session where the reps at the same load change by more than ~30% (**[convention]**; the planner rule is methodology section 8).
 - At 7.5–10 kg, a 2.5 kg step is +25–33%. This is the main reason for the 8–15 range and rep-first progression.
 
 ## Jeff Nippard's take

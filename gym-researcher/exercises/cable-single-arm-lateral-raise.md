@@ -74,7 +74,7 @@ Source: `data/raw/2026-10-25_hevy.csv`, 9 sessions, 27 sets (2026-04-01 to 2026-
 - Typical: 1.25–2.5×15 (warm-up-like first set), 3.75×10–15, 5×6–10.
 - Best: 3.75×15 (2026-07-22, 2026-08-19), 5×10 (2026-08-19). 2026-10-13 (3.75×10 ×2) is lower after an ~8-week (55-day) gap
   in this exercise (sessions on 08-26 and 09-10 skipped it): likely detraining, not a scale anomaly (interpretation).
-- The first set is usually much lighter: it behaves like a warm-up, but Hevy logs it as `normal`. The app should not count it
+- The first set is usually much lighter: it behaves like a warm-up, but Hevy logs it as `normal`. The planner should not count it
   as a working set if it is ≥ 1 step below the others **[convention]**, methodology §9.
 - No scale anomalies found.
 

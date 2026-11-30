@@ -76,7 +76,7 @@ Source: `data/raw/2026-10-25_hevy.csv`, 11 sessions of `Pull Up` (2026-06-14 to 
 ## Equipment and anomaly notes
 - Bodyweight only, so no machine-scale anomalies (R-11). Changes come from bodyweight, fatigue from climbing (R-18), or a different rep standard.
 - Bar thickness/height and grip (thumb over vs. under) change difficulty; note it in Hevy if a different bar is used.
-- Proposed logging convention (open question for Mateusz): add the height standard in the Hevy note (e.g. "C2B", "sternum") so the engine can tell a standard change from regression.
+- Proposed logging convention (open question for Mateusz): add the height standard in the Hevy note (e.g. "C2B", "sternum") so the planner can tell a standard change from regression.
 
 ## Jeff Nippard's take
 - In his back ranking (video 2024-02-05) pull-ups are placed below the pulldowns: Fitness Volt lists them in tier 2, all pulldown variants in tier 1; BarBend notes he found pull-ups "more challenging at the top of the movement than at the bottom" (uneven resistance profile) [N1]. Both are secondary summaries of the same video.

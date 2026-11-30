@@ -58,14 +58,14 @@ the Incline Bench Press was removed by PD-004.
 
 ## Triceps and accessories: how they progress
 They follow their own cards (double progression; fly 8–12, pushdown 8–15, overhead extension per its card; RIR 0–2 depending on the card).
-Their job here is size, so they are not tuned to bench numbers. The app should **not** stop or reduce them when bench stalls.
+Their job here is size, so they are not tuned to bench numbers. The planner should **not** stop or reduce them when bench stalls.
 
 ## Expected timeline
 - **[convention]** projection: weeks 1–3: 65 kg; weeks 4–6: 67.5 kg; weeks 7–12: 70 kg → 72.5 kg (per the card's rules; only Wednesday's heavy day progresses, Sunday's load is derived from it, PD-004).
 - **[convention]** Checkpoint at week 6: if he has not reached **67.5 kg × 4 × 7**, the stall rule applies (reset −10%) and the plan is reviewed with Mateusz.
 
 ## Suggestions for Mateusz
-*The plan (exercises, order, sets) is Mateusz's decision (R-15). The app only shows these as suggestions.*
+*The plan (exercises, order, sets) is Mateusz's decision (R-15). The planner only shows these as suggestions.*
 
 1. **Bench twice a week: done** (PD-004, then 4 sets by PD-007). Sunday "volume day":
    **4 × 6–8 at ~90% of Wednesday's working load, RIR 2–3** (90% and RIR 2–3 are **[convention]**). With Wednesday at 65 kg, that is 60 kg × 8 (set 2026-10-28; 57.5 kg was judged too easy).
@@ -76,7 +76,7 @@ Their job here is size, so they are not tuned to bench numbers. The app should *
      [week-1 preview: 4×6 @ 73%, 5×3 @ 80%, paused 5×5 @ 68%](https://www.boostcamp.app/users/PbS2GC-jeff-nippard-bench-specialist-program)).
    - Cost: less upper-chest emphasis (incline removed).
 2. **Change the Hevy rep target for bench from 4–6 to 5–7**, and log warm-up sets with Hevy's *warm-up* type.
-   That makes the data clean for the app (methodology §9).
+   That makes the data clean for the planner (methodology §9).
 3. **Buy or use microplates** (0.5–0.625 kg per side). +1.25 kg jumps instead of +2.5 kg halve each relative jump (arithmetic; Q-05).
 4. **Consistency matters a lot here (from his data).** Four gaps of 14–33 days in 2026 (04-29→05-17, 05-27→06-10, 08-26→09-10, 09-10→10-13) cost roughly 7 weekly bench sessions.
    If a Wednesday is missed, do workout A at the next session (R-08 already picks the workout by what is next, not by weekday).

@@ -91,7 +91,7 @@ That makes the reps comparable week to week (**[convention]**, for data consiste
    Strength is mostly retained for up to 28 days ([Bosquet 2013](https://doi.org/10.1111/sms.12047), via [SBS](https://www.strongerbyscience.com/detraining/)).
    Mateusz had gaps of 14–32 days 4 times in 2026 (May–Oct).
 7. **Deload:** none scheduled (1 heavy exposure per week). Use the methodology's reactive deload if ≥2 lifts stall together.
-8. **RIR logging:** RIR is unknown for 2026-10-28. Logging RPE on set 4 in Hevy (RIR = 10 − RPE, Q-04) lets the engine tell a comfortable 4 × 6 from a grind.
+8. **RIR logging:** RIR is unknown for 2026-10-28. Logging RPE on set 4 in Hevy (RIR = 10 − RPE, Q-04) lets the planner tell a comfortable 4 × 6 from a grind.
    Without it the rule above (add reps to the earliest sets, max +2 per session) applies; with it, the RIR-gated cap in rule 2 applies.
 
 ### Sunday volume day (B#1)
@@ -198,7 +198,7 @@ Source: `data/raw/2026-10-25_hevy.csv`, 25 sessions with this exercise, 2026-04-
   For Mateusz (e1RM ~80 kg), 73% ≈ 58 kg, 80% ≈ 64 kg and 85% ≈ 68 kg. **This card's 65 kg × 4 × 5–7 (~81%) sits inside Nippard's range.**
 - **Progression:** double progression on accessories ([Min-Max](https://www.boostcamp.app/users/XIZgUP-jeff-nippards-min-max-4xweek)).
   A combination of RPE and %1RM, with high-effort top sets, on the main lifts ([Powerbuilding](https://jeffnippard.com/products/the-powerbuilding-system) product page).
-  We use double progression here because the app gets no RPE from Hevy (Q-04) and Mateusz has only one bench slot per week.
+  We use double progression here because the planner gets no RPE from Hevy (Q-04) and Mateusz has only one bench slot per week.
   - Primary (his [Fundamentals video, ch. 1](https://rosetta.to/u/jeffnippard/training-basics-theory-chapter-1-the-fundamentals-series), transcript): progressive overload = more weight **or** more reps
     (e.g. bench 100 lb × 10 → 105 × 10 or 100 × 11); a "two for two" rule for adding weight. In his [powerlifting-programming video](https://rosetta.to/u/jeffnippard/the-smartest-way-to-program-for-powerlifting-science-explained?t=0)
     a beginner should "stick to a set rep count … and just add weight over time"; once you cannot get stronger every workout you are "flirting with the intermediate territory".

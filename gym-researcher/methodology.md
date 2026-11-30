@@ -3,11 +3,11 @@
 - last updated: 2026-10-31
 - scope: the default rules behind every card in `exercises/` and every goal in `goals/`.
   A card may override a default, but it must say so and give its reason.
-- status: authoritative for the progression engine (R-01, R-02, R-08, R-10, R-11, R-15, R-18)
+- status: authoritative for the planner, Claude with `plan-next-workout` (R-01, R-02, R-08, R-10, R-11, R-15, R-18)
 
 Each rule below is marked as either **[evidence]**, backed by the linked research, or **[convention]**,
-a project choice that turns the evidence into a deterministic rule the app can run. The research gives
-ranges; the app needs exact numbers. The conventions are where we picked them.
+a project choice that turns the evidence into a deterministic rule the planner can apply. The research gives
+ranges; the planner needs exact numbers. The conventions are where we picked them.
 
 ---
 
@@ -16,7 +16,7 @@ ranges; the app needs exact numbers. The conventions are where we picked them.
 | Term | Meaning in this project |
 |---|---|
 | Working set | A set counted by the plan (the plan's fixed set count, R-15). Warm-up sets are not working sets. |
-| Warm-up set | A lighter set before the working sets. Hevy can log `set_type = warmup`. **So far Mateusz logs every set as `normal`**, so the engine must infer working sets (section 9). |
+| Warm-up set | A lighter set before the working sets. Hevy can log `set_type = warmup`. **So far Mateusz logs every set as `normal`**, so the planner must infer working sets (section 9). |
 | RIR | Reps in reserve: how many more reps were possible with good form. RIR 0 = failure. RPE ≈ 10 − RIR ([Zourdos 2016](https://openrepository.aut.ac.nz/items/efef3b25-6701-4fb5-bb82-55fcd2a26027/full)). |
 | Exposure | One session in which the exercise was trained with working sets. This includes off-plan sessions. |
 | e1RM | Estimated 1RM, from the Epley formula `w × (1 + reps/30)` on sets of 10 reps or fewer. Prediction equations were more accurate with <10 reps to fatigue ([Mayhew 2008, JSCR 22(5):1570–1577](https://doi.org/10.1519/JSC.0b013e31817b02ad); bench press, 103 young women). Choosing Epley over other equations is a **[convention]** (common, simple; Mayhew does not single it out). It is used only for **trends and anomaly detection**, never as a target by itself. Sets taken short of failure under-estimate e1RM. |
@@ -99,7 +99,7 @@ Other cards keep the +2 default until RPE is logged.
   So autoregulation gives at most a small edge; it is used here to size progression steps when RPE is logged, not as the main method.
 
 **[convention]**
-- RPE/RIR is empty in Mateusz's Hevy export (Q-04), so the engine infers effort from reps.
+- RPE/RIR is empty in Mateusz's Hevy export (Q-04), so the planner infers effort from reps.
   A set that ends below the previous exposure's reps at the same load is treated as RIR ≈ 0.
 - When Mateusz logs RPE in Hevy, `rir = 10 − rpe` overrides the inference.
 - Nippard's practical cut-off is a good tie-breaker: *"stop one rep shy of ugly"* ([same program notes](https://www.boostcamp.app/users/XIZgUP-jeff-nippards-min-max-4xweek)).
@@ -113,7 +113,7 @@ Other cards keep the +2 default until RPE is logged.
   1. First stall: **reset**. Load −10% (rounded down), then double progression again. The expectation that this passes the old best within
      about 3–5 exposures is a **[convention]** (a planning assumption, not a measured result). The checkpoint rule in each card tests it.
   2. Second stall at the same load within 12 weeks: the card's `on_stall` alternative applies (e.g. change the rep range or set structure),
-     plus a note to Mateusz suggesting a volume or frequency change. The plan itself is fixed by Mateusz (R-15), so the app only suggests.
+     plus a note to Mateusz suggesting a volume or frequency change. The plan itself is fixed by Mateusz (R-15), so the planner only suggests.
 - Before calling a stall, check for gaps (section 7) and concurrent-activity fatigue (section 10). Neither is a true stall.
 
 ## 7. Deloads, bad days and gaps
@@ -152,7 +152,7 @@ Other cards keep the +2 default until RPE is logged.
   - a machine load that jumps by a factor (Chest Fly 15–27.5 kg vs. the usual 55–87.5 kg, from his data);
   - non-standard barbell loads (e.g. 64 or 67 kg). A 20 kg bar with standard plate pairs (smallest 1.25 kg) only makes multiples of 2.5 kg,
     and 0.625 kg microplates only multiples of 1.25 kg. 64 and 67 kg need 1 kg or 0.5 kg plates, or a bar that is not 20 kg.
-- **Handling:** an anomalous exposure is stored and shown on the dashboard. It is **excluded** from progression decisions,
+- **Handling:** an anomalous exposure is kept in the data and mentioned in the plan. It is **excluded** from progression decisions,
   stall counting and anomaly baselines. The next target is computed from the last normal exposure.
 - **Equipment risk by type:** a barbell (20 kg bar, calibrated plates) transfers across gyms. Machines and cables do **not**:
   different leverage and stack scales. For machines, keep a per-location baseline once locations are known (Q-03).

@@ -65,7 +65,7 @@ Source: `data/raw/2026-10-25_hevy.csv`, 11 sessions of `Lat Pulldown (Cable)` (2
 - Suggested next session (review 2026-10-28): **3 × 9 @ 47.5 kg**. Reason: his ramp sets suggest ~10–11 reps to failure at 47.5 kg (50 × 8 twice on 10-18, 50 × 10 once on 07-05; RIR not logged), the pulldown is now the third pulling exercise after pull-ups and rows, and the gap since 10-18 is 14 days (methodology §7: repeat, no progression required). 3 × 10 is possible on set 1 but would put sets 2–3 near failure. Then double progression to 3 × 12 → 50 kg.
 
 ## Equipment and anomaly notes
-- Cable stacks differ between gyms (pulley ratios, stack plate size), so the same number is not comparable across gyms (R-11). If reps jump/drop >~30% at the same load, suspect a different station (**[convention]**; the engine's actual rule is the >15% e1RM deviation in methodology section 8).
+- Cable stacks differ between gyms (pulley ratios, stack plate size), so the same number is not comparable across gyms (R-11). If reps jump/drop >~30% at the same load, suspect a different station (**[convention]**; the planner's actual rule is the >15% e1RM deviation in methodology section 8).
 - `Lat Pulldown (Machine)` (2026-04-22 to 08-15) is a separate exercise with heavier numbers (up to 72.5 kg): never merge, or it looks like a huge PR/regression.
 - 2026-09-10 (a Wednesday session: 50×6, 55×6, 45×10) is a different workout context; usable but low-rep.
 

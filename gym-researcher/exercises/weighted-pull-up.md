@@ -18,7 +18,7 @@ Primary source: Jeff Nippard's video *The Best Way To Do Pull Ups For A Wide Bac
   the muscle-up starts from a hang [S9] and identical range makes the reps comparable week to week (**[convention]**).
 
 ## Common mistakes
-- Half reps (not reaching dead hang or not clearing the bar). A rep only counts with full range; otherwise the engine's progression is fake.
+- Half reps (not reaching dead hang or not clearing the bar). A rep only counts with full range; otherwise the planner's progression is fake.
 - Pyramiding the load every set (5 kg, 10 kg, 5 kg ...): makes progress hard to read. Use straight sets (see Progression).
 - Grinding to failure: with bouldering + rope climbing every week (R-18) the elbow flexors and fingers are already heavily loaded; bouldering is a listed overuse-injury risk factor in climbers (Quarmby et al., cited in [S7]).
 - Training pull-ups right before climbing: "Ideally, you don't want to perform pull-ups before climbing, as you'll go into your climbing session fatigued" [S10].
@@ -76,7 +76,7 @@ Source: `data/raw/2026-10-25_hevy.csv`, 10 sessions logged as `Pull Up (Weighted
 
 ## Equipment and anomaly notes
 - Added load is exact (plates/dumbbells), so machine-scale anomalies (R-11) do not apply. The variable that changes is **bodyweight**, which the CSV does not hold: a sudden rep jump/drop may be bodyweight or climbing fatigue (R-18), not a gym change.
-- Empty `weight_kg` under this exercise name = 0 kg added. The engine must not drop or impute these rows.
+- Empty `weight_kg` under this exercise name = 0 kg added. The planner must not drop or impute these rows.
 - Grip width, belt vs. dumbbell, and bar thickness change difficulty; keep them constant.
 
 ## Jeff Nippard's take
