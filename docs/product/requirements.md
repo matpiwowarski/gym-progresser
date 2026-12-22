@@ -31,6 +31,7 @@ Usual days: **climbing Monday and Friday, football Tuesday**. Full week: Mon cli
 exercises I want to progress in.
 **R-08.** The agent plans the **next workout**: it picks the right plan (A/B) and gives target weights,
 sets and reps for every exercise. The day of the week must not be a hard key (see R-06).
+Every target must beat the last performed result (more weight, or more reps on at least one set): no repeated targets (PD-018).
 
 ## Priorities
 **R-13.** The top progression priority is the **flat barbell bench press** (chest).

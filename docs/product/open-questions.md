@@ -15,3 +15,4 @@ CSVs from chat, PD-017).
 | Q-10 | Bodyweight: log it (and how often) so bodyweight/weighted pull-ups and dips can use total load? | R-12, R-14 |  open |
 | Q-11 | Pull Up (B#1): add a note per set with pull height (chest / sternum / waist) to track muscle-up readiness? | R-14 | open |
 | Q-12 | What does the "Muscle up" note on Lat Pulldown (Machine) mean? | R-14 | open |
+| Q-16 | PD-018 (always progress): do the ≥ 28 day gap rule (−10%), the stall reset (−10%) and the reactive deload still apply, or should they also never go below the last result? | R-08 | open |

@@ -2,6 +2,7 @@
 
 When to add **weight** instead of reps. Until then: same weight, add reps.
 Rule for every exercise: reach the number on **all** sets → next session add the step below.
+Every session is a progression over the last result: never a plain repeat, also after a skipped session or a gap (PD-018).
 Thresholds come from the `gym-researcher/exercises/` cards (marked [convention] there: within sourced ranges, exact number chosen by us).
 
 ## Wednesday (Workout A)

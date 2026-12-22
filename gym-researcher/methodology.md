@@ -133,10 +133,10 @@ Other cards keep the +2 default until RPE is logged.
   Triggered when ≥2 plan exercises stall in the same 2-week window, or when Mateusz reports accumulated fatigue.
   Mateusz trains most lifts 1×/week (bench 2×/week since PD-004, with only one heavy day), so routine scheduled deloads are not needed.
   The numbers (½ sets, −10%, RIR 3–4) are **[convention]**: the Delphi consensus (Bell 2023) defines a deload but gives no exact doses.
-- **Bad day** (one exposure clearly below trend with no other cause): hold the load. A single bad day never triggers a stall or a reduction by itself.
+- **Bad day** (one exposure clearly below trend with no other cause): hold the load, but the target is still last result + reps (PD-018). A single bad day never triggers a stall or a reduction by itself.
 - **Gaps** since the last exposure of that exercise:
   - < 14 days: normal progression.
-  - 14–27 days: repeat the last load, with no progression required. A result below `lo` here does not count toward a stall.
+  - 14–27 days: ~~repeat the last load~~ normal progression (PD-018: every target must beat the last result). A result below `lo` here does not count toward a stall.
   - ≥ 28 days: start at −10% and rebuild.
   - The 28-day cut-off follows Bosquet 2013. The 14-day step and the −10% size are **[convention]** (cautious, since
     a gap usually also means missed sessions of the other lifts and the sports).
