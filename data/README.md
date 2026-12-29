@@ -16,7 +16,7 @@ One row = one set. The export contains the full history, so subsequent files wil
 | Column | Meaning | Notes |
 |---|---|---|
 | `title` | workout name | "Środa" (Wednesday), "Niedziela" (Sunday), but also "Szybki trening" (quick workout), "Evening workout 🏋️", etc. Name ≠ day of the week (e.g. "Środa" on a Tuesday). |
-| `start_time`, `end_time` | workout start/end | format `Oct 25, 2026, 11:10 AM`, local time; `start_time` identifies the session |
+| `start_time`, `end_time` | workout start/end | format `Oct 25, 2026, 11:10 AM`, local time; from the 2026-12-29 export on the whole file uses `22 Dec 2026, 11:56` (24 h), so parsers must accept both; `start_time` identifies the session |
 | `description` | workout description | empty so far |
 | `exercise_title` | exercise name (Hevy, English) | variants are separate names, e.g. `Pull Up`, `Pull Up (Weighted)`, `Pull Up (Band)` |
 | `superset_id` | superset id | empty so far |

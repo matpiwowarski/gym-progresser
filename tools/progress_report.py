@@ -30,12 +30,22 @@ WORKOUTS = {
 }
 
 
+def parse_time(text):
+    """Hevy changed its date format in December 2026; accept both."""
+    for fmt in ("%b %d, %Y, %I:%M %p", "%d %b %Y, %H:%M"):
+        try:
+            return datetime.datetime.strptime(text, fmt)
+        except ValueError:
+            pass
+    raise ValueError(f"unknown Hevy date format: {text!r}")
+
+
 def load(path):
     sessions = collections.defaultdict(list)  # (exercise, date, title) -> [(w, r)]
     for row in csv.DictReader(open(path, encoding="utf-8")):
         if row["set_type"] == "warmup" or not row["reps"]:
             continue
-        d = datetime.datetime.strptime(row["start_time"], "%b %d, %Y, %I:%M %p").date()
+        d = parse_time(row["start_time"]).date()
         w = float(row["weight_kg"] or 0)
         sessions[(row["exercise_title"], d, row["title"])].append((w, int(float(row["reps"]))))
     return sessions
